@@ -17,8 +17,49 @@ def extract(caminho):
     log.info("Extraindo %s", caminho.name)
     df = pd.read_csv(caminho)
     log.info("%d linhas extraídas", len(df))
+    return df
 
 def load_bronze(df, conn):
     """BRONZE: Guarda o dado bruto, exatamente como chegou."""
     df.to_sql("bronze_vendas", conn, if_exists="replace", index=False)
     log.info("Bronze carregada: %d linhas", len(df))
+
+def transform_silver(conn):
+    """SILVER: Limpa e padroniza o dado bruto."""
+    df = pd.read_sql("SELECT * FROM bronze_vendas", conn)
+    entrada = len(df)
+
+    # 1. Duplicados: id_pedido é a chave de negócio
+    df = df.drop_duplicates(subset="id_pedido")
+    removidos_dup = entrada - len(df)
+
+    # 2. Quantidade inválida (nula ou <= 0): vai para a quarentena
+    invalidos = df[df["quantidade"].isna() | (df["quantidade"] <= 0)]
+    df = df.drop(invalidos.index)
+    invalidos.to_sql("silver_rejeitados", conn, if_exists="replace", index=False)
+
+    # 3. Padronização de texto
+    df["cliente"] = df["cliente"].str.strip().str.title()
+    df["cidade"] = df["cidade"].str.strip().replace({"sao paulo": "São Paulo"})
+
+    # 4. Nulos tratados com um valor explícito
+    df["cidade"] = df["cidade"].fillna("Não informada")
+
+    # 5. Tipos corretos
+    df["quantidade"] = df["quantidade"].astype(int)
+    df["data_pedido"] = pd.to_datetime(
+        df["data_pedido"], format="%d/%m/%Y"
+    ).dt.strftime("%d/%m/%Y")
+
+    # 6. Coluna calculada
+    df["valor_total"] = (df["quantidade"] * df["preco_unitario"]).round(2)
+
+    df.to_sql("silver_vendas", conn, if_exists="replace", index=False)
+    log.info("Silver: %d entrada | %d duplicados | %d rejeitados | %d válidos",
+             entrada, removidos_dup, len(invalidos), len(df))
+
+if __name__ == "__main__":
+    conn = sqlite3.connect(BANCO)
+    load_bronze(extract(CSV_BRUTO), conn)
+    transform_silver(conn)
+    conn.close()
