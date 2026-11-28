@@ -1,0 +1,2051 @@
+id_pedido,cliente,cidade,produto,categoria,preco_unitario,quantidade,data_pedido
+1748,Diego Santos,sao paulo,Cadeira Gamer,Móveis,900.0,2.0,01/09/2025
+958,Juliana Almeida,Natal,Caixa de Som,Áudio,350.0,3.0,16/02/2025
+1052,Igor Oliveira,Manaus,Mouse,Informática,80.0,1.0,26/08/2025
+1386,Igor Oliveira,São Paulo,Notebook,Informática,3500.0,4.0,16/08/2025
+1981,Juliana Almeida,Natal,Mouse,Informática,80.0,5.0,04/12/2025
+1739,Bruno Lima,sao paulo,Teclado,Informática,150.0,2.0,10/12/2025
+153,Ana Souza,Curitiba,Fone,Áudio,200.0,4.0,24/06/2025
+1513,Ana Souza,Curitiba,Notebook,Informática,3500.0,1.0,22/06/2025
+52,Bruno Lima,sao paulo,Cadeira Gamer,Móveis,900.0,2.0,23/06/2025
+107,Juliana Almeida,Natal,Fone,Áudio,200.0,3.0,31/03/2025
+544,Gustavo Rocha,Recife,Fone,Áudio,200.0,2.0,23/01/2025
+755,Gustavo Rocha,Fortaleza,Mouse,Informática,80.0,4.0,24/09/2025
+692,Juliana Almeida,Recife,Mesa,Móveis,600.0,3.0,08/03/2025
+1344,Ana Souza,sao paulo,Caixa de Som,Áudio,350.0,4.0,10/05/2025
+396,Carla Mendes,Rio de Janeiro,Fone,Áudio,200.0,4.0,04/04/2025
+1599,Ana Souza,Fortaleza,Mouse,Informática,80.0,5.0,01/03/2025
+523,Bruno Lima,Natal,Fone,Áudio,200.0,1.0,05/07/2025
+264,Bruno Lima,Belo Horizonte,Fone,Áudio,200.0,-1.0,29/07/2025
+817,Ana Souza,Salvador,Cadeira Gamer,Móveis,900.0,1.0,07/02/2025
+489,Fábio Costa,Manaus,Teclado,Informática,150.0,3.0,03/09/2025
+1995,Juliana Almeida,Fortaleza,Cadeira Gamer,Móveis,900.0,3.0,13/01/2025
+1073,Igor Oliveira,São Paulo,Mouse,Informática,80.0,5.0,10/03/2025
+1254,Igor Oliveira,Belo Horizonte,Mesa,Móveis,600.0,3.0,09/01/2025
+684,Gustavo Rocha,Recife,Caixa de Som,Áudio,350.0,2.0,07/05/2025
+1826,Bruno Lima,Recife,Cadeira Gamer,Móveis,900.0,3.0,12/08/2025
+1969,Helena Martins,Curitiba,Fone,Áudio,200.0,5.0,27/12/2025
+1057,Diego Santos,Rio de Janeiro,Mouse,Informática,80.0,3.0,07/09/2025
+382,Bruno Lima,Salvador,Mesa,Móveis,600.0,2.0,05/08/2025
+856,Ana Souza,Fortaleza,Teclado,Informática,150.0,3.0,10/07/2025
+579,Juliana Almeida,Recife,Notebook,Informática,3500.0,4.0,13/11/2025
+357,Carla Mendes,Manaus,Fone,Áudio,200.0,1.0,18/06/2025
+1501,Igor Oliveira,Brasília,Cadeira Gamer,Móveis,900.0,1.0,05/02/2025
+1721,Elisa Costa,Manaus,Teclado,Informática,150.0,3.0,09/02/2025
+1389,Igor Oliveira,Belo Horizonte,Caixa de Som,Áudio,350.0,2.0,20/02/2025
+582,Igor Oliveira,Curitiba,Teclado,Informática,150.0,,09/01/2025
+1201,Ana Souza,Fortaleza,Cadeira Gamer,Móveis,900.0,1.0,23/12/2025
+1298,Carla Mendes,São Paulo,Cadeira Gamer,Móveis,900.0,3.0,21/07/2025
+1680,Diego Santos,Fortaleza,Notebook,Informática,3500.0,2.0,06/07/2025
+758,Gustavo Rocha,Belo Horizonte,Mesa,Móveis,600.0,2.0,01/02/2025
+703,Gustavo Rocha,Rio de Janeiro,Notebook,Informática,3500.0,1.0,28/04/2025
+1986,Ana Souza,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,25/11/2025
+1868,Fábio Costa,Curitiba,Notebook,Informática,3500.0,,02/02/2025
+1345,Igor Oliveira,São Paulo,Caixa de Som,Áudio,350.0,5.0,13/09/2025
+1469,Fábio Costa,sao paulo,Mouse,Informática,80.0,3.0,23/10/2025
+298,Carla Mendes,Manaus,Fone,Áudio,200.0,1.0,10/07/2025
+886,Juliana Almeida,Natal,Fone,Áudio,200.0,2.0,19/01/2025
+1299,Fábio Costa,Salvador,Fone,Áudio,200.0,2.0,30/06/2025
+1247,Igor Oliveira,Curitiba,Mouse,Informática,80.0,5.0,03/04/2025
+1849,Elisa Costa,Natal,Mouse,Informática,80.0,4.0,14/04/2025
+799,Carla Mendes,Natal,Notebook,Informática,3500.0,2.0,12/01/2025
+157,Elisa Costa,sao paulo,Caixa de Som,Áudio,350.0,2.0,31/10/2025
+261,Fábio Costa,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,2.0,23/11/2025
+1328,Ana Souza,sao paulo,Mesa,Móveis,600.0,3.0,19/11/2025
+1835,Helena Martins,Natal,Fone,Áudio,200.0,3.0,21/08/2025
+1597,Juliana Almeida,Belo Horizonte,Cadeira Gamer,Móveis,900.0,5.0,27/03/2025
+889,HELENA MARTINS,Belo Horizonte,Teclado,Informática,150.0,3.0,19/02/2025
+36,Elisa Costa,Brasília,Notebook,Informática,3500.0,1.0,05/07/2025
+289,Elisa Costa,Natal,Notebook,Informática,3500.0,5.0,06/03/2025
+1030,Elisa Costa,Brasília,Mesa,Móveis,600.0,3.0,13/02/2025
+89,CARLA MENDES,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,13/01/2025
+585,Bruno Lima,Fortaleza,Teclado,Informática,150.0,4.0,23/07/2025
+928,Ana Souza,Rio de Janeiro,Mouse,Informática,80.0,1.0,02/01/2025
+1523,Igor Oliveira,Belo Horizonte,Fone,Áudio,200.0,3.0,22/10/2025
+964,Bruno Lima,São Paulo,Mesa,Móveis,600.0,2.0,11/07/2025
+363,Carla Mendes,Natal,Caixa de Som,Áudio,350.0,4.0,13/11/2025
+297,Bruno Lima,Curitiba,Caixa de Som,Áudio,350.0,1.0,13/02/2025
+92,Diego Santos,Brasília,Caixa de Som,Áudio,350.0,4.0,29/08/2025
+1670,Fábio Costa,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,27/02/2025
+572,Helena Martins,Manaus,Caixa de Som,Áudio,350.0,3.0,06/05/2025
+1672,Igor Oliveira,São Paulo,Fone,Áudio,200.0,1.0,28/05/2025
+1745,DIEGO SANTOS,Salvador,Notebook,Informática,3500.0,4.0,31/03/2025
+25,Carla Mendes,Manaus,Teclado,Informática,150.0,4.0,23/04/2025
+503,Helena Martins,Belo Horizonte,Notebook,Informática,3500.0,3.0,23/07/2025
+379,Helena Martins,Belo Horizonte,Notebook,Informática,3500.0,4.0,27/05/2025
+483,Igor Oliveira,Brasília,Fone,Áudio,200.0,5.0,12/03/2025
+827,Bruno Lima,Salvador,Notebook,Informática,3500.0,5.0,07/08/2025
+621,Juliana Almeida,Belo Horizonte,Caixa de Som,Áudio,350.0,3.0,30/11/2025
+863,Juliana Almeida,São Paulo,Caixa de Som,Áudio,350.0,2.0,26/09/2025
+314,Gustavo Rocha,Recife,Cadeira Gamer,Móveis,900.0,5.0,05/12/2025
+441,BRUNO LIMA,São Paulo,Caixa de Som,Áudio,350.0,5.0,15/01/2025
+103,Fábio Costa,Natal,Notebook,Informática,3500.0,3.0,07/12/2025
+627,Diego Santos,Recife,Notebook,Informática,3500.0,3.0,25/08/2025
+1242,Igor Oliveira,Rio de Janeiro,Notebook,Informática,3500.0,1.0,21/04/2025
+738,Ana Souza,São Paulo,Fone,Áudio,200.0,1.0,18/09/2025
+857,Helena Martins,Rio de Janeiro,Teclado,Informática,150.0,2.0,24/05/2025
+1511,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,4.0,02/02/2025
+1742,Diego Santos,Natal,Cadeira Gamer,Móveis,900.0,1.0,16/02/2025
+810,Bruno Lima,Brasília,Mouse,Informática,80.0,3.0,19/06/2025
+1339,Igor Oliveira,Curitiba,Mouse,Informática,80.0,-1.0,13/07/2025
+1603,Bruno Lima,São Paulo,Mesa,Móveis,600.0,4.0,04/06/2025
+61,Juliana Almeida,Manaus,Mouse,Informática,80.0,1.0,30/01/2025
+924,Helena Martins,Brasília,Caixa de Som,Áudio,350.0,5.0,24/02/2025
+1385,Fábio Costa,São Paulo,Mouse,Informática,80.0,2.0,27/02/2025
+606,Elisa Costa,Recife,Notebook,Informática,3500.0,3.0,03/01/2025
+501,Juliana Almeida,Brasília,Caixa de Som,Áudio,350.0,5.0,15/02/2025
+1117,Elisa Costa,Manaus,Notebook,Informática,3500.0,5.0,09/10/2025
+5,Igor Oliveira,Curitiba,Mesa,Móveis,600.0,2.0,12/04/2025
+868,Carla Mendes,Recife,Mesa,Móveis,600.0,5.0,17/08/2025
+884,Carla Mendes,São Paulo,Fone,Áudio,200.0,4.0,13/06/2025
+1160,Juliana Almeida,Brasília,Notebook,Informática,3500.0,5.0,29/06/2025
+1191,Gustavo Rocha,Brasília,Teclado,Informática,150.0,5.0,10/02/2025
+1001,Fábio Costa,Manaus,Caixa de Som,Áudio,350.0,2.0,29/12/2025
+1850,Ana Souza,Rio de Janeiro,Notebook,Informática,3500.0,4.0,20/06/2025
+530,Ana Souza,Brasília,Cadeira Gamer,Móveis,900.0,5.0,11/05/2025
+1853,Juliana Almeida,Recife,Mesa,Móveis,600.0,2.0,30/10/2025
+1302,Gustavo Rocha,Belo Horizonte,Mouse,Informática,80.0,1.0,24/06/2025
+506,Carla Mendes,Manaus,Mesa,Móveis,600.0,4.0,10/09/2025
+986,Elisa Costa,Brasília,Caixa de Som,Áudio,350.0,5.0,01/02/2025
+1381,Carla Mendes,Natal,Mesa,Móveis,600.0,1.0,19/07/2025
+594,Juliana Almeida,Belo Horizonte,Notebook,Informática,3500.0,4.0,17/04/2025
+1204,Gustavo Rocha,São Paulo,Caixa de Som,Áudio,350.0,1.0,09/05/2025
+896,Gustavo Rocha,Manaus,Caixa de Som,Áudio,350.0,3.0,15/12/2025
+1151,Igor Oliveira,Curitiba,Caixa de Som,Áudio,350.0,4.0,01/05/2025
+564,Fábio Costa,Salvador,Mouse,Informática,80.0,4.0,10/10/2025
+712,Elisa Costa,São Paulo,Mesa,Móveis,600.0,3.0,08/11/2025
+1966,Fábio Costa,São Paulo,Cadeira Gamer,Móveis,900.0,2.0,03/11/2025
+1355,Bruno Lima,Salvador,Teclado,Informática,150.0,3.0,19/01/2025
+251,Carla Mendes,Rio de Janeiro,Fone,Áudio,200.0,1.0,04/12/2025
+1193,Gustavo Rocha,Brasília,Caixa de Som,Áudio,350.0,1.0,18/05/2025
+977,Elisa Costa,Manaus,Fone,Áudio,200.0,3.0,20/09/2025
+1439,Fábio Costa,Curitiba,Mesa,Móveis,600.0,2.0,16/07/2025
+1234,Diego Santos,Rio de Janeiro,Mouse,Informática,80.0,4.0,17/01/2025
+280,Diego Santos,Natal,Notebook,Informática,3500.0,3.0,03/07/2025
+1638,Gustavo Rocha,Fortaleza,Teclado,Informática,150.0,1.0,04/07/2025
+1796,Helena Martins,São Paulo,Mesa,Móveis,600.0,2.0,03/12/2025
+926,Elisa Costa,Belo Horizonte,Fone,Áudio,200.0,1.0,29/07/2025
+1212,Fábio Costa,São Paulo,Fone,Áudio,200.0,2.0,11/08/2025
+1637,Fábio Costa,,Fone,Áudio,200.0,1.0,11/03/2025
+416,Fábio Costa,Curitiba,Mouse,Informática,80.0,3.0,29/09/2025
+1950,Helena Martins,São Paulo,Cadeira Gamer,Móveis,900.0,4.0,03/02/2025
+1770,Elisa Costa,Belo Horizonte,Cadeira Gamer,Móveis,900.0,1.0,12/04/2025
+844,Elisa Costa,Fortaleza,Caixa de Som,Áudio,350.0,1.0,01/11/2025
+1195,Elisa Costa,Natal,Mesa,Móveis,600.0,4.0,20/08/2025
+1632,Helena Martins,Rio de Janeiro,Caixa de Som,Áudio,350.0,5.0,22/05/2025
+1346,Diego Santos,Natal,Cadeira Gamer,Móveis,900.0,4.0,02/05/2025
+691,Elisa Costa,Fortaleza,Teclado,Informática,150.0,5.0,15/06/2025
+1250,Gustavo Rocha,Curitiba,Caixa de Som,Áudio,350.0,3.0,10/07/2025
+1688,Carla Mendes,Curitiba,Fone,Áudio,200.0,5.0,14/01/2025
+1411,Fábio Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,04/04/2025
+1464,Juliana Almeida,Belo Horizonte,Mesa,Móveis,600.0,4.0,31/03/2025
+1805,Diego Santos,Recife,Cadeira Gamer,Móveis,900.0,1.0,09/02/2025
+1679,Juliana Almeida,,Cadeira Gamer,Móveis,900.0,2.0,25/07/2025
+437,Elisa Costa,sao paulo,Fone,Áudio,200.0,3.0,10/10/2025
+848,Bruno Lima,Curitiba,Caixa de Som,Áudio,350.0,2.0,03/08/2025
+1266,Gustavo Rocha,São Paulo,Fone,Áudio,200.0,3.0,20/11/2025
+819,Carla Mendes,Rio de Janeiro,Mouse,Informática,80.0,5.0,12/07/2025
+683,Diego Santos,Belo Horizonte,Fone,Áudio,200.0,3.0,09/03/2025
+763,Igor Oliveira,Fortaleza,Cadeira Gamer,Móveis,900.0,2.0,03/03/2025
+527,Helena Martins,São Paulo,Notebook,Informática,3500.0,4.0,19/09/2025
+730,Ana Souza,Belo Horizonte,Fone,Áudio,200.0,4.0,12/03/2025
+1489,FÁBIO COSTA,sao paulo,Fone,Áudio,200.0,2.0,08/12/2025
+1877,Carla Mendes,Fortaleza,Fone,Áudio,200.0,3.0,20/02/2025
+702,Gustavo Rocha,Belo Horizonte,Caixa de Som,Áudio,350.0,4.0,03/03/2025
+41,Diego Santos,Salvador,Caixa de Som,Áudio,350.0,4.0,20/12/2025
+1873,Bruno Lima,Rio de Janeiro,Caixa de Som,Áudio,350.0,5.0,23/08/2025
+768,Ana Souza,Curitiba,Teclado,Informática,150.0,4.0,31/03/2025
+891,Diego Santos,Salvador,Mouse,Informática,80.0,4.0,01/07/2025
+759,Fábio Costa,Curitiba,Teclado,Informática,150.0,3.0,14/05/2025
+1885,Igor Oliveira,Rio de Janeiro,Mouse,Informática,80.0,1.0,06/01/2025
+1589,Carla Mendes,Recife,Fone,Áudio,200.0,3.0,05/10/2025
+1449,Fábio Costa,Rio de Janeiro,Mesa,Móveis,600.0,5.0,05/09/2025
+1122,Elisa Costa,Manaus,Notebook,Informática,3500.0,5.0,20/09/2025
+794,Diego Santos,Recife,Mouse,Informática,80.0,5.0,16/10/2025
+1185,Helena Martins,Manaus,Teclado,Informática,150.0,1.0,27/05/2025
+1999,Juliana Almeida,Rio de Janeiro,Fone,Áudio,200.0,1.0,17/08/2025
+1555,Diego Santos,Salvador,Mouse,Informática,80.0,5.0,25/06/2025
+1482,Elisa Costa,Salvador,Teclado,Informática,150.0,2.0,23/04/2025
+407,Elisa Costa,Recife,Fone,Áudio,200.0,5.0,01/06/2025
+907,Elisa Costa,Belo Horizonte,Fone,Áudio,200.0,1.0,26/06/2025
+1419,Fábio Costa,Brasília,Cadeira Gamer,Móveis,900.0,5.0,03/02/2025
+56,Bruno Lima,Brasília,Caixa de Som,Áudio,350.0,2.0,08/01/2025
+1807,Bruno Lima,Fortaleza,Teclado,Informática,150.0,2.0,30/10/2025
+736,Carla Mendes,Fortaleza,Caixa de Som,Áudio,350.0,2.0,18/10/2025
+375,Gustavo Rocha,São Paulo,Teclado,Informática,150.0,4.0,14/01/2025
+1333,Carla Mendes,Curitiba,Fone,Áudio,200.0,4.0,07/10/2025
+236,Elisa Costa,Fortaleza,Teclado,Informática,150.0,3.0,29/01/2025
+1753,Gustavo Rocha,São Paulo,Caixa de Som,Áudio,350.0,4.0,15/08/2025
+1692,Elisa Costa,Manaus,Cadeira Gamer,Móveis,900.0,3.0,16/09/2025
+1647,Igor Oliveira,Natal,Caixa de Som,Áudio,350.0,5.0,07/04/2025
+460,Gustavo Rocha,Fortaleza,Fone,Áudio,200.0,1.0,07/07/2025
+1547,Bruno Lima,Brasília,Teclado,Informática,150.0,4.0,27/04/2025
+972,Juliana Almeida,Belo Horizonte,Caixa de Som,Áudio,350.0,2.0,01/04/2025
+1579,DIEGO SANTOS,Brasília,Fone,Áudio,200.0,3.0,25/10/2025
+1549,Helena Martins,São Paulo,Cadeira Gamer,Móveis,900.0,4.0,27/10/2025
+1703,Ana Souza,Belo Horizonte,Notebook,Informática,3500.0,3.0,30/10/2025
+847,Juliana Almeida,Natal,Caixa de Som,Áudio,350.0,5.0,25/12/2025
+329,Diego Santos,Curitiba,Caixa de Som,Áudio,350.0,5.0,24/02/2025
+1739,Bruno Lima,sao paulo,Teclado,Informática,150.0,2.0,10/12/2025
+1312,Bruno Lima,Belo Horizonte,Mouse,Informática,80.0,2.0,07/04/2025
+1169,Igor Oliveira,Recife,Fone,Áudio,200.0,4.0,28/10/2025
+642,Helena Martins,Brasília,Teclado,Informática,150.0,5.0,25/06/2025
+13,Diego Santos,Salvador,Notebook,Informática,3500.0,1.0,05/12/2025
+1412,Bruno Lima,Recife,Cadeira Gamer,Móveis,900.0,1.0,16/01/2025
+191,Diego Santos,Salvador,Notebook,Informática,3500.0,5.0,18/12/2025
+223,Igor Oliveira,Manaus,Teclado,Informática,150.0,4.0,20/06/2025
+1526,Carla Mendes,Fortaleza,Caixa de Som,Áudio,350.0,5.0,01/08/2025
+1642,Elisa Costa,Salvador,Caixa de Som,Áudio,350.0,3.0,17/12/2025
+1203,Helena Martins,Belo Horizonte,Notebook,Informática,3500.0,2.0,06/10/2025
+945,Fábio Costa,São Paulo,Teclado,Informática,150.0,5.0,02/12/2025
+223,Igor Oliveira,Manaus,Teclado,Informática,150.0,4.0,20/06/2025
+1789,Elisa Costa,Belo Horizonte,Mesa,Móveis,600.0,5.0,02/04/2025
+196,Elisa Costa,Curitiba,Cadeira Gamer,Móveis,900.0,3.0,19/12/2025
+716,Bruno Lima,Manaus,Fone,Áudio,200.0,1.0,01/11/2025
+1698,JULIANA ALMEIDA,Recife,Cadeira Gamer,Móveis,900.0,5.0,26/02/2025
+1618,Bruno Lima,Brasília,Cadeira Gamer,Móveis,900.0,4.0,15/10/2025
+94,Gustavo Rocha,Fortaleza,Fone,Áudio,200.0,3.0,09/04/2025
+1235,Ana Souza,Natal,Mouse,Informática,80.0,4.0,20/02/2025
+208,Ana Souza,Manaus,Caixa de Som,Áudio,350.0,4.0,21/09/2025
+1096,Juliana Almeida,Salvador,Mouse,Informática,80.0,3.0,07/08/2025
+1069,Diego Santos,Curitiba,Fone,Áudio,200.0,3.0,02/03/2025
+1370,Igor Oliveira,Manaus,Teclado,Informática,150.0,3.0,03/06/2025
+1426,Ana Souza,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,2.0,27/11/2025
+1134,Bruno Lima,Rio de Janeiro,Teclado,Informática,150.0,1.0,21/03/2025
+1909,Carla Mendes,Recife,Notebook,Informática,3500.0,2.0,06/08/2025
+488,ELISA COSTA,Brasília,Mouse,Informática,80.0,4.0,02/06/2025
+1902,Ana Souza,Recife,Teclado,Informática,150.0,3.0,21/10/2025
+309,Ana Souza,Rio de Janeiro,Notebook,Informática,3500.0,5.0,14/03/2025
+1827,Elisa Costa,Brasília,Mouse,Informática,80.0,5.0,07/03/2025
+1824,Carla Mendes,Recife,Fone,Áudio,200.0,5.0,18/12/2025
+1327,Ana Souza,Manaus,Mesa,Móveis,600.0,4.0,22/07/2025
+970,Ana Souza,Manaus,Mouse,Informática,80.0,1.0,13/09/2025
+57,Helena Martins,,Cadeira Gamer,Móveis,900.0,4.0,06/09/2025
+1259,Juliana Almeida,Brasília,Teclado,Informática,150.0,2.0,07/07/2025
+192,Gustavo Rocha,sao paulo,Fone,Áudio,200.0,5.0,12/04/2025
+434,Igor Oliveira,Belo Horizonte,Caixa de Som,Áudio,350.0,3.0,05/03/2025
+308,Carla Mendes,Natal,Notebook,Informática,3500.0,4.0,03/04/2025
+1166,Fábio Costa,Brasília,Notebook,Informática,3500.0,3.0,24/03/2025
+2000,Gustavo Rocha,Fortaleza,Notebook,Informática,3500.0,1.0,18/01/2025
+1173,Ana Souza,Curitiba,Mesa,Móveis,600.0,5.0,28/01/2025
+1522,Gustavo Rocha,sao paulo,Cadeira Gamer,Móveis,900.0,1.0,22/06/2025
+1766,Juliana Almeida,Fortaleza,Teclado,Informática,150.0,3.0,30/03/2025
+1159,Fábio Costa,São Paulo,Caixa de Som,Áudio,350.0,4.0,12/05/2025
+1714,Igor Oliveira,Fortaleza,Teclado,Informática,150.0,2.0,12/09/2025
+511,Gustavo Rocha,Rio de Janeiro,Teclado,Informática,150.0,2.0,14/02/2025
+1608,Igor Oliveira,Rio de Janeiro,Notebook,Informática,3500.0,3.0,13/03/2025
+601,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,4.0,27/04/2025
+757,Gustavo Rocha,Rio de Janeiro,Mouse,Informática,80.0,5.0,23/11/2025
+1206,Diego Santos,Recife,Fone,Áudio,200.0,1.0,18/01/2025
+1615,Fábio Costa,Curitiba,Mesa,Móveis,600.0,2.0,29/01/2025
+922,Carla Mendes,Curitiba,Mesa,Móveis,600.0,1.0,25/12/2025
+948,Helena Martins,Fortaleza,Fone,Áudio,200.0,4.0,08/05/2025
+1190,Gustavo Rocha,Curitiba,Mouse,Informática,80.0,2.0,27/11/2025
+1952,BRUNO LIMA,Brasília,Mesa,Móveis,600.0,5.0,12/12/2025
+149,Bruno Lima,Natal,Cadeira Gamer,Móveis,900.0,2.0,12/04/2025
+611,Gustavo Rocha,sao paulo,Caixa de Som,Áudio,350.0,3.0,16/06/2025
+1104,Ana Souza,Belo Horizonte,Mesa,Móveis,600.0,4.0,23/12/2025
+404,Elisa Costa,Rio de Janeiro,Teclado,Informática,150.0,4.0,23/09/2025
+617,Helena Martins,Natal,Teclado,Informática,150.0,5.0,07/05/2025
+141,Helena Martins,São Paulo,Caixa de Som,Áudio,350.0,5.0,11/02/2025
+51,Ana Souza,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,1.0,28/08/2025
+1430,Fábio Costa,Salvador,Mouse,Informática,80.0,5.0,15/12/2025
+1863,Bruno Lima,Recife,Teclado,Informática,150.0,2.0,20/12/2025
+1524,Ana Souza,Natal,Caixa de Som,Áudio,350.0,2.0,20/04/2025
+522,Igor Oliveira,Recife,Caixa de Som,Áudio,350.0,5.0,11/02/2025
+869,Fábio Costa,,Mesa,Móveis,600.0,3.0,29/06/2025
+170,Fábio Costa,Rio de Janeiro,Fone,Áudio,200.0,5.0,09/04/2025
+1971,Helena Martins,Rio de Janeiro,Caixa de Som,Áudio,350.0,3.0,10/12/2025
+337,Juliana Almeida,Fortaleza,Fone,Áudio,200.0,3.0,22/11/2025
+1384,Diego Santos,Manaus,Cadeira Gamer,Móveis,900.0,3.0,04/06/2025
+654,Bruno Lima,Salvador,Mouse,Informática,80.0,4.0,23/08/2025
+724,Elisa Costa,Rio de Janeiro,Teclado,Informática,150.0,5.0,12/02/2025
+967,Diego Santos,Fortaleza,Mouse,Informática,80.0,1.0,23/08/2025
+776,Gustavo Rocha,Recife,Mesa,Móveis,600.0,1.0,10/08/2025
+1112,Igor Oliveira,Manaus,Notebook,Informática,3500.0,2.0,03/11/2025
+439,Carla Mendes,Belo Horizonte,Mesa,Móveis,600.0,5.0,25/10/2025
+169,Elisa Costa,Brasília,Teclado,Informática,150.0,1.0,06/06/2025
+380,Ana Souza,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,1.0,12/11/2025
+499,Helena Martins,Recife,Cadeira Gamer,Móveis,900.0,2.0,01/12/2025
+705,Carla Mendes,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,5.0,10/03/2025
+1676,Helena Martins,Fortaleza,Caixa de Som,Áudio,350.0,2.0,05/02/2025
+852,Helena Martins,São Paulo,Mesa,Móveis,600.0,2.0,08/11/2025
+1142,Igor Oliveira,Recife,Notebook,Informática,3500.0,3.0,24/12/2025
+1274,Carla Mendes,Belo Horizonte,Cadeira Gamer,Móveis,900.0,4.0,24/12/2025
+224,Diego Santos,Brasília,Cadeira Gamer,Móveis,900.0,5.0,14/06/2025
+305,Juliana Almeida,Natal,Caixa de Som,Áudio,350.0,5.0,15/10/2025
+493,Diego Santos,sao paulo,Fone,Áudio,200.0,,03/09/2025
+688,Ana Souza,Rio de Janeiro,Teclado,Informática,150.0,4.0,25/10/2025
+1111,Igor Oliveira,Salvador,Caixa de Som,Áudio,350.0,2.0,03/12/2025
+402,Gustavo Rocha,Curitiba,Caixa de Som,Áudio,350.0,4.0,08/07/2025
+1291,Helena Martins,São Paulo,Teclado,Informática,150.0,1.0,28/01/2025
+1577,Igor Oliveira,Brasília,Fone,Áudio,200.0,2.0,04/02/2025
+1453,Bruno Lima,Manaus,Fone,Áudio,200.0,5.0,06/12/2025
+666,Igor Oliveira,Manaus,Mouse,Informática,80.0,4.0,16/07/2025
+1935,Igor Oliveira,Belo Horizonte,Notebook,Informática,3500.0,1.0,04/12/2025
+397,Diego Santos,São Paulo,Notebook,Informática,3500.0,2.0,31/05/2025
+133,Diego Santos,Salvador,Mouse,Informática,80.0,4.0,07/09/2025
+1858,Elisa Costa,Brasília,Notebook,Informática,3500.0,4.0,24/03/2025
+873,Igor Oliveira,São Paulo,Fone,Áudio,200.0,1.0,29/07/2025
+1784,Igor Oliveira,São Paulo,Notebook,Informática,3500.0,1.0,18/02/2025
+1738,Elisa Costa,Rio de Janeiro,Teclado,Informática,150.0,4.0,05/11/2025
+1538,Diego Santos,Salvador,Caixa de Som,Áudio,350.0,1.0,17/11/2025
+1864,Carla Mendes,Natal,Mouse,Informática,80.0,4.0,13/04/2025
+243,Fábio Costa,Natal,Notebook,Informática,3500.0,3.0,15/08/2025
+1428,Helena Martins,Manaus,Fone,Áudio,200.0,3.0,18/03/2025
+80,Ana Souza,São Paulo,Caixa de Som,Áudio,350.0,3.0,22/05/2025
+1776,Gustavo Rocha,Belo Horizonte,Fone,Áudio,200.0,4.0,11/09/2025
+1895,Igor Oliveira,Manaus,Fone,Áudio,200.0,3.0,06/03/2025
+1445,Gustavo Rocha,Fortaleza,Mesa,Móveis,600.0,2.0,19/08/2025
+936,Elisa Costa,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,3.0,15/11/2025
+143,Diego Santos,Brasília,Caixa de Som,Áudio,350.0,1.0,16/01/2025
+1542,Ana Souza,Rio de Janeiro,Mesa,Móveis,600.0,1.0,21/08/2025
+1657,Igor Oliveira,Natal,Notebook,Informática,3500.0,1.0,04/12/2025
+853,Carla Mendes,Natal,Teclado,Informática,150.0,5.0,26/07/2025
+620,Helena Martins,Fortaleza,Caixa de Som,Áudio,350.0,4.0,18/06/2025
+1343,Diego Santos,São Paulo,Notebook,Informática,3500.0,5.0,09/03/2025
+1834,Elisa Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,5.0,27/12/2025
+22,Helena Martins,Belo Horizonte,Cadeira Gamer,Móveis,900.0,3.0,26/11/2025
+1089,Gustavo Rocha,Fortaleza,Caixa de Som,Áudio,350.0,5.0,04/09/2025
+220,Elisa Costa,São Paulo,Teclado,Informática,150.0,3.0,17/09/2025
+878,Bruno Lima,São Paulo,Cadeira Gamer,Móveis,900.0,5.0,27/10/2025
+1450,Bruno Lima,Belo Horizonte,Cadeira Gamer,Móveis,900.0,5.0,20/12/2025
+520,Fábio Costa,Curitiba,Fone,Áudio,200.0,5.0,07/11/2025
+1268,Igor Oliveira,Brasília,Mouse,Informática,80.0,2.0,17/06/2025
+1979,Gustavo Rocha,Rio de Janeiro,Mouse,Informática,80.0,3.0,23/11/2025
+1093,Ana Souza,Natal,Mouse,Informática,80.0,5.0,03/01/2025
+1397,Bruno Lima,São Paulo,Mouse,Informática,80.0,5.0,21/05/2025
+1774,Helena Martins,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,11/12/2025
+1171,Bruno Lima,Brasília,Fone,Áudio,200.0,2.0,09/05/2025
+413,Fábio Costa,Fortaleza,Notebook,Informática,3500.0,4.0,01/05/2025
+179,Bruno Lima,Rio de Janeiro,Teclado,Informática,150.0,4.0,02/09/2025
+1643,Juliana Almeida,Fortaleza,Notebook,Informática,3500.0,2.0,01/10/2025
+1188,Igor Oliveira,Fortaleza,Caixa de Som,Áudio,350.0,2.0,04/01/2025
+1009,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,1.0,12/05/2025
+1361,Juliana Almeida,Salvador,Fone,Áudio,200.0,4.0,19/12/2025
+596,Igor Oliveira,Fortaleza,Mesa,Móveis,600.0,4.0,19/07/2025
+93,Diego Santos,Brasília,Teclado,Informática,150.0,1.0,06/06/2025
+837,Gustavo Rocha,Manaus,Mesa,Móveis,600.0,4.0,01/02/2025
+1786,Ana Souza,São Paulo,Fone,Áudio,200.0,3.0,03/11/2025
+1537,Igor Oliveira,Brasília,Teclado,Informática,150.0,4.0,04/10/2025
+1,Ana Souza,Salvador,Fone,Áudio,200.0,2.0,27/02/2025
+123,Diego Santos,Salvador,Cadeira Gamer,Móveis,900.0,5.0,13/05/2025
+1838,Ana Souza,Curitiba,Mesa,Móveis,600.0,1.0,10/01/2025
+1342,Helena Martins,Salvador,Teclado,Informática,150.0,2.0,08/06/2025
+942,Fábio Costa,Natal,Mesa,Móveis,600.0,1.0,14/07/2025
+60,Carla Mendes,Brasília,Fone,Áudio,200.0,3.0,07/09/2025
+569,Ana Souza,Salvador,Fone,Áudio,200.0,5.0,16/03/2025
+1491,Ana Souza,Salvador,Cadeira Gamer,Móveis,900.0,3.0,20/06/2025
+1215,Helena Martins,Natal,Caixa de Som,Áudio,350.0,2.0,20/12/2025
+360,Diego Santos,Brasília,Teclado,Informática,150.0,2.0,06/09/2025
+950,Igor Oliveira,Recife,Fone,Áudio,200.0,4.0,22/03/2025
+1334,Ana Souza,Belo Horizonte,Teclado,Informática,150.0,4.0,19/08/2025
+1606,Juliana Almeida,Belo Horizonte,Cadeira Gamer,Móveis,900.0,5.0,29/05/2025
+1138,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,4.0,04/04/2025
+1550,Juliana Almeida,Recife,Mouse,Informática,80.0,2.0,21/04/2025
+1462,Elisa Costa,Belo Horizonte,Notebook,Informática,3500.0,5.0,23/05/2025
+1857,Fábio Costa,sao paulo,Mesa,Móveis,600.0,4.0,27/11/2025
+1804,Igor Oliveira,Natal,Mesa,Móveis,600.0,2.0,03/01/2025
+1239,Helena Martins,São Paulo,Caixa de Som,Áudio,350.0,3.0,10/02/2025
+464,Bruno Lima,Belo Horizonte,Fone,Áudio,200.0,1.0,09/11/2025
+631,Helena Martins,Natal,Cadeira Gamer,Móveis,900.0,4.0,03/11/2025
+1901,ANA SOUZA,Rio de Janeiro,Teclado,Informática,150.0,4.0,05/03/2025
+834,Diego Santos,Salvador,Cadeira Gamer,Móveis,900.0,5.0,15/05/2025
+34,Carla Mendes,sao paulo,Mouse,Informática,80.0,5.0,11/07/2025
+615,Carla Mendes,Curitiba,Mouse,Informática,80.0,3.0,02/02/2025
+287,Bruno Lima,Recife,Cadeira Gamer,Móveis,900.0,4.0,18/12/2025
+180,Juliana Almeida,São Paulo,Cadeira Gamer,Móveis,900.0,2.0,07/02/2025
+1248,Carla Mendes,Manaus,Teclado,Informática,150.0,5.0,03/12/2025
+1936,Diego Santos,Natal,Teclado,Informática,150.0,4.0,16/04/2025
+1033,Juliana Almeida,São Paulo,Notebook,Informática,3500.0,5.0,03/04/2025
+1456,Fábio Costa,Curitiba,Cadeira Gamer,Móveis,900.0,3.0,21/10/2025
+1908,Gustavo Rocha,Rio de Janeiro,Fone,Áudio,200.0,1.0,06/08/2025
+1733,Diego Santos,Salvador,Mouse,Informática,80.0,4.0,15/01/2025
+84,Juliana Almeida,Manaus,Caixa de Som,Áudio,350.0,2.0,09/07/2025
+1801,Bruno Lima,Fortaleza,Notebook,Informática,3500.0,1.0,17/03/2025
+1348,Diego Santos,Manaus,Mesa,Móveis,600.0,3.0,04/01/2025
+554,Elisa Costa,Belo Horizonte,Caixa de Som,Áudio,350.0,4.0,26/04/2025
+1944,ANA SOUZA,São Paulo,Teclado,Informática,150.0,3.0,03/04/2025
+1590,Ana Souza,Salvador,Cadeira Gamer,Móveis,900.0,2.0,16/08/2025
+1256,Elisa Costa,Manaus,Notebook,Informática,3500.0,5.0,20/12/2025
+770,Bruno Lima,São Paulo,Notebook,Informática,3500.0,1.0,13/03/2025
+1896,Igor Oliveira,Manaus,Mouse,Informática,80.0,3.0,17/02/2025
+1749,Fábio Costa,Salvador,Teclado,Informática,150.0,1.0,01/09/2025
+1604,Helena Martins,Fortaleza,Cadeira Gamer,Móveis,900.0,2.0,16/03/2025
+1720,Helena Martins,Curitiba,Mesa,Móveis,600.0,2.0,29/09/2025
+1652,Elisa Costa,São Paulo,Mouse,Informática,80.0,1.0,30/12/2025
+1572,Juliana Almeida,Manaus,Cadeira Gamer,Móveis,900.0,5.0,19/05/2025
+293,Diego Santos,Curitiba,Cadeira Gamer,Móveis,900.0,3.0,20/08/2025
+978,Diego Santos,Brasília,Fone,Áudio,200.0,2.0,11/10/2025
+1106,Bruno Lima,Rio de Janeiro,Mesa,Móveis,600.0,3.0,11/08/2025
+669,Elisa Costa,sao paulo,Caixa de Som,Áudio,350.0,3.0,23/04/2025
+1568,Ana Souza,Recife,Fone,Áudio,200.0,4.0,26/10/2025
+1741,Juliana Almeida,Manaus,Mesa,Móveis,600.0,3.0,07/12/2025
+1946,Gustavo Rocha,Rio de Janeiro,Teclado,Informática,150.0,1.0,13/05/2025
+1631,Diego Santos,São Paulo,Cadeira Gamer,Móveis,900.0,1.0,19/12/2025
+487,Elisa Costa,Manaus,Mouse,Informática,80.0,3.0,07/05/2025
+1077,Helena Martins,Recife,Cadeira Gamer,Móveis,900.0,2.0,07/11/2025
+894,Juliana Almeida,Natal,Caixa de Som,Áudio,350.0,5.0,21/11/2025
+1465,Elisa Costa,Brasília,Teclado,Informática,150.0,4.0,31/03/2025
+1983,Juliana Almeida,Brasília,Mouse,Informática,80.0,5.0,13/05/2025
+1136,Ana Souza,Recife,Caixa de Som,Áudio,350.0,3.0,05/10/2025
+1177,Ana Souza,São Paulo,Mesa,Móveis,600.0,3.0,29/03/2025
+504,Elisa Costa,Natal,Notebook,Informática,3500.0,5.0,05/01/2025
+1813,Igor Oliveira,Natal,Fone,Áudio,200.0,4.0,06/02/2025
+798,Fábio Costa,Belo Horizonte,Mouse,Informática,80.0,3.0,08/03/2025
+1844,Carla Mendes,Brasília,Cadeira Gamer,Móveis,900.0,4.0,29/11/2025
+535,Igor Oliveira,Belo Horizonte,Notebook,Informática,3500.0,3.0,16/12/2025
+505,Elisa Costa,Recife,Notebook,Informática,3500.0,5.0,21/06/2025
+271,Fábio Costa,Manaus,Notebook,Informática,3500.0,3.0,18/12/2025
+225,Gustavo Rocha,São Paulo,Cadeira Gamer,Móveis,900.0,3.0,30/04/2025
+1463,Elisa Costa,São Paulo,Teclado,Informática,150.0,1.0,21/05/2025
+478,Juliana Almeida,Curitiba,Mesa,Móveis,600.0,2.0,19/11/2025
+1027,Fábio Costa,São Paulo,Teclado,Informática,150.0,5.0,13/12/2025
+1487,Elisa Costa,Salvador,Fone,Áudio,200.0,4.0,05/04/2025
+53,Helena Martins,Belo Horizonte,Mouse,Informática,80.0,4.0,02/10/2025
+785,Igor Oliveira,Fortaleza,Teclado,Informática,150.0,4.0,17/10/2025
+850,Bruno Lima,Salvador,Notebook,Informática,3500.0,5.0,16/10/2025
+923,Bruno Lima,Salvador,Mesa,Móveis,600.0,1.0,13/11/2025
+1761,Carla Mendes,São Paulo,Fone,Áudio,200.0,4.0,16/08/2025
+1653,Carla Mendes,Brasília,Mouse,Informática,80.0,3.0,07/03/2025
+1163,Juliana Almeida,Salvador,Notebook,Informática,3500.0,4.0,15/07/2025
+910,Juliana Almeida,Manaus,Fone,Áudio,200.0,3.0,24/09/2025
+956,Ana Souza,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,01/12/2025
+1317,Fábio Costa,Belo Horizonte,Cadeira Gamer,Móveis,900.0,4.0,31/12/2025
+734,Juliana Almeida,Rio de Janeiro,Teclado,Informática,150.0,4.0,31/12/2025
+1862,Carla Mendes,Natal,Caixa de Som,Áudio,350.0,2.0,30/08/2025
+163,Bruno Lima,Brasília,Mesa,Móveis,600.0,4.0,08/04/2025
+597,Bruno Lima,Manaus,Caixa de Som,Áudio,350.0,3.0,13/03/2025
+1516,Helena Martins,São Paulo,Fone,Áudio,200.0,4.0,14/03/2025
+1236,Igor Oliveira,Natal,Fone,Áudio,200.0,5.0,08/09/2025
+777,Gustavo Rocha,Belo Horizonte,Cadeira Gamer,Móveis,900.0,3.0,16/12/2025
+387,Ana Souza,Natal,Teclado,Informática,150.0,3.0,08/08/2025
+257,Bruno Lima,Recife,Fone,Áudio,200.0,1.0,23/06/2025
+650,Diego Santos,Recife,Fone,Áudio,200.0,5.0,11/11/2025
+1545,Fábio Costa,Curitiba,Mesa,Móveis,600.0,2.0,24/10/2025
+609,Bruno Lima,São Paulo,Mesa,Móveis,600.0,1.0,28/07/2025
+1189,Gustavo Rocha,Curitiba,Cadeira Gamer,Móveis,900.0,2.0,15/10/2025
+120,Igor Oliveira,Manaus,Caixa de Som,Áudio,350.0,5.0,26/08/2025
+1477,Bruno Lima,Salvador,Teclado,Informática,150.0,5.0,17/05/2025
+376,Diego Santos,,Mesa,Móveis,600.0,1.0,11/07/2025
+1258,Fábio Costa,Belo Horizonte,Notebook,Informática,3500.0,2.0,24/08/2025
+567,Fábio Costa,Brasília,Caixa de Som,Áudio,350.0,3.0,29/08/2025
+358,Gustavo Rocha,Manaus,Fone,Áudio,200.0,3.0,10/12/2025
+1585,Gustavo Rocha,Belo Horizonte,Notebook,Informática,3500.0,3.0,11/02/2025
+1115,Fábio Costa,Curitiba,Caixa de Som,Áudio,350.0,4.0,24/07/2025
+875,Juliana Almeida,,Mouse,Informática,80.0,3.0,10/05/2025
+374,Bruno Lima,Brasília,Mouse,Informática,80.0,4.0,12/08/2025
+339,Elisa Costa,Natal,Fone,Áudio,200.0,1.0,05/06/2025
+1497,Ana Souza,,Caixa de Som,Áudio,350.0,2.0,17/08/2025
+445,Gustavo Rocha,Salvador,Caixa de Som,Áudio,350.0,4.0,17/12/2025
+137,Bruno Lima,Curitiba,Fone,Áudio,200.0,2.0,14/01/2025
+1264,Fábio Costa,Fortaleza,Notebook,Informática,3500.0,4.0,29/01/2025
+156,Helena Martins,Recife,Caixa de Som,Áudio,350.0,4.0,03/10/2025
+1890,Elisa Costa,sao paulo,Teclado,Informática,150.0,5.0,05/01/2025
+812,Diego Santos,Brasília,Notebook,Informática,3500.0,1.0,16/05/2025
+110,Helena Martins,Brasília,Cadeira Gamer,Móveis,900.0,5.0,15/08/2025
+1974,Helena Martins,São Paulo,Teclado,Informática,150.0,2.0,09/04/2025
+112,Juliana Almeida,Fortaleza,Fone,Áudio,200.0,1.0,21/11/2025
+935,Carla Mendes,Fortaleza,Caixa de Som,Áudio,350.0,3.0,12/03/2025
+1444,Helena Martins,Manaus,Mesa,Móveis,600.0,4.0,03/04/2025
+713,Juliana Almeida,Manaus,Mouse,Informática,80.0,2.0,23/09/2025
+673,Helena Martins,Manaus,Mesa,Móveis,600.0,2.0,22/01/2025
+1899,Gustavo Rocha,Manaus,Caixa de Som,Áudio,350.0,1.0,05/06/2025
+1369,Elisa Costa,Salvador,Fone,Áudio,200.0,1.0,14/04/2025
+1802,Carla Mendes,Belo Horizonte,Mouse,Informática,80.0,5.0,26/05/2025
+823,Gustavo Rocha,Manaus,Mouse,Informática,80.0,5.0,08/04/2025
+1368,Igor Oliveira,Brasília,Teclado,Informática,150.0,1.0,29/06/2025
+403,Carla Mendes,Recife,Cadeira Gamer,Móveis,900.0,4.0,23/06/2025
+124,Diego Santos,Salvador,Cadeira Gamer,Móveis,900.0,4.0,17/11/2025
+1495,Helena Martins,Salvador,Fone,Áudio,200.0,1.0,24/02/2025
+1092,Igor Oliveira,Curitiba,Teclado,Informática,150.0,3.0,03/11/2025
+52,Bruno Lima,sao paulo,Cadeira Gamer,Móveis,900.0,2.0,23/06/2025
+1867,Carla Mendes,Belo Horizonte,Teclado,Informática,150.0,5.0,02/07/2025
+1486,Juliana Almeida,Belo Horizonte,Cadeira Gamer,Móveis,900.0,1.0,03/12/2025
+1900,Fábio Costa,Salvador,Fone,Áudio,200.0,5.0,31/01/2025
+291,Helena Martins,Manaus,Mesa,Móveis,600.0,5.0,31/05/2025
+1080,Fábio Costa,Recife,Mouse,Informática,80.0,5.0,18/12/2025
+1837,Elisa Costa,Rio de Janeiro,Fone,Áudio,200.0,4.0,06/11/2025
+1559,Gustavo Rocha,Brasília,Teclado,Informática,150.0,2.0,08/01/2025
+1472,Gustavo Rocha,Recife,Mouse,Informática,80.0,3.0,14/07/2025
+690,Gustavo Rocha,Brasília,Cadeira Gamer,Móveis,900.0,4.0,22/04/2025
+707,Carla Mendes,Curitiba,Teclado,Informática,150.0,5.0,20/04/2025
+1448,Fábio Costa,São Paulo,Mesa,Móveis,600.0,1.0,23/10/2025
+1870,Fábio Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,1.0,13/05/2025
+614,Elisa Costa,,Mouse,Informática,80.0,4.0,18/05/2025
+1357,Helena Martins,Belo Horizonte,Notebook,Informática,3500.0,1.0,30/05/2025
+1973,Ana Souza,Rio de Janeiro,Mouse,Informática,80.0,4.0,23/12/2025
+1841,Fábio Costa,Curitiba,Mesa,Móveis,600.0,3.0,12/11/2025
+1948,Igor Oliveira,Curitiba,Cadeira Gamer,Móveis,900.0,1.0,18/09/2025
+246,Fábio Costa,Natal,Cadeira Gamer,Móveis,900.0,3.0,20/10/2025
+408,Carla Mendes,Recife,Fone,Áudio,200.0,3.0,07/08/2025
+167,Igor Oliveira,Manaus,Teclado,Informática,150.0,3.0,31/08/2025
+1094,Ana Souza,Curitiba,Notebook,Informática,3500.0,2.0,24/09/2025
+996,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,2.0,23/05/2025
+1790,Helena Martins,Belo Horizonte,Cadeira Gamer,Móveis,900.0,1.0,23/06/2025
+1764,Carla Mendes,sao paulo,Fone,Áudio,200.0,4.0,29/11/2025
+67,Gustavo Rocha,Natal,Mesa,Móveis,600.0,5.0,11/02/2025
+1224,Fábio Costa,Fortaleza,Mouse,Informática,80.0,4.0,06/10/2025
+1047,Bruno Lima,Rio de Janeiro,Fone,Áudio,200.0,1.0,17/11/2025
+1889,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,3.0,15/12/2025
+1007,Juliana Almeida,Natal,Cadeira Gamer,Móveis,900.0,2.0,04/05/2025
+797,Ana Souza,Fortaleza,Mesa,Móveis,600.0,5.0,02/09/2025
+1759,Juliana Almeida,Manaus,Teclado,Informática,150.0,3.0,04/08/2025
+1527,Diego Santos,Natal,Mouse,Informática,80.0,1.0,13/08/2025
+1036,Helena Martins,Fortaleza,Fone,Áudio,200.0,3.0,25/10/2025
+194,Carla Mendes,Salvador,Notebook,Informática,3500.0,5.0,31/01/2025
+756,Juliana Almeida,Rio de Janeiro,Fone,Áudio,200.0,5.0,13/02/2025
+162,Elisa Costa,Manaus,Teclado,Informática,150.0,1.0,02/11/2025
+1823,Fábio Costa,Recife,Notebook,Informática,3500.0,2.0,20/09/2025
+1051,Diego Santos,Natal,Teclado,Informática,150.0,3.0,20/07/2025
+1947,Juliana Almeida,Natal,Mouse,Informática,80.0,2.0,03/05/2025
+1484,Diego Santos,Natal,Mesa,Móveis,600.0,1.0,03/12/2025
+816,Juliana Almeida,Brasília,Notebook,Informática,3500.0,2.0,03/09/2025
+571,Diego Santos,Curitiba,Mouse,Informática,80.0,5.0,18/06/2025
+1961,Juliana Almeida,,Fone,Áudio,200.0,3.0,01/10/2025
+1178,Helena Martins,Recife,Caixa de Som,Áudio,350.0,5.0,16/06/2025
+608,Helena Martins,Manaus,Mouse,Informática,80.0,5.0,09/08/2025
+1978,Juliana Almeida,,Fone,Áudio,200.0,1.0,28/12/2025
+1809,Juliana Almeida,São Paulo,Fone,Áudio,200.0,3.0,18/05/2025
+1689,Carla Mendes,Salvador,Fone,Áudio,200.0,5.0,17/06/2025
+430,Bruno Lima,Belo Horizonte,Caixa de Som,Áudio,350.0,3.0,22/10/2025
+1507,Diego Santos,Salvador,Cadeira Gamer,Móveis,900.0,4.0,05/12/2025
+211,Carla Mendes,Salvador,Teclado,Informática,150.0,4.0,09/10/2025
+643,Helena Martins,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,28/06/2025
+1522,Gustavo Rocha,sao paulo,Cadeira Gamer,Móveis,900.0,1.0,22/06/2025
+1447,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,4.0,02/05/2025
+1351,Juliana Almeida,Natal,Mouse,Informática,80.0,3.0,17/01/2025
+1281,Helena Martins,Natal,Teclado,Informática,150.0,2.0,12/11/2025
+515,Fábio Costa,Brasília,Teclado,Informática,150.0,1.0,01/12/2025
+1623,Bruno Lima,São Paulo,Caixa de Som,Áudio,350.0,,12/07/2025
+800,Igor Oliveira,Fortaleza,Caixa de Som,Áudio,350.0,1.0,26/02/2025
+1554,HELENA MARTINS,Recife,Mouse,Informática,80.0,4.0,26/02/2025
+995,Bruno Lima,Curitiba,Fone,Áudio,200.0,1.0,21/09/2025
+383,Ana Souza,Brasília,Teclado,Informática,150.0,4.0,04/03/2025
+16,Elisa Costa,Rio de Janeiro,Teclado,Informática,150.0,5.0,18/04/2025
+377,Ana Souza,Fortaleza,Teclado,Informática,150.0,1.0,25/04/2025
+342,Bruno Lima,Natal,Notebook,Informática,3500.0,5.0,27/11/2025
+401,Fábio Costa,Salvador,Caixa de Som,Áudio,350.0,1.0,25/01/2025
+175,Carla Mendes,Salvador,Fone,Áudio,200.0,1.0,01/10/2025
+1221,Gustavo Rocha,Fortaleza,Notebook,Informática,3500.0,2.0,19/12/2025
+1285,Elisa Costa,Recife,Fone,Áudio,200.0,4.0,26/02/2025
+765,Elisa Costa,Natal,Notebook,Informática,3500.0,1.0,22/03/2025
+975,Fábio Costa,Salvador,Teclado,Informática,150.0,4.0,23/07/2025
+364,Carla Mendes,Natal,Mouse,Informática,80.0,2.0,25/03/2025
+1695,Helena Martins,Recife,Caixa de Som,Áudio,350.0,1.0,12/07/2025
+461,Juliana Almeida,Manaus,Cadeira Gamer,Móveis,900.0,2.0,27/01/2025
+658,Bruno Lima,Belo Horizonte,Mesa,Móveis,600.0,3.0,30/10/2025
+138,Carla Mendes,São Paulo,Caixa de Som,Áudio,350.0,3.0,25/08/2025
+1176,Helena Martins,Belo Horizonte,Mouse,Informática,80.0,2.0,26/05/2025
+917,Bruno Lima,São Paulo,Notebook,Informática,3500.0,1.0,05/12/2025
+498,ANA SOUZA,Manaus,Fone,Áudio,200.0,2.0,12/03/2025
+786,Ana Souza,Fortaleza,Teclado,Informática,150.0,5.0,03/04/2025
+1240,Fábio Costa,São Paulo,Mesa,Móveis,600.0,5.0,01/08/2025
+1468,Diego Santos,Recife,Caixa de Som,Áudio,350.0,2.0,16/07/2025
+1353,Elisa Costa,Natal,Mouse,Informática,80.0,5.0,24/03/2025
+1313,Juliana Almeida,Salvador,Notebook,Informática,3500.0,5.0,10/11/2025
+516,Helena Martins,Salvador,Fone,Áudio,200.0,2.0,02/03/2025
+911,Carla Mendes,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,18/12/2025
+1635,Ana Souza,Salvador,Mesa,Móveis,600.0,2.0,22/10/2025
+1492,Bruno Lima,Recife,Mouse,Informática,80.0,2.0,14/08/2025
+735,Fábio Costa,São Paulo,Cadeira Gamer,Móveis,900.0,4.0,19/09/2025
+695,Diego Santos,Belo Horizonte,Notebook,Informática,3500.0,3.0,08/08/2025
+1581,Fábio Costa,Fortaleza,Notebook,Informática,3500.0,4.0,02/02/2025
+962,Bruno Lima,Rio de Janeiro,Fone,Áudio,200.0,2.0,20/08/2025
+422,Bruno Lima,Fortaleza,Fone,Áudio,200.0,3.0,16/08/2025
+26,Bruno Lima,Belo Horizonte,Notebook,Informática,3500.0,2.0,25/01/2025
+1432,Ana Souza,Natal,Notebook,Informática,3500.0,5.0,26/10/2025
+1356,Bruno Lima,Curitiba,Teclado,Informática,150.0,5.0,14/07/2025
+1719,Fábio Costa,Salvador,Notebook,Informática,3500.0,1.0,31/10/2025
+1812,Elisa Costa,Fortaleza,Caixa de Som,Áudio,350.0,1.0,26/11/2025
+288,Fábio Costa,Natal,Notebook,Informática,3500.0,2.0,11/02/2025
+1710,Juliana Almeida,Manaus,Fone,Áudio,200.0,4.0,05/08/2025
+1517,Diego Santos,Belo Horizonte,Mesa,Móveis,600.0,1.0,24/01/2025
+1556,Juliana Almeida,Belo Horizonte,Mouse,Informática,80.0,5.0,23/11/2025
+361,Elisa Costa,Rio de Janeiro,Mouse,Informática,80.0,5.0,09/02/2025
+1574,Igor Oliveira,Fortaleza,Fone,Áudio,200.0,1.0,29/01/2025
+1454,Ana Souza,Fortaleza,Teclado,Informática,150.0,5.0,10/11/2025
+1645,Gustavo Rocha,Fortaleza,Caixa de Som,Áudio,350.0,2.0,06/09/2025
+372,Igor Oliveira,Rio de Janeiro,Mesa,Móveis,600.0,3.0,22/02/2025
+1170,Ana Souza,Belo Horizonte,Mouse,Informática,80.0,2.0,05/04/2025
+604,Carla Mendes,Curitiba,Notebook,Informática,3500.0,2.0,18/05/2025
+882,Elisa Costa,,Fone,Áudio,200.0,2.0,31/12/2025
+1730,Diego Santos,Curitiba,Teclado,Informática,150.0,3.0,02/02/2025
+1391,Elisa Costa,São Paulo,Notebook,Informática,3500.0,5.0,03/01/2025
+1032,Juliana Almeida,Salvador,Mouse,Informática,80.0,2.0,24/04/2025
+719,Ana Souza,,Caixa de Som,Áudio,350.0,1.0,07/02/2025
+1705,Fábio Costa,Fortaleza,Notebook,Informática,3500.0,4.0,08/08/2025
+151,Ana Souza,Fortaleza,Caixa de Som,Áudio,350.0,5.0,17/10/2025
+772,Bruno Lima,Natal,Teclado,Informática,150.0,5.0,18/12/2025
+1876,Helena Martins,Manaus,Mouse,Informática,80.0,4.0,30/05/2025
+1621,Carla Mendes,Brasília,Mesa,Móveis,600.0,3.0,14/02/2025
+1681,Bruno Lima,Brasília,Mesa,Móveis,600.0,4.0,26/07/2025
+862,Igor Oliveira,Curitiba,Notebook,Informática,3500.0,2.0,09/06/2025
+312,Ana Souza,Belo Horizonte,Mesa,Móveis,600.0,2.0,13/02/2025
+1157,Bruno Lima,Recife,Cadeira Gamer,Móveis,900.0,3.0,19/11/2025
+1165,Juliana Almeida,Curitiba,Fone,Áudio,200.0,1.0,10/11/2025
+1409,Helena Martins,Recife,Teclado,Informática,150.0,2.0,17/12/2025
+961,Juliana Almeida,Recife,Mesa,Móveis,600.0,3.0,14/11/2025
+1220,Fábio Costa,Recife,Caixa de Som,Áudio,350.0,2.0,27/11/2025
+274,Fábio Costa,Brasília,Notebook,Informática,3500.0,2.0,26/01/2025
+1040,Juliana Almeida,Fortaleza,Mouse,Informática,80.0,3.0,17/10/2025
+74,Elisa Costa,Natal,Cadeira Gamer,Móveis,900.0,5.0,06/10/2025
+1998,Juliana Almeida,Recife,Notebook,Informática,3500.0,1.0,04/11/2025
+733,Elisa Costa,Manaus,Teclado,Informática,150.0,1.0,08/08/2025
+742,Juliana Almeida,Fortaleza,Teclado,Informática,150.0,1.0,09/02/2025
+1711,Helena Martins,Natal,Teclado,Informática,150.0,1.0,11/01/2025
+209,Diego Santos,Manaus,Cadeira Gamer,Móveis,900.0,3.0,28/01/2025
+1674,Elisa Costa,Recife,Cadeira Gamer,Móveis,900.0,2.0,04/11/2025
+866,Igor Oliveira,Curitiba,Teclado,Informática,150.0,1.0,26/08/2025
+1401,Juliana Almeida,Fortaleza,Notebook,Informática,3500.0,5.0,09/06/2025
+1035,Elisa Costa,Rio de Janeiro,Fone,Áudio,200.0,2.0,04/02/2025
+1529,Bruno Lima,São Paulo,Notebook,Informática,3500.0,1.0,07/09/2025
+331,Diego Santos,Fortaleza,Fone,Áudio,200.0,2.0,23/06/2025
+177,Juliana Almeida,Salvador,Notebook,Informática,3500.0,4.0,07/01/2025
+269,Elisa Costa,São Paulo,Mesa,Móveis,600.0,3.0,28/07/2025
+723,Igor Oliveira,Natal,Fone,Áudio,200.0,2.0,02/10/2025
+802,Fábio Costa,Belo Horizonte,Teclado,Informática,150.0,2.0,04/06/2025
+303,Fábio Costa,Manaus,Caixa de Som,Áudio,350.0,3.0,25/02/2025
+993,Diego Santos,Brasília,Mesa,Móveis,600.0,3.0,05/11/2025
+1825,Igor Oliveira,Rio de Janeiro,Fone,Áudio,200.0,3.0,28/11/2025
+172,Elisa Costa,Natal,Fone,Áudio,200.0,5.0,05/09/2025
+3,Ana Souza,São Paulo,Mesa,Móveis,600.0,1.0,05/08/2025
+1906,Igor Oliveira,Natal,Notebook,Informática,3500.0,2.0,17/06/2025
+38,Igor Oliveira,Belo Horizonte,Caixa de Som,Áudio,350.0,2.0,05/02/2025
+118,Igor Oliveira,Recife,Mouse,Informática,80.0,1.0,01/04/2025
+1292,Elisa Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,1.0,05/12/2025
+440,Fábio Costa,Natal,Fone,Áudio,200.0,1.0,06/11/2025
+233,Diego Santos,Salvador,Mesa,Móveis,600.0,2.0,05/02/2025
+278,Carla Mendes,Manaus,Caixa de Som,Áudio,350.0,3.0,16/03/2025
+1226,Helena Martins,Salvador,Mesa,Móveis,600.0,3.0,21/03/2025
+59,Elisa Costa,Curitiba,Teclado,Informática,150.0,5.0,21/08/2025
+1521,Diego Santos,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,12/11/2025
+1172,Bruno Lima,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,22/02/2025
+1114,Carla Mendes,sao paulo,Fone,Áudio,200.0,3.0,01/01/2025
+15,Fábio Costa,Belo Horizonte,Cadeira Gamer,Móveis,900.0,3.0,22/11/2025
+479,Diego Santos,São Paulo,Caixa de Som,Áudio,350.0,5.0,15/12/2025
+34,Carla Mendes,sao paulo,Mouse,Informática,80.0,5.0,11/07/2025
+525,Carla Mendes,Fortaleza,Mesa,Móveis,600.0,5.0,18/03/2025
+1063,Bruno Lima,Manaus,Mesa,Móveis,600.0,3.0,01/12/2025
+1535,Ana Souza,Manaus,Teclado,Informática,150.0,2.0,03/08/2025
+832,Fábio Costa,Curitiba,Cadeira Gamer,Móveis,900.0,3.0,05/04/2025
+1960,Elisa Costa,São Paulo,Mesa,Móveis,600.0,2.0,19/09/2025
+551,Gustavo Rocha,Manaus,Notebook,Informática,3500.0,3.0,26/06/2025
+72,Elisa Costa,Belo Horizonte,Mouse,Informática,80.0,3.0,17/09/2025
+428,Bruno Lima,Salvador,Mesa,Móveis,600.0,4.0,14/02/2025
+524,Igor Oliveira,Brasília,Notebook,Informática,3500.0,5.0,08/10/2025
+435,Fábio Costa,Brasília,Mouse,Informática,80.0,3.0,24/03/2025
+1231,Igor Oliveira,Belo Horizonte,Fone,Áudio,200.0,5.0,12/09/2025
+509,Elisa Costa,Natal,Fone,Áudio,200.0,2.0,22/06/2025
+1437,Gustavo Rocha,Manaus,Cadeira Gamer,Móveis,900.0,2.0,15/07/2025
+1081,Diego Santos,Curitiba,Mesa,Móveis,600.0,4.0,05/02/2025
+1828,Juliana Almeida,São Paulo,Cadeira Gamer,Móveis,900.0,5.0,01/06/2025
+549,Ana Souza,Manaus,Teclado,Informática,150.0,5.0,21/05/2025
+330,Bruno Lima,Curitiba,Cadeira Gamer,Móveis,900.0,3.0,26/09/2025
+1238,Ana Souza,Brasília,Fone,Áudio,200.0,4.0,06/02/2025
+1884,Fábio Costa,São Paulo,Caixa de Som,Áudio,350.0,4.0,22/09/2025
+1272,JULIANA ALMEIDA,São Paulo,Notebook,Informática,3500.0,5.0,01/09/2025
+317,Juliana Almeida,Recife,Fone,Áudio,200.0,5.0,14/12/2025
+1713,Helena Martins,Rio de Janeiro,Mesa,Móveis,600.0,2.0,20/02/2025
+1062,Gustavo Rocha,Curitiba,Mesa,Móveis,600.0,3.0,31/03/2025
+1854,Igor Oliveira,São Paulo,Fone,Áudio,200.0,4.0,01/02/2025
+659,Elisa Costa,Rio de Janeiro,Notebook,Informática,3500.0,2.0,03/05/2025
+1126,Diego Santos,Brasília,Notebook,Informática,3500.0,3.0,15/07/2025
+895,Diego Santos,Manaus,Notebook,Informática,3500.0,1.0,30/08/2025
+591,Diego Santos,Brasília,Mesa,Móveis,600.0,5.0,22/01/2025
+1587,Helena Martins,Belo Horizonte,Fone,Áudio,200.0,2.0,17/03/2025
+1349,Igor Oliveira,Brasília,Mesa,Móveis,600.0,1.0,18/11/2025
+1754,Bruno Lima,Brasília,Teclado,Informática,150.0,3.0,04/06/2025
+726,Bruno Lima,Salvador,Mesa,Móveis,600.0,4.0,21/11/2025
+265,Helena Martins,Rio de Janeiro,Notebook,Informática,3500.0,1.0,05/06/2025
+974,GUSTAVO ROCHA,Natal,Mesa,Móveis,600.0,2.0,16/07/2025
+1448,Fábio Costa,São Paulo,Mesa,Móveis,600.0,1.0,23/10/2025
+1192,Elisa Costa,Salvador,Caixa de Som,Áudio,350.0,5.0,10/11/2025
+590,Fábio Costa,Natal,Caixa de Som,Áudio,350.0,1.0,11/08/2025
+106,Diego Santos,Curitiba,Mesa,Móveis,600.0,4.0,07/03/2025
+749,Diego Santos,Belo Horizonte,Fone,Áudio,200.0,1.0,07/10/2025
+232,Helena Martins,,Cadeira Gamer,Móveis,900.0,1.0,12/06/2025
+1918,Elisa Costa,São Paulo,Teclado,Informática,150.0,5.0,20/10/2025
+354,Carla Mendes,Fortaleza,Notebook,Informática,3500.0,3.0,26/10/2025
+262,Juliana Almeida,Manaus,Cadeira Gamer,Móveis,900.0,3.0,13/01/2025
+1548,Gustavo Rocha,Brasília,Caixa de Som,Áudio,350.0,1.0,13/04/2025
+1459,Helena Martins,Natal,Notebook,Informática,3500.0,2.0,19/11/2025
+1499,Fábio Costa,Curitiba,Teclado,Informática,150.0,5.0,19/03/2025
+292,Bruno Lima,Manaus,Cadeira Gamer,Móveis,900.0,2.0,20/02/2025
+899,BRUNO LIMA,Recife,Teclado,Informática,150.0,3.0,03/04/2025
+1194,Elisa Costa,Rio de Janeiro,Mouse,Informática,80.0,4.0,11/03/2025
+1424,Gustavo Rocha,Rio de Janeiro,Mouse,Informática,80.0,5.0,07/06/2025
+99,Gustavo Rocha,Natal,Fone,Áudio,200.0,5.0,10/06/2025
+1601,Ana Souza,Fortaleza,Mouse,Informática,80.0,3.0,15/10/2025
+532,Bruno Lima,Recife,Mesa,Móveis,600.0,1.0,31/01/2025
+727,Ana Souza,Brasília,Fone,Áudio,200.0,1.0,03/05/2025
+811,Bruno Lima,Fortaleza,Teclado,Informática,150.0,4.0,27/03/2025
+1881,Fábio Costa,Brasília,Teclado,Informática,150.0,2.0,01/08/2025
+831,Elisa Costa,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,5.0,05/12/2025
+122,Helena Martins,Belo Horizonte,Caixa de Som,Áudio,350.0,4.0,08/10/2025
+1533,Juliana Almeida,São Paulo,Mouse,Informática,80.0,5.0,31/03/2025
+778,Elisa Costa,Salvador,Mouse,Informática,80.0,4.0,06/04/2025
+226,Gustavo Rocha,Curitiba,Fone,Áudio,200.0,2.0,31/08/2025
+117,Ana Souza,Rio de Janeiro,Mouse,Informática,80.0,4.0,17/03/2025
+1740,Juliana Almeida,Manaus,Mouse,Informática,80.0,1.0,27/02/2025
+593,Ana Souza,Belo Horizonte,Mesa,Móveis,600.0,3.0,16/10/2025
+1964,Fábio Costa,Salvador,Caixa de Som,Áudio,350.0,4.0,12/06/2025
+185,Juliana Almeida,São Paulo,Teclado,Informática,150.0,5.0,19/10/2025
+1393,Elisa Costa,São Paulo,Notebook,Informática,3500.0,5.0,24/09/2025
+1938,Helena Martins,São Paulo,Mesa,Móveis,600.0,3.0,24/01/2025
+1655,Bruno Lima,São Paulo,Fone,Áudio,200.0,4.0,27/02/2025
+1846,Carla Mendes,Recife,Teclado,Informática,150.0,4.0,26/08/2025
+187,Carla Mendes,Brasília,Fone,Áudio,200.0,2.0,11/02/2025
+332,Bruno Lima,Manaus,Notebook,Informática,3500.0,5.0,19/09/2025
+1066,Carla Mendes,Recife,Notebook,Informática,3500.0,2.0,14/09/2025
+1532,Igor Oliveira,Recife,Fone,Áudio,200.0,4.0,19/05/2025
+425,Diego Santos,Belo Horizonte,Mouse,Informática,80.0,2.0,04/03/2025
+546,Juliana Almeida,Fortaleza,Teclado,Informática,150.0,5.0,30/04/2025
+255,Fábio Costa,Manaus,Caixa de Som,Áudio,350.0,5.0,04/10/2025
+1704,Ana Souza,Fortaleza,Teclado,Informática,150.0,4.0,26/10/2025
+1025,Igor Oliveira,Brasília,Cadeira Gamer,Móveis,900.0,2.0,22/03/2025
+230,Elisa Costa,Fortaleza,Notebook,Informática,3500.0,5.0,29/08/2025
+258,Gustavo Rocha,Manaus,Mouse,Informática,80.0,3.0,26/04/2025
+458,Helena Martins,Salvador,Cadeira Gamer,Móveis,900.0,5.0,02/11/2025
+12,JULIANA ALMEIDA,Brasília,Caixa de Som,Áudio,350.0,1.0,05/07/2025
+455,Helena Martins,São Paulo,Cadeira Gamer,Móveis,900.0,1.0,07/06/2025
+1130,Fábio Costa,Fortaleza,Mouse,Informática,80.0,2.0,01/09/2025
+1924,Juliana Almeida,Salvador,Cadeira Gamer,Móveis,900.0,5.0,04/09/2025
+1493,Carla Mendes,Recife,Mesa,Móveis,600.0,1.0,21/07/2025
+1806,Elisa Costa,Rio de Janeiro,Teclado,Informática,150.0,4.0,14/01/2025
+1687,Ana Souza,Rio de Janeiro,Notebook,Informática,3500.0,4.0,20/02/2025
+1912,Gustavo Rocha,Recife,Mesa,Móveis,600.0,4.0,13/09/2025
+1467,Carla Mendes,Recife,Mouse,Informática,80.0,4.0,01/11/2025
+1592,Fábio Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,24/10/2025
+784,Helena Martins,Manaus,Caixa de Som,Áudio,350.0,4.0,03/07/2025
+1408,Helena Martins,Rio de Janeiro,Caixa de Som,Áudio,350.0,4.0,24/12/2025
+851,Elisa Costa,Curitiba,Teclado,Informática,150.0,4.0,30/07/2025
+135,Helena Martins,Belo Horizonte,Fone,Áudio,200.0,5.0,26/03/2025
+1352,Ana Souza,Rio de Janeiro,Teclado,Informática,150.0,4.0,14/02/2025
+1000,Igor Oliveira,Fortaleza,Cadeira Gamer,Móveis,900.0,1.0,21/10/2025
+1244,Diego Santos,Natal,Mouse,Informática,80.0,2.0,27/09/2025
+1530,Juliana Almeida,Salvador,Mouse,Informática,80.0,4.0,15/02/2025
+671,Igor Oliveira,Manaus,Mesa,Móveis,600.0,1.0,11/09/2025
+1321,Juliana Almeida,Recife,Mouse,Informática,80.0,3.0,13/08/2025
+744,Ana Souza,Curitiba,Caixa de Som,Áudio,350.0,1.0,22/09/2025
+1128,Diego Santos,Salvador,Fone,Áudio,200.0,1.0,15/05/2025
+1780,Helena Martins,Brasília,Mouse,Informática,80.0,3.0,13/11/2025
+316,Gustavo Rocha,Rio de Janeiro,Notebook,Informática,3500.0,3.0,26/06/2025
+605,FÁBIO COSTA,Fortaleza,Fone,Áudio,200.0,1.0,19/07/2025
+1910,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,4.0,09/02/2025
+513,Diego Santos,Recife,Teclado,Informática,150.0,3.0,16/07/2025
+762,HELENA MARTINS,Recife,Notebook,Informática,3500.0,3.0,26/03/2025
+352,Gustavo Rocha,Salvador,Notebook,Informática,3500.0,3.0,13/10/2025
+1168,Elisa Costa,Recife,Fone,Áudio,200.0,3.0,22/07/2025
+409,Fábio Costa,Natal,Cadeira Gamer,Móveis,900.0,4.0,22/01/2025
+158,Elisa Costa,Recife,Caixa de Som,Áudio,350.0,2.0,14/02/2025
+955,Helena Martins,Fortaleza,Notebook,Informática,3500.0,1.0,13/09/2025
+1968,Carla Mendes,Curitiba,Notebook,Informática,3500.0,5.0,11/12/2025
+495,Diego Santos,Brasília,Mesa,Móveis,600.0,1.0,28/10/2025
+1436,Gustavo Rocha,Fortaleza,Fone,Áudio,200.0,4.0,30/10/2025
+729,Carla Mendes,Rio de Janeiro,Notebook,Informática,3500.0,1.0,08/06/2025
+431,Helena Martins,Recife,Fone,Áudio,200.0,5.0,07/02/2025
+1315,Ana Souza,Fortaleza,Mouse,Informática,80.0,1.0,18/12/2025
+1273,Bruno Lima,Curitiba,Cadeira Gamer,Móveis,900.0,5.0,15/05/2025
+44,Juliana Almeida,Manaus,Teclado,Informática,150.0,2.0,11/01/2025
+239,Gustavo Rocha,Natal,Notebook,Informática,3500.0,2.0,09/11/2025
+197,Helena Martins,Recife,Mesa,Móveis,600.0,1.0,04/10/2025
+23,Igor Oliveira,Manaus,Mouse,Informática,80.0,3.0,07/05/2025
+344,Helena Martins,Natal,Caixa de Som,Áudio,350.0,2.0,22/01/2025
+272,Elisa Costa,Brasília,Notebook,Informática,3500.0,1.0,23/07/2025
+242,Elisa Costa,Manaus,Caixa de Som,Áudio,350.0,2.0,27/08/2025
+188,Carla Mendes,São Paulo,Mesa,Móveis,600.0,4.0,08/02/2025
+991,Elisa Costa,Brasília,Notebook,Informática,3500.0,5.0,07/01/2025
+1582,Igor Oliveira,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,14/09/2025
+743,Ana Souza,Belo Horizonte,Mesa,Móveis,600.0,2.0,11/12/2025
+963,Fábio Costa,Salvador,Notebook,Informática,3500.0,5.0,24/06/2025
+828,Bruno Lima,São Paulo,Cadeira Gamer,Móveis,900.0,2.0,13/04/2025
+1940,Elisa Costa,Rio de Janeiro,Teclado,Informática,150.0,1.0,15/07/2025
+761,Juliana Almeida,Rio de Janeiro,Mouse,Informática,80.0,2.0,11/03/2025
+1044,Elisa Costa,Recife,Cadeira Gamer,Móveis,900.0,5.0,03/07/2025
+201,Helena Martins,Manaus,Caixa de Som,Áudio,350.0,4.0,31/03/2025
+1230,Gustavo Rocha,Brasília,Fone,Áudio,200.0,5.0,03/10/2025
+1891,Gustavo Rocha,Recife,Mouse,Informática,80.0,2.0,25/12/2025
+1816,Gustavo Rocha,Salvador,Mouse,Informática,80.0,2.0,18/07/2025
+164,Diego Santos,Recife,Cadeira Gamer,Móveis,900.0,4.0,12/10/2025
+971,Juliana Almeida,Recife,Mesa,Móveis,600.0,5.0,10/08/2025
+1278,Bruno Lima,Rio de Janeiro,Fone,Áudio,200.0,4.0,22/10/2025
+796,Juliana Almeida,Brasília,Notebook,Informática,3500.0,1.0,30/04/2025
+517,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,1.0,18/12/2025
+980,Fábio Costa,Rio de Janeiro,Mesa,Móveis,600.0,3.0,05/10/2025
+222,Helena Martins,Manaus,Caixa de Som,Áudio,350.0,4.0,18/03/2025
+1300,Ana Souza,Salvador,Mesa,Móveis,600.0,4.0,22/05/2025
+469,Igor Oliveira,Belo Horizonte,Mouse,Informática,80.0,3.0,07/11/2025
+1927,Carla Mendes,,Fone,Áudio,200.0,1.0,18/08/2025
+1890,Elisa Costa,sao paulo,Teclado,Informática,150.0,5.0,05/01/2025
+54,Helena Martins,Brasília,Mouse,Informática,80.0,1.0,23/05/2025
+814,Gustavo Rocha,Belo Horizonte,Cadeira Gamer,Móveis,900.0,4.0,13/08/2025
+706,Juliana Almeida,Belo Horizonte,Mesa,Móveis,600.0,4.0,05/01/2025
+384,Helena Martins,Rio de Janeiro,Fone,Áudio,200.0,1.0,15/11/2025
+1180,Juliana Almeida,Recife,Mouse,Informática,80.0,5.0,30/10/2025
+32,Igor Oliveira,Rio de Janeiro,Mesa,Móveis,600.0,3.0,02/04/2025
+997,Elisa Costa,São Paulo,Mouse,Informática,80.0,3.0,27/10/2025
+1039,Juliana Almeida,Salvador,Cadeira Gamer,Móveis,900.0,5.0,18/06/2025
+589,Carla Mendes,Rio de Janeiro,Fone,Áudio,200.0,4.0,05/01/2025
+466,Diego Santos,Natal,Caixa de Som,Áudio,350.0,5.0,15/03/2025
+835,Bruno Lima,Rio de Janeiro,Notebook,Informática,3500.0,3.0,19/03/2025
+1388,Elisa Costa,Fortaleza,Fone,Áudio,200.0,2.0,26/09/2025
+845,Igor Oliveira,Curitiba,Notebook,Informática,3500.0,5.0,18/07/2025
+1987,Elisa Costa,Rio de Janeiro,Caixa de Som,Áudio,350.0,5.0,28/07/2025
+1233,Bruno Lima,São Paulo,Notebook,Informática,3500.0,2.0,25/09/2025
+954,Helena Martins,Natal,Notebook,Informática,3500.0,4.0,24/08/2025
+1671,Carla Mendes,Recife,Notebook,Informática,3500.0,3.0,24/09/2025
+400,Diego Santos,Salvador,Caixa de Som,Áudio,350.0,3.0,28/11/2025
+500,Fábio Costa,Salvador,Caixa de Som,Áudio,350.0,1.0,28/05/2025
+1065,Helena Martins,Recife,Caixa de Som,Áudio,350.0,5.0,26/06/2025
+1105,Bruno Lima,Belo Horizonte,Fone,Áudio,200.0,4.0,03/01/2025
+987,Helena Martins,Rio de Janeiro,Notebook,Informática,3500.0,5.0,03/07/2025
+1251,Juliana Almeida,Manaus,Mesa,Móveis,600.0,2.0,04/05/2025
+1822,Gustavo Rocha,,Mesa,Móveis,600.0,1.0,06/04/2025
+1792,Fábio Costa,sao paulo,Teclado,Informática,150.0,2.0,01/03/2025
+86,Fábio Costa,Brasília,Caixa de Som,Áudio,350.0,2.0,21/01/2025
+1747,Bruno Lima,Fortaleza,Mesa,Móveis,600.0,5.0,11/07/2025
+166,Diego Santos,Salvador,Cadeira Gamer,Móveis,900.0,5.0,21/12/2025
+1067,Igor Oliveira,Salvador,Mouse,Informática,80.0,2.0,09/02/2025
+244,Elisa Costa,Recife,Fone,Áudio,200.0,3.0,06/08/2025
+1098,Gustavo Rocha,Brasília,Mesa,Móveis,600.0,4.0,22/05/2025
+892,Fábio Costa,Salvador,Caixa de Som,Áudio,350.0,,19/06/2025
+1989,Ana Souza,Salvador,Fone,Áudio,200.0,4.0,25/04/2025
+598,Gustavo Rocha,Brasília,Notebook,Informática,3500.0,1.0,20/02/2025
+1287,Igor Oliveira,Salvador,Mouse,Informática,80.0,5.0,07/10/2025
+1153,Helena Martins,Belo Horizonte,Mouse,Informática,80.0,5.0,04/08/2025
+1058,Ana Souza,Brasília,Teclado,Informática,150.0,5.0,30/04/2025
+990,Gustavo Rocha,Fortaleza,Cadeira Gamer,Móveis,900.0,5.0,18/07/2025
+1187,Elisa Costa,Natal,Caixa de Som,Áudio,350.0,2.0,09/08/2025
+88,DIEGO SANTOS,Belo Horizonte,Mesa,Móveis,600.0,2.0,21/03/2025
+490,Juliana Almeida,Manaus,Teclado,Informática,150.0,4.0,04/03/2025
+1301,Igor Oliveira,Salvador,Caixa de Som,Áudio,350.0,2.0,16/01/2025
+388,Gustavo Rocha,Belo Horizonte,Mouse,Informática,80.0,1.0,20/10/2025
+805,Carla Mendes,Curitiba,Fone,Áudio,200.0,3.0,29/10/2025
+1694,Gustavo Rocha,Recife,Cadeira Gamer,Móveis,900.0,3.0,02/03/2025
+1931,Juliana Almeida,Salvador,Fone,Áudio,200.0,5.0,13/01/2025
+1164,Carla Mendes,Fortaleza,Fone,Áudio,200.0,4.0,16/03/2025
+350,Fábio Costa,Natal,Cadeira Gamer,Móveis,900.0,1.0,29/07/2025
+1553,Juliana Almeida,São Paulo,Mouse,Informática,80.0,3.0,17/01/2025
+1072,Carla Mendes,Natal,Mouse,Informática,80.0,5.0,23/01/2025
+1374,Carla Mendes,Recife,Caixa de Som,Áudio,350.0,2.0,19/01/2025
+1037,DIEGO SANTOS,Rio de Janeiro,Mouse,Informática,80.0,3.0,10/12/2025
+900,Fábio Costa,São Paulo,Fone,Áudio,200.0,1.0,01/04/2025
+1843,Diego Santos,São Paulo,Notebook,Informática,3500.0,2.0,09/01/2025
+984,Ana Souza,Brasília,Notebook,Informática,3500.0,3.0,10/12/2025
+1611,Juliana Almeida,Manaus,Fone,Áudio,200.0,2.0,10/04/2025
+1208,Fábio Costa,Belo Horizonte,Fone,Áudio,200.0,1.0,09/06/2025
+1021,Bruno Lima,Natal,Fone,Áudio,200.0,1.0,13/11/2025
+1433,Elisa Costa,sao paulo,Cadeira Gamer,Móveis,900.0,3.0,07/03/2025
+1217,Juliana Almeida,Fortaleza,Notebook,Informática,3500.0,1.0,18/12/2025
+932,Bruno Lima,Belo Horizonte,Cadeira Gamer,Móveis,900.0,1.0,26/01/2025
+667,Helena Martins,Curitiba,Cadeira Gamer,Móveis,900.0,4.0,17/12/2025
+1402,Carla Mendes,São Paulo,Cadeira Gamer,Móveis,900.0,4.0,26/01/2025
+1137,Helena Martins,Natal,Mesa,Móveis,600.0,3.0,11/06/2025
+157,Elisa Costa,sao paulo,Caixa de Som,Áudio,350.0,2.0,31/10/2025
+1246,Helena Martins,Curitiba,Teclado,Informática,150.0,1.0,12/12/2025
+1079,Juliana Almeida,Manaus,Caixa de Som,Áudio,350.0,3.0,04/04/2025
+646,Carla Mendes,Brasília,Fone,Áudio,200.0,5.0,25/02/2025
+482,Juliana Almeida,Recife,Cadeira Gamer,Móveis,900.0,1.0,14/09/2025
+1252,Elisa Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,09/10/2025
+1669,Diego Santos,Manaus,Cadeira Gamer,Móveis,900.0,2.0,06/08/2025
+1700,Igor Oliveira,,Mesa,Móveis,600.0,4.0,22/03/2025
+711,Diego Santos,Manaus,Fone,Áudio,200.0,5.0,13/02/2025
+682,Ana Souza,Salvador,Caixa de Som,Áudio,350.0,2.0,30/07/2025
+1874,Igor Oliveira,São Paulo,Mesa,Móveis,600.0,5.0,22/02/2025
+912,Carla Mendes,Curitiba,Teclado,Informática,150.0,1.0,07/04/2025
+369,Elisa Costa,Curitiba,Cadeira Gamer,Móveis,900.0,5.0,25/08/2025
+385,Juliana Almeida,Manaus,Caixa de Som,Áudio,350.0,1.0,13/09/2025
+540,Diego Santos,Rio de Janeiro,Mouse,Informática,80.0,1.0,22/05/2025
+833,Ana Souza,Salvador,Mouse,Informática,80.0,4.0,17/08/2025
+944,Helena Martins,São Paulo,Notebook,Informática,3500.0,1.0,30/07/2025
+1660,Juliana Almeida,Brasília,Mesa,Móveis,600.0,2.0,16/04/2025
+96,Igor Oliveira,Fortaleza,Cadeira Gamer,Móveis,900.0,1.0,14/12/2025
+1425,Juliana Almeida,Curitiba,Notebook,Informática,3500.0,3.0,17/12/2025
+893,Bruno Lima,Recife,Teclado,Informática,150.0,1.0,26/08/2025
+1324,Juliana Almeida,Natal,Cadeira Gamer,Móveis,900.0,5.0,10/11/2025
+1596,Carla Mendes,Fortaleza,Teclado,Informática,150.0,3.0,25/01/2025
+1336,Carla Mendes,Rio de Janeiro,Teclado,Informática,150.0,1.0,15/06/2025
+629,Elisa Costa,Brasília,Mouse,Informática,80.0,3.0,21/11/2025
+1118,Elisa Costa,Brasília,Teclado,Informática,150.0,5.0,27/06/2025
+1400,Juliana Almeida,Brasília,Fone,Áudio,200.0,2.0,26/05/2025
+299,Igor Oliveira,Fortaleza,Mesa,Móveis,600.0,1.0,15/10/2025
+433,Gustavo Rocha,Manaus,Caixa de Som,Áudio,350.0,1.0,08/03/2025
+740,Ana Souza,Manaus,Mouse,Informática,80.0,4.0,02/04/2025
+1988,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,1.0,11/09/2025
+1691,Diego Santos,Salvador,Caixa de Som,Áudio,350.0,4.0,27/08/2025
+1125,Helena Martins,Rio de Janeiro,Mesa,Móveis,600.0,3.0,15/01/2025
+709,Juliana Almeida,Curitiba,Mouse,Informática,80.0,3.0,05/03/2025
+1257,Juliana Almeida,Belo Horizonte,Mesa,Móveis,600.0,1.0,20/10/2025
+1006,Ana Souza,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,3.0,15/10/2025
+1496,Bruno Lima,Natal,Notebook,Informática,3500.0,3.0,07/02/2025
+1620,Gustavo Rocha,Belo Horizonte,Caixa de Som,Áudio,350.0,5.0,06/08/2025
+561,Diego Santos,Fortaleza,Mouse,Informática,80.0,3.0,03/09/2025
+395,Carla Mendes,Recife,Caixa de Som,Áudio,350.0,4.0,26/11/2025
+675,Fábio Costa,,Cadeira Gamer,Móveis,900.0,4.0,15/05/2025
+1758,Elisa Costa,Manaus,Caixa de Som,Áudio,350.0,1.0,24/03/2025
+142,Diego Santos,Rio de Janeiro,Notebook,Informática,3500.0,1.0,29/06/2025
+313,Ana Souza,Rio de Janeiro,Caixa de Som,Áudio,350.0,3.0,13/11/2025
+1894,IGOR OLIVEIRA,Fortaleza,Notebook,Informática,3500.0,4.0,19/01/2025
+1939,Gustavo Rocha,São Paulo,Cadeira Gamer,Móveis,900.0,5.0,03/04/2025
+1415,Gustavo Rocha,Rio de Janeiro,Mesa,Móveis,600.0,3.0,22/02/2025
+1414,Juliana Almeida,Natal,Caixa de Som,Áudio,350.0,2.0,28/06/2025
+1624,Gustavo Rocha,Belo Horizonte,Fone,Áudio,200.0,5.0,20/05/2025
+920,Ana Souza,Salvador,Mouse,Informática,80.0,4.0,22/12/2025
+871,Carla Mendes,Natal,Cadeira Gamer,Móveis,900.0,2.0,26/01/2025
+296,Helena Martins,Rio de Janeiro,Mouse,Informática,80.0,1.0,18/12/2025
+1820,Helena Martins,Salvador,Cadeira Gamer,Móveis,900.0,5.0,18/07/2025
+1297,Igor Oliveira,Salvador,Notebook,Informática,3500.0,3.0,07/05/2025
+545,ANA SOUZA,Belo Horizonte,Mesa,Móveis,600.0,5.0,22/04/2025
+1034,Igor Oliveira,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,3.0,27/11/2025
+821,Gustavo Rocha,Belo Horizonte,Fone,Áudio,200.0,5.0,16/01/2025
+1241,Ana Souza,Rio de Janeiro,Teclado,Informática,150.0,3.0,28/09/2025
+1650,Elisa Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,2.0,28/06/2025
+1341,Carla Mendes,São Paulo,Mouse,Informática,80.0,4.0,16/03/2025
+938,Elisa Costa,Curitiba,Cadeira Gamer,Móveis,900.0,4.0,22/08/2025
+1991,Bruno Lima,Natal,Mouse,Informática,80.0,1.0,21/06/2025
+1452,Bruno Lima,Brasília,Mesa,Móveis,600.0,4.0,09/11/2025
+1197,Carla Mendes,Rio de Janeiro,Mesa,Móveis,600.0,3.0,12/01/2025
+134,Gustavo Rocha,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,15/01/2025
+1155,Ana Souza,Curitiba,Mesa,Móveis,600.0,1.0,18/10/2025
+1350,Ana Souza,Fortaleza,Mouse,Informática,80.0,1.0,17/03/2025
+1340,Fábio Costa,Natal,Caixa de Som,Áudio,350.0,2.0,29/03/2025
+186,Diego Santos,Brasília,Fone,Áudio,200.0,3.0,20/02/2025
+1569,Gustavo Rocha,Belo Horizonte,Caixa de Som,Áudio,350.0,3.0,12/03/2025
+775,Helena Martins,São Paulo,Notebook,Informática,3500.0,2.0,22/01/2025
+1404,Gustavo Rocha,Belo Horizonte,Notebook,Informática,3500.0,5.0,07/08/2025
+1607,Fábio Costa,Rio de Janeiro,Fone,Áudio,200.0,4.0,15/08/2025
+1288,Carla Mendes,São Paulo,Cadeira Gamer,Móveis,900.0,4.0,15/11/2025
+178,Fábio Costa,Belo Horizonte,Cadeira Gamer,Móveis,900.0,1.0,14/08/2025
+855,Diego Santos,São Paulo,Teclado,Informática,150.0,4.0,20/12/2025
+1887,Ana Souza,Belo Horizonte,Notebook,Informática,3500.0,5.0,21/07/2025
+71,Bruno Lima,Rio de Janeiro,Mesa,Móveis,600.0,5.0,16/10/2025
+670,Elisa Costa,Belo Horizonte,Mouse,Informática,80.0,4.0,03/10/2025
+1003,Igor Oliveira,Curitiba,Cadeira Gamer,Móveis,900.0,1.0,06/10/2025
+1140,Helena Martins,Manaus,Caixa de Som,Áudio,350.0,1.0,05/08/2025
+701,Ana Souza,São Paulo,Fone,Áudio,200.0,3.0,16/08/2025
+1609,Juliana Almeida,Brasília,Notebook,Informática,3500.0,4.0,25/07/2025
+1595,Diego Santos,Recife,Mouse,Informática,80.0,3.0,14/05/2025
+1737,ANA SOUZA,São Paulo,Fone,Áudio,200.0,1.0,06/09/2025
+518,Fábio Costa,Natal,Fone,Áudio,200.0,2.0,01/06/2025
+952,Elisa Costa,São Paulo,Mouse,Informática,80.0,5.0,19/06/2025
+1795,Fábio Costa,Recife,Cadeira Gamer,Móveis,900.0,2.0,26/03/2025
+603,Elisa Costa,Brasília,Caixa de Som,Áudio,350.0,1.0,13/11/2025
+1330,Elisa Costa,Natal,Mouse,Informática,80.0,1.0,05/08/2025
+1175,Gustavo Rocha,Salvador,Mouse,Informática,80.0,2.0,13/02/2025
+1916,Carla Mendes,Manaus,Cadeira Gamer,Móveis,900.0,3.0,17/01/2025
+1214,Ana Souza,São Paulo,Caixa de Som,Áudio,350.0,5.0,05/05/2025
+512,Fábio Costa,Brasília,Mouse,Informática,80.0,1.0,02/09/2025
+543,Juliana Almeida,São Paulo,Notebook,Informática,3500.0,2.0,17/08/2025
+283,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,5.0,18/08/2025
+1627,Juliana Almeida,Salvador,Notebook,Informática,3500.0,4.0,04/06/2025
+277,Juliana Almeida,São Paulo,Caixa de Som,Áudio,350.0,3.0,17/03/2025
+399,Helena Martins,Salvador,Caixa de Som,Áudio,350.0,1.0,06/10/2025
+1857,Fábio Costa,sao paulo,Mesa,Móveis,600.0,4.0,27/11/2025
+444,Elisa Costa,Recife,Teclado,Informática,150.0,2.0,25/11/2025
+1683,Gustavo Rocha,,Teclado,Informática,150.0,4.0,26/11/2025
+1684,Gustavo Rocha,Recife,Fone,Áudio,200.0,5.0,05/11/2025
+442,Diego Santos,Natal,Teclado,Informática,150.0,4.0,30/11/2025
+883,Ana Souza,Natal,Mesa,Móveis,600.0,4.0,04/05/2025
+1042,Gustavo Rocha,Salvador,Caixa de Som,Áudio,350.0,3.0,24/04/2025
+436,Bruno Lima,Salvador,Mesa,Móveis,600.0,2.0,26/05/2025
+783,Igor Oliveira,São Paulo,Mouse,Informática,80.0,4.0,19/11/2025
+880,Bruno Lima,Recife,Teclado,Informática,150.0,1.0,02/06/2025
+521,Diego Santos,Brasília,Cadeira Gamer,Móveis,900.0,5.0,03/10/2025
+81,Elisa Costa,Belo Horizonte,Caixa de Som,Áudio,350.0,4.0,08/03/2025
+21,Fábio Costa,Brasília,Mouse,Informática,80.0,4.0,18/10/2025
+801,Gustavo Rocha,Natal,Teclado,Informática,150.0,1.0,27/12/2025
+192,Gustavo Rocha,sao paulo,Fone,Áudio,200.0,5.0,12/04/2025
+66,Juliana Almeida,Natal,Mesa,Móveis,600.0,1.0,07/05/2025
+183,Diego Santos,Manaus,Caixa de Som,Áudio,350.0,4.0,13/11/2025
+31,Helena Martins,São Paulo,Cadeira Gamer,Móveis,900.0,3.0,22/03/2025
+652,Bruno Lima,Natal,Teclado,Informática,150.0,1.0,27/12/2025
+661,Carla Mendes,sao paulo,Cadeira Gamer,Móveis,900.0,4.0,02/11/2025
+295,Fábio Costa,Salvador,Teclado,Informática,150.0,3.0,07/08/2025
+1686,Helena Martins,Brasília,Teclado,Informática,150.0,2.0,08/09/2025
+1152,Carla Mendes,Recife,Mouse,Informática,80.0,1.0,16/03/2025
+1162,Igor Oliveira,Recife,Teclado,Informática,150.0,4.0,16/06/2025
+745,Elisa Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,1.0,25/05/2025
+249,Diego Santos,Natal,Caixa de Som,Áudio,350.0,3.0,27/05/2025
+1649,Bruno Lima,Belo Horizonte,Cadeira Gamer,Móveis,900.0,1.0,09/02/2025
+1418,Igor Oliveira,Belo Horizonte,Mesa,Móveis,600.0,4.0,05/05/2025
+1059,Gustavo Rocha,Recife,Caixa de Som,Áudio,350.0,4.0,04/07/2025
+909,Elisa Costa,Salvador,Notebook,Informática,3500.0,4.0,24/01/2025
+47,Elisa Costa,Recife,Mesa,Móveis,600.0,2.0,02/05/2025
+267,Igor Oliveira,sao paulo,Teclado,Informática,150.0,5.0,10/12/2025
+1490,Elisa Costa,São Paulo,Caixa de Som,Áudio,350.0,4.0,07/02/2025
+1583,Igor Oliveira,Salvador,Fone,Áudio,200.0,4.0,30/09/2025
+1344,Ana Souza,sao paulo,Caixa de Som,Áudio,350.0,4.0,10/05/2025
+1121,Igor Oliveira,Salvador,Mesa,Móveis,600.0,3.0,07/02/2025
+1114,Carla Mendes,sao paulo,Fone,Áudio,200.0,3.0,01/01/2025
+647,Carla Mendes,Fortaleza,Mouse,Informática,80.0,5.0,10/10/2025
+1706,Diego Santos,Brasília,Teclado,Informática,150.0,2.0,29/01/2025
+473,Ana Souza,Fortaleza,Teclado,Informática,150.0,3.0,01/09/2025
+669,Elisa Costa,sao paulo,Caixa de Som,Áudio,350.0,3.0,23/04/2025
+1913,Carla Mendes,Belo Horizonte,Fone,Áudio,200.0,5.0,02/08/2025
+637,Igor Oliveira,Natal,Mesa,Móveis,600.0,5.0,23/09/2025
+462,Elisa Costa,Rio de Janeiro,Teclado,Informática,150.0,4.0,11/10/2025
+326,Gustavo Rocha,Salvador,Cadeira Gamer,Móveis,900.0,1.0,30/12/2025
+1310,Carla Mendes,São Paulo,Mouse,Informática,80.0,3.0,12/06/2025
+1367,Gustavo Rocha,Curitiba,Caixa de Som,Áudio,350.0,1.0,12/11/2025
+1990,Fábio Costa,sao paulo,Mesa,Móveis,600.0,4.0,18/08/2025
+451,Diego Santos,Belo Horizonte,Teclado,Informática,150.0,1.0,19/08/2025
+1855,Igor Oliveira,Rio de Janeiro,Mesa,Móveis,600.0,3.0,11/06/2025
+116,Gustavo Rocha,Recife,Mouse,Informática,80.0,4.0,23/12/2025
+1471,ELISA COSTA,Recife,Cadeira Gamer,Móveis,900.0,5.0,01/09/2025
+203,Fábio Costa,Curitiba,Notebook,Informática,3500.0,3.0,29/08/2025
+465,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,3.0,11/07/2025
+463,Igor Oliveira,Salvador,Mesa,Móveis,600.0,5.0,19/08/2025
+1921,Gustavo Rocha,São Paulo,Mouse,Informática,80.0,,29/10/2025
+279,Bruno Lima,São Paulo,Caixa de Som,Áudio,350.0,,31/03/2025
+1586,Carla Mendes,Salvador,Notebook,Informática,3500.0,1.0,25/02/2025
+1699,Juliana Almeida,Recife,Fone,Áudio,200.0,4.0,04/10/2025
+989,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,1.0,02/05/2025
+1084,Helena Martins,Natal,Notebook,Informática,3500.0,5.0,01/04/2025
+752,Gustavo Rocha,Salvador,Caixa de Som,Áudio,350.0,1.0,03/12/2025
+1029,Juliana Almeida,Curitiba,Notebook,Informática,3500.0,5.0,21/10/2025
+1014,Gustavo Rocha,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,17/12/2025
+1232,Gustavo Rocha,Fortaleza,Teclado,Informática,150.0,1.0,15/06/2025
+876,Fábio Costa,Recife,Cadeira Gamer,Móveis,900.0,3.0,12/07/2025
+563,Juliana Almeida,Brasília,Mouse,Informática,80.0,4.0,23/12/2025
+29,Ana Souza,Rio de Janeiro,Teclado,Informática,150.0,5.0,11/10/2025
+1630,Elisa Costa,Curitiba,Fone,Áudio,200.0,2.0,07/12/2025
+1729,Elisa Costa,,Mouse,Informática,80.0,4.0,19/03/2025
+281,Elisa Costa,São Paulo,Notebook,Informática,3500.0,2.0,31/03/2025
+773,Ana Souza,Rio de Janeiro,Teclado,Informática,150.0,2.0,08/02/2025
+1099,Helena Martins,Belo Horizonte,Mesa,Móveis,600.0,3.0,13/10/2025
+994,Bruno Lima,Belo Horizonte,Cadeira Gamer,Móveis,900.0,2.0,01/04/2025
+1421,Carla Mendes,Rio de Janeiro,Fone,Áudio,200.0,5.0,01/05/2025
+1818,Carla Mendes,Fortaleza,Fone,Áudio,200.0,1.0,05/11/2025
+967,Diego Santos,Fortaleza,Mouse,Informática,80.0,1.0,23/08/2025
+1354,Carla Mendes,Recife,Mesa,Móveis,600.0,5.0,15/10/2025
+1865,Helena Martins,Salvador,Notebook,Informática,3500.0,2.0,01/08/2025
+1797,Diego Santos,Belo Horizonte,Mouse,Informática,80.0,1.0,28/01/2025
+795,Helena Martins,São Paulo,Teclado,Informática,150.0,1.0,31/03/2025
+417,Diego Santos,Rio de Janeiro,Fone,Áudio,200.0,1.0,23/05/2025
+200,Elisa Costa,Natal,Mesa,Móveis,600.0,1.0,11/01/2025
+1207,Diego Santos,Recife,Mesa,Móveis,600.0,4.0,07/12/2025
+1641,Igor Oliveira,Fortaleza,Caixa de Som,Áudio,350.0,3.0,27/03/2025
+649,Gustavo Rocha,Curitiba,Mouse,Informática,80.0,1.0,24/11/2025
+841,Helena Martins,Belo Horizonte,Mouse,Informática,80.0,,03/03/2025
+1132,Diego Santos,,Fone,Áudio,200.0,3.0,13/04/2025
+240,Carla Mendes,Brasília,Cadeira Gamer,Móveis,900.0,4.0,26/10/2025
+1109,Juliana Almeida,São Paulo,Teclado,Informática,150.0,2.0,31/12/2025
+1008,FÁBIO COSTA,Curitiba,Notebook,Informática,3500.0,1.0,16/12/2025
+858,Helena Martins,Fortaleza,Mouse,Informática,80.0,3.0,03/06/2025
+497,Fábio Costa,Recife,Notebook,Informática,3500.0,1.0,31/07/2025
+260,Fábio Costa,Salvador,Notebook,Informática,3500.0,5.0,21/08/2025
+1332,Bruno Lima,Belo Horizonte,Notebook,Informática,3500.0,5.0,14/09/2025
+1455,Helena Martins,Recife,Caixa de Som,Áudio,350.0,5.0,06/01/2025
+213,Carla Mendes,Salvador,Caixa de Som,Áudio,350.0,5.0,03/05/2025
+630,Gustavo Rocha,Curitiba,Fone,Áudio,200.0,1.0,20/03/2025
+391,Ana Souza,Curitiba,Caixa de Som,Áudio,350.0,3.0,29/08/2025
+1460,Elisa Costa,Natal,Mesa,Móveis,600.0,-1.0,27/01/2025
+1602,Helena Martins,Manaus,Mouse,Informática,80.0,2.0,10/07/2025
+1143,Ana Souza,Brasília,Fone,Áudio,200.0,4.0,05/01/2025
+1183,Gustavo Rocha,Salvador,Teclado,Informática,150.0,2.0,07/07/2025
+934,Bruno Lima,São Paulo,Fone,Áudio,200.0,-1.0,01/03/2025
+526,Diego Santos,Natal,Cadeira Gamer,Móveis,900.0,4.0,01/03/2025
+1925,Gustavo Rocha,Recife,Cadeira Gamer,Móveis,900.0,5.0,22/06/2025
+161,Fábio Costa,Salvador,Cadeira Gamer,Móveis,900.0,3.0,19/04/2025
+634,Fábio Costa,Belo Horizonte,Notebook,Informática,3500.0,5.0,08/05/2025
+229,Carla Mendes,Curitiba,Cadeira Gamer,Móveis,900.0,2.0,08/01/2025
+1785,Helena Martins,Fortaleza,Teclado,Informática,150.0,5.0,01/05/2025
+1536,Igor Oliveira,Rio de Janeiro,Mouse,Informática,80.0,5.0,02/03/2025
+114,Ana Souza,Brasília,Mouse,Informática,80.0,4.0,13/01/2025
+485,Helena Martins,Manaus,Teclado,Informática,150.0,3.0,30/03/2025
+95,Elisa Costa,Fortaleza,Caixa de Som,Áudio,350.0,5.0,05/02/2025
+1335,Diego Santos,Recife,Mesa,Móveis,600.0,1.0,31/12/2025
+1337,Helena Martins,Fortaleza,Notebook,Informática,3500.0,1.0,28/12/2025
+925,Igor Oliveira,Brasília,Mouse,Informática,80.0,3.0,15/05/2025
+1612,Diego Santos,São Paulo,Caixa de Som,Áudio,350.0,1.0,23/05/2025
+202,Juliana Almeida,Curitiba,Teclado,Informática,150.0,4.0,03/04/2025
+1161,Igor Oliveira,Belo Horizonte,Mesa,Móveis,600.0,3.0,29/11/2025
+79,Ana Souza,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,09/05/2025
+1113,ANA SOUZA,Fortaleza,Mesa,Móveis,600.0,2.0,28/03/2025
+1598,Carla Mendes,sao paulo,Teclado,Informática,150.0,2.0,04/04/2025
+304,Juliana Almeida,Brasília,Notebook,Informática,3500.0,4.0,23/05/2025
+216,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,4.0,30/05/2025
+748,Juliana Almeida,Recife,Cadeira Gamer,Móveis,900.0,2.0,08/07/2025
+1305,Fábio Costa,Recife,Teclado,Informática,150.0,5.0,06/11/2025
+231,Bruno Lima,Fortaleza,Fone,Áudio,200.0,5.0,23/07/2025
+1396,Bruno Lima,Salvador,Caixa de Som,Áudio,350.0,2.0,14/08/2025
+1303,Igor Oliveira,Natal,Fone,Áudio,200.0,2.0,15/07/2025
+1253,Ana Souza,São Paulo,Cadeira Gamer,Móveis,900.0,3.0,23/07/2025
+494,Elisa Costa,Belo Horizonte,Teclado,Informática,150.0,1.0,15/10/2025
+529,Helena Martins,Salvador,Notebook,Informática,3500.0,1.0,14/10/2025
+204,Bruno Lima,Belo Horizonte,Teclado,Informática,150.0,3.0,10/12/2025
+1716,Bruno Lima,Manaus,Cadeira Gamer,Móveis,900.0,2.0,22/11/2025
+1068,Carla Mendes,Fortaleza,Mouse,Informática,80.0,5.0,06/04/2025
+1237,Fábio Costa,Brasília,Teclado,Informática,150.0,5.0,26/01/2025
+885,Gustavo Rocha,Curitiba,Teclado,Informática,150.0,4.0,13/05/2025
+459,Gustavo Rocha,Belo Horizonte,Notebook,Informática,3500.0,3.0,25/02/2025
+1505,Bruno Lima,Recife,Caixa de Som,Áudio,350.0,3.0,24/06/2025
+113,Elisa Costa,Brasília,Caixa de Som,Áudio,350.0,2.0,01/05/2025
+18,Elisa Costa,Manaus,Cadeira Gamer,Móveis,900.0,2.0,14/07/2025
+1707,Juliana Almeida,Rio de Janeiro,Fone,Áudio,200.0,1.0,09/06/2025
+108,Ana Souza,Salvador,Cadeira Gamer,Móveis,900.0,3.0,08/10/2025
+2,Bruno Lima,Manaus,Mouse,Informática,80.0,1.0,13/03/2025
+1852,Helena Martins,Curitiba,Teclado,Informática,150.0,4.0,19/01/2025
+270,Helena Martins,sao paulo,Mouse,Informática,80.0,3.0,16/08/2025
+1746,Juliana Almeida,São Paulo,Cadeira Gamer,Móveis,900.0,4.0,11/05/2025
+1200,Elisa Costa,Recife,Teclado,Informática,150.0,3.0,04/08/2025
+1147,Helena Martins,Curitiba,Teclado,Informática,150.0,2.0,05/04/2025
+1223,Helena Martins,Brasília,Teclado,Informática,150.0,5.0,05/10/2025
+1875,Bruno Lima,Brasília,Notebook,Informática,3500.0,3.0,27/03/2025
+592,Ana Souza,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,3.0,19/05/2025
+1184,Ana Souza,Manaus,Teclado,Informática,150.0,2.0,06/01/2025
+804,Juliana Almeida,Fortaleza,Fone,Áudio,200.0,2.0,15/10/2025
+1693,Igor Oliveira,São Paulo,Caixa de Som,Áudio,350.0,1.0,04/10/2025
+307,ELISA COSTA,Fortaleza,Teclado,Informática,150.0,3.0,26/12/2025
+267,Igor Oliveira,sao paulo,Teclado,Informática,150.0,5.0,10/12/2025
+1922,Carla Mendes,Recife,Teclado,Informática,150.0,1.0,21/04/2025
+1272,JULIANA ALMEIDA,São Paulo,Notebook,Informática,3500.0,5.0,01/09/2025
+1316,Carla Mendes,,Fone,Áudio,200.0,5.0,02/09/2025
+1262,Juliana Almeida,Rio de Janeiro,Mouse,Informática,80.0,5.0,07/09/2025
+1213,Juliana Almeida,Rio de Janeiro,Caixa de Som,Áudio,350.0,4.0,22/05/2025
+1958,Helena Martins,Salvador,Notebook,Informática,3500.0,5.0,31/01/2025
+241,Helena Martins,Salvador,Fone,Áudio,200.0,1.0,11/05/2025
+901,Diego Santos,Belo Horizonte,Cadeira Gamer,Móveis,900.0,5.0,21/05/2025
+576,Ana Souza,São Paulo,Notebook,Informática,3500.0,4.0,08/02/2025
+1086,Carla Mendes,Natal,Cadeira Gamer,Móveis,900.0,5.0,04/12/2025
+588,Igor Oliveira,Recife,Cadeira Gamer,Móveis,900.0,1.0,13/07/2025
+1407,Juliana Almeida,Belo Horizonte,Caixa de Som,Áudio,350.0,1.0,27/08/2025
+1031,Igor Oliveira,Belo Horizonte,Mouse,Informática,80.0,2.0,31/07/2025
+471,Juliana Almeida,Fortaleza,Fone,Áudio,200.0,5.0,03/06/2025
+1123,Helena Martins,Curitiba,Teclado,Informática,150.0,5.0,22/12/2025
+1836,Diego Santos,Belo Horizonte,Teclado,Informática,150.0,1.0,06/04/2025
+879,Igor Oliveira,Natal,Fone,Áudio,200.0,5.0,11/07/2025
+1667,Helena Martins,Fortaleza,Mesa,Móveis,600.0,5.0,29/12/2025
+687,Fábio Costa,Recife,Fone,Áudio,200.0,4.0,23/05/2025
+301,Fábio Costa,Rio de Janeiro,Mesa,Móveis,600.0,5.0,09/06/2025
+931,Helena Martins,Salvador,Fone,Áudio,200.0,3.0,29/04/2025
+341,Ana Souza,Fortaleza,Cadeira Gamer,Móveis,900.0,3.0,20/01/2025
+1760,Ana Souza,São Paulo,Cadeira Gamer,Móveis,900.0,2.0,22/12/2025
+1023,Elisa Costa,Natal,Teclado,Informática,150.0,1.0,18/12/2025
+46,Ana Souza,Fortaleza,Mouse,Informática,80.0,1.0,04/02/2025
+653,Carla Mendes,Fortaleza,Caixa de Som,Áudio,350.0,3.0,02/10/2025
+822,Ana Souza,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,3.0,22/03/2025
+664,Helena Martins,Natal,Mouse,Informática,80.0,1.0,11/06/2025
+1476,Juliana Almeida,Salvador,Caixa de Som,Áudio,350.0,3.0,10/08/2025
+227,Carla Mendes,Manaus,Cadeira Gamer,Móveis,900.0,5.0,19/01/2025
+1228,Ana Souza,Natal,Cadeira Gamer,Móveis,900.0,3.0,05/04/2025
+182,Gustavo Rocha,Natal,Notebook,Informática,3500.0,5.0,13/10/2025
+1810,Juliana Almeida,Recife,Notebook,Informática,3500.0,3.0,02/12/2025
+542,Bruno Lima,Rio de Janeiro,Mouse,Informática,80.0,5.0,16/04/2025
+109,Juliana Almeida,Natal,Mouse,Informática,80.0,3.0,09/08/2025
+1433,Elisa Costa,sao paulo,Cadeira Gamer,Móveis,900.0,3.0,07/03/2025
+1584,Bruno Lima,Brasília,Mesa,Móveis,600.0,4.0,08/07/2025
+1616,Fábio Costa,Curitiba,Fone,Áudio,200.0,3.0,07/08/2025
+1593,Igor Oliveira,Manaus,Mesa,Móveis,600.0,4.0,07/12/2025
+1943,Carla Mendes,São Paulo,Cadeira Gamer,Móveis,900.0,5.0,14/12/2025
+181,Elisa Costa,Rio de Janeiro,Mouse,Informática,80.0,2.0,16/10/2025
+1325,Ana Souza,Manaus,Mesa,Móveis,600.0,1.0,25/11/2025
+1017,Carla Mendes,Salvador,Notebook,Informática,3500.0,5.0,28/01/2025
+570,Gustavo Rocha,Salvador,Mesa,Móveis,600.0,2.0,24/10/2025
+64,Carla Mendes,Rio de Janeiro,Mesa,Móveis,600.0,5.0,11/02/2025
+720,Diego Santos,São Paulo,Notebook,Informática,3500.0,1.0,15/05/2025
+616,Helena Martins,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,3.0,03/06/2025
+1752,Bruno Lima,Manaus,Caixa de Som,Áudio,350.0,2.0,17/12/2025
+1282,Diego Santos,Brasília,Cadeira Gamer,Móveis,900.0,3.0,23/01/2025
+333,Fábio Costa,Belo Horizonte,Mouse,Informática,80.0,2.0,28/06/2025
+1071,Carla Mendes,Curitiba,Mouse,Informática,80.0,1.0,30/10/2025
+1518,Ana Souza,Salvador,Mouse,Informática,80.0,1.0,20/11/2025
+406,BRUNO LIMA,Rio de Janeiro,Teclado,Informática,150.0,3.0,14/06/2025
+1930,Elisa Costa,Rio de Janeiro,Fone,Áudio,200.0,2.0,15/08/2025
+636,Bruno Lima,Salvador,Notebook,Informática,3500.0,2.0,06/01/2025
+1868,Fábio Costa,Curitiba,Notebook,Informática,3500.0,,02/02/2025
+346,Bruno Lima,Fortaleza,Notebook,Informática,3500.0,1.0,19/08/2025
+1534,Juliana Almeida,Rio de Janeiro,Mouse,Informática,80.0,3.0,13/09/2025
+1941,Carla Mendes,Salvador,Notebook,Informática,3500.0,2.0,05/10/2025
+1734,Gustavo Rocha,Curitiba,Cadeira Gamer,Móveis,900.0,1.0,14/10/2025
+905,Ana Souza,Fortaleza,Mouse,Informática,80.0,5.0,11/07/2025
+677,Juliana Almeida,Curitiba,Fone,Áudio,200.0,2.0,29/06/2025
+1443,Helena Martins,Natal,Fone,Áudio,200.0,4.0,01/08/2025
+613,Carla Mendes,Curitiba,Mesa,Móveis,600.0,2.0,24/09/2025
+1446,Juliana Almeida,São Paulo,Mouse,Informática,80.0,5.0,06/08/2025
+1410,Juliana Almeida,Salvador,Mouse,Informática,80.0,3.0,15/03/2025
+937,Carla Mendes,Rio de Janeiro,Caixa de Som,Áudio,350.0,4.0,25/06/2025
+1181,IGOR OLIVEIRA,Salvador,Cadeira Gamer,Móveis,900.0,3.0,26/09/2025
+969,Helena Martins,Natal,Caixa de Som,Áudio,350.0,5.0,19/08/2025
+1024,Gustavo Rocha,Curitiba,Teclado,Informática,150.0,1.0,13/08/2025
+1970,Bruno Lima,Manaus,Notebook,Informática,3500.0,1.0,29/11/2025
+558,Diego Santos,São Paulo,Notebook,Informática,3500.0,,02/10/2025
+1540,Ana Souza,São Paulo,Mouse,Informática,80.0,3.0,23/03/2025
+97,Carla Mendes,Natal,Notebook,Informática,3500.0,3.0,14/05/2025
+1866,Ana Souza,São Paulo,Mouse,Informática,80.0,3.0,13/10/2025
+256,Elisa Costa,Recife,Teclado,Informática,150.0,3.0,26/03/2025
+1379,Elisa Costa,São Paulo,Notebook,Informática,3500.0,3.0,18/03/2025
+1265,Diego Santos,,Cadeira Gamer,Móveis,900.0,1.0,03/03/2025
+206,Ana Souza,Recife,Caixa de Som,Áudio,350.0,1.0,09/10/2025
+764,Helena Martins,Salvador,Cadeira Gamer,Móveis,900.0,1.0,07/06/2025
+1883,Gustavo Rocha,Curitiba,Caixa de Som,Áudio,350.0,4.0,08/08/2025
+1882,Gustavo Rocha,Brasília,Caixa de Som,Áudio,350.0,2.0,29/09/2025
+238,Carla Mendes,Belo Horizonte,Mesa,Móveis,600.0,2.0,16/12/2025
+9,Fábio Costa,Natal,Notebook,Informática,3500.0,3.0,03/07/2025
+338,Bruno Lima,Recife,Mouse,Informática,80.0,4.0,14/08/2025
+1473,Gustavo Rocha,São Paulo,Mouse,Informática,80.0,3.0,29/09/2025
+679,Igor Oliveira,Salvador,Mesa,Móveis,600.0,5.0,29/06/2025
+766,Carla Mendes,Rio de Janeiro,Mouse,Informática,80.0,2.0,17/06/2025
+753,Diego Santos,Curitiba,Mouse,Informática,80.0,4.0,29/09/2025
+1061,Elisa Costa,Natal,Fone,Áudio,200.0,5.0,21/05/2025
+481,Carla Mendes,Curitiba,Teclado,Informática,150.0,2.0,03/08/2025
+1420,Juliana Almeida,Fortaleza,Cadeira Gamer,Móveis,900.0,5.0,11/08/2025
+1365,Elisa Costa,Brasília,Mesa,Móveis,600.0,1.0,30/04/2025
+275,Diego Santos,Rio de Janeiro,Caixa de Som,Áudio,350.0,5.0,17/10/2025
+1715,Fábio Costa,Curitiba,Mesa,Móveis,600.0,2.0,03/06/2025
+1571,Igor Oliveira,São Paulo,Fone,Áudio,200.0,3.0,20/06/2025
+1942,Bruno Lima,Belo Horizonte,Mouse,Informática,80.0,3.0,11/05/2025
+1778,Diego Santos,Curitiba,Fone,Áudio,200.0,2.0,13/12/2025
+270,Helena Martins,sao paulo,Mouse,Informática,80.0,3.0,16/08/2025
+351,Fábio Costa,Rio de Janeiro,Caixa de Som,Áudio,350.0,3.0,20/11/2025
+708,DIEGO SANTOS,Rio de Janeiro,Fone,Áudio,200.0,1.0,15/08/2025
+1905,Gustavo Rocha,Manaus,Fone,Áudio,200.0,2.0,13/03/2025
+345,Helena Martins,Manaus,Teclado,Informática,150.0,2.0,06/11/2025
+154,FÁBIO COSTA,Recife,Notebook,Informática,3500.0,2.0,10/08/2025
+1038,Diego Santos,Fortaleza,Mesa,Móveis,600.0,4.0,05/02/2025
+577,DIEGO SANTOS,Rio de Janeiro,Mouse,Informática,80.0,2.0,19/11/2025
+1116,Igor Oliveira,São Paulo,Mesa,Móveis,600.0,1.0,13/04/2025
+398,Elisa Costa,Manaus,Notebook,Informática,3500.0,4.0,11/06/2025
+368,Diego Santos,,Teclado,Informática,150.0,5.0,29/08/2025
+1543,Carla Mendes,São Paulo,Mesa,Móveis,600.0,4.0,01/04/2025
+121,Juliana Almeida,Manaus,Teclado,Informática,150.0,4.0,15/08/2025
+1494,Gustavo Rocha,Brasília,Mouse,Informática,80.0,5.0,04/10/2025
+651,Ana Souza,Brasília,Cadeira Gamer,Móveis,900.0,2.0,19/07/2025
+1725,Igor Oliveira,Belo Horizonte,Fone,Áudio,200.0,5.0,27/12/2025
+1050,Igor Oliveira,Recife,Teclado,Informática,150.0,2.0,06/10/2025
+1842,Carla Mendes,São Paulo,Notebook,Informática,3500.0,2.0,06/03/2025
+813,Bruno Lima,São Paulo,Teclado,Informática,150.0,1.0,12/05/2025
+1210,Elisa Costa,Brasília,Cadeira Gamer,Móveis,900.0,3.0,23/11/2025
+159,Juliana Almeida,Natal,Caixa de Som,Áudio,350.0,4.0,26/08/2025
+566,Helena Martins,Recife,Teclado,Informática,150.0,1.0,20/09/2025
+1811,Carla Mendes,Brasília,Fone,Áudio,200.0,1.0,19/10/2025
+1656,Ana Souza,Brasília,Caixa de Som,Áudio,350.0,1.0,09/08/2025
+14,Bruno Lima,Curitiba,Caixa de Som,Áudio,350.0,3.0,30/04/2025
+11,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,5.0,10/02/2025
+906,Ana Souza,Brasília,Mouse,Informática,80.0,2.0,10/01/2025
+973,Juliana Almeida,Natal,Notebook,Informática,3500.0,3.0,18/07/2025
+1659,Ana Souza,Rio de Janeiro,Teclado,Informática,150.0,1.0,08/12/2025
+349,Fábio Costa,Fortaleza,Mesa,Móveis,600.0,3.0,23/03/2025
+790,Diego Santos,Natal,Caixa de Som,Áudio,350.0,4.0,29/01/2025
+1736,Igor Oliveira,Belo Horizonte,Teclado,Informática,150.0,1.0,23/05/2025
+1677,HELENA MARTINS,Rio de Janeiro,Notebook,Informática,3500.0,4.0,12/12/2025
+946,Juliana Almeida,Brasília,Caixa de Som,Áudio,350.0,3.0,23/10/2025
+1457,Elisa Costa,Belo Horizonte,Caixa de Som,Áudio,350.0,1.0,31/05/2025
+760,Elisa Costa,Brasília,Teclado,Informática,150.0,1.0,20/08/2025
+1502,Helena Martins,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,5.0,19/12/2025
+33,Igor Oliveira,Natal,Caixa de Som,Áudio,350.0,2.0,24/11/2025
+1977,Ana Souza,Salvador,Cadeira Gamer,Móveis,900.0,4.0,05/07/2025
+24,Gustavo Rocha,Natal,Fone,Áudio,200.0,4.0,27/10/2025
+1376,Ana Souza,Manaus,Caixa de Som,Áudio,350.0,3.0,31/07/2025
+1892,Juliana Almeida,Recife,Mesa,Móveis,600.0,3.0,16/11/2025
+367,Diego Santos,Manaus,Caixa de Som,Áudio,350.0,2.0,18/08/2025
+1054,Carla Mendes,Manaus,Caixa de Som,Áudio,350.0,2.0,11/11/2025
+1102,Helena Martins,Belo Horizonte,Fone,Áudio,200.0,1.0,28/04/2025
+1800,Helena Martins,Recife,Fone,Áudio,200.0,4.0,15/10/2025
+1139,Carla Mendes,São Paulo,Mouse,Informática,80.0,5.0,23/10/2025
+635,Gustavo Rocha,Fortaleza,Notebook,Informática,3500.0,4.0,16/10/2025
+628,Bruno Lima,Curitiba,Caixa de Som,Áudio,350.0,4.0,21/12/2025
+73,Fábio Costa,Salvador,Notebook,Informática,3500.0,2.0,06/05/2025
+976,Carla Mendes,Curitiba,Caixa de Som,Áudio,350.0,5.0,10/03/2025
+42,Fábio Costa,Recife,Fone,Áudio,200.0,5.0,29/11/2025
+363,Carla Mendes,Natal,Caixa de Som,Áudio,350.0,4.0,13/11/2025
+1886,Gustavo Rocha,Belo Horizonte,Teclado,Informática,150.0,4.0,11/06/2025
+1360,Igor Oliveira,Rio de Janeiro,Notebook,Informática,3500.0,4.0,20/10/2025
+136,Gustavo Rocha,Natal,Mesa,Móveis,600.0,5.0,14/01/2025
+1718,Juliana Almeida,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,5.0,26/04/2025
+1980,Helena Martins,Belo Horizonte,Mesa,Móveis,600.0,5.0,14/09/2025
+1893,Gustavo Rocha,Brasília,Caixa de Som,Áudio,350.0,3.0,29/11/2025
+189,Juliana Almeida,Recife,Cadeira Gamer,Móveis,900.0,3.0,19/12/2025
+1271,Carla Mendes,Belo Horizonte,Teclado,Informática,150.0,3.0,21/07/2025
+1131,Carla Mendes,Brasília,Mesa,Móveis,600.0,4.0,18/05/2025
+1567,Carla Mendes,Recife,Fone,Áudio,200.0,5.0,06/06/2025
+1359,Diego Santos,Natal,Mesa,Móveis,600.0,1.0,18/04/2025
+1479,Carla Mendes,Fortaleza,Mesa,Móveis,600.0,5.0,22/06/2025
+806,Elisa Costa,Belo Horizonte,Fone,Áudio,200.0,-1.0,19/12/2025
+1146,Helena Martins,Natal,Mouse,Informática,80.0,3.0,18/05/2025
+1276,Juliana Almeida,Manaus,Mouse,Informática,80.0,2.0,15/10/2025
+1614,Fábio Costa,Natal,Mouse,Informática,80.0,5.0,09/09/2025
+1076,Elisa Costa,Rio de Janeiro,Fone,Áudio,200.0,2.0,05/12/2025
+477,Juliana Almeida,Recife,Fone,Áudio,200.0,2.0,27/01/2025
+1124,Fábio Costa,Recife,Cadeira Gamer,Móveis,900.0,4.0,05/05/2025
+1294,BRUNO LIMA,Fortaleza,Mesa,Móveis,600.0,4.0,30/12/2025
+1313,Juliana Almeida,Salvador,Notebook,Informática,3500.0,5.0,10/11/2025
+104,Elisa Costa,Manaus,Fone,Áudio,200.0,3.0,05/03/2025
+1470,Ana Souza,Belo Horizonte,Caixa de Som,Áudio,350.0,4.0,01/03/2025
+1562,Igor Oliveira,São Paulo,Notebook,Informática,3500.0,4.0,29/08/2025
+840,Igor Oliveira,Natal,Mesa,Móveis,600.0,5.0,20/10/2025
+1267,Fábio Costa,Manaus,Mesa,Móveis,600.0,,22/01/2025
+300,Gustavo Rocha,São Paulo,Cadeira Gamer,Móveis,900.0,3.0,01/07/2025
+1506,Carla Mendes,Manaus,Fone,Áudio,200.0,1.0,14/04/2025
+1701,Juliana Almeida,Curitiba,Teclado,Informática,150.0,5.0,11/09/2025
+968,Ana Souza,Natal,Caixa de Som,Áudio,350.0,1.0,01/08/2025
+641,Bruno Lima,Belo Horizonte,Cadeira Gamer,Móveis,900.0,3.0,13/02/2025
+754,Elisa Costa,Rio de Janeiro,Notebook,Informática,3500.0,1.0,14/03/2025
+184,Elisa Costa,Natal,Cadeira Gamer,Móveis,900.0,4.0,15/08/2025
+386,Juliana Almeida,Brasília,Fone,Áudio,200.0,2.0,21/09/2025
+916,Juliana Almeida,São Paulo,Caixa de Som,Áudio,350.0,5.0,01/10/2025
+533,Carla Mendes,Belo Horizonte,Teclado,Informática,150.0,4.0,29/07/2025
+793,Fábio Costa,Natal,Fone,Áudio,200.0,5.0,25/12/2025
+1840,Juliana Almeida,Recife,Caixa de Som,Áudio,350.0,3.0,03/12/2025
+676,Diego Santos,Brasília,Caixa de Som,Áudio,350.0,5.0,02/03/2025
+1793,Fábio Costa,Curitiba,Cadeira Gamer,Móveis,900.0,3.0,24/05/2025
+174,Carla Mendes,Salvador,Mouse,Informática,80.0,1.0,04/07/2025
+1156,Ana Souza,Brasília,Fone,Áudio,200.0,3.0,25/03/2025
+1375,Igor Oliveira,Fortaleza,Fone,Áudio,200.0,4.0,24/08/2025
+484,Helena Martins,Manaus,Teclado,Informática,150.0,4.0,06/12/2025
+531,Gustavo Rocha,Fortaleza,Notebook,Informática,3500.0,1.0,24/01/2025
+359,ELISA COSTA,Belo Horizonte,Notebook,Informática,3500.0,2.0,05/07/2025
+1888,Igor Oliveira,Salvador,Notebook,Informática,3500.0,4.0,20/11/2025
+656,Juliana Almeida,Rio de Janeiro,Mesa,Móveis,600.0,3.0,20/07/2025
+366,Helena Martins,Natal,Fone,Áudio,200.0,3.0,02/05/2025
+903,Gustavo Rocha,Curitiba,Mesa,Móveis,600.0,4.0,11/08/2025
+721,Igor Oliveira,Salvador,Caixa de Som,Áudio,350.0,5.0,23/07/2025
+807,Juliana Almeida,Curitiba,Fone,Áudio,200.0,5.0,01/01/2025
+410,Ana Souza,Rio de Janeiro,Teclado,Informática,150.0,4.0,24/11/2025
+1768,Juliana Almeida,Brasília,Cadeira Gamer,Móveis,900.0,1.0,13/07/2025
+1792,Fábio Costa,sao paulo,Teclado,Informática,150.0,2.0,01/03/2025
+534,Helena Martins,Curitiba,Teclado,Informática,150.0,4.0,15/07/2025
+1851,Juliana Almeida,Natal,Cadeira Gamer,Móveis,900.0,5.0,11/09/2025
+1403,Bruno Lima,Curitiba,Fone,Áudio,200.0,1.0,26/01/2025
+446,Ana Souza,Belo Horizonte,Notebook,Informática,3500.0,4.0,19/12/2025
+253,Bruno Lima,Salvador,Fone,Áudio,200.0,3.0,09/03/2025
+1959,GUSTAVO ROCHA,Fortaleza,Teclado,Informática,150.0,2.0,15/12/2025
+1451,Helena Martins,Manaus,Caixa de Som,Áudio,350.0,1.0,24/05/2025
+427,Helena Martins,Manaus,Mesa,Móveis,600.0,2.0,08/07/2025
+888,Carla Mendes,Manaus,Mesa,Móveis,600.0,2.0,03/06/2025
+839,Bruno Lima,Curitiba,Cadeira Gamer,Móveis,900.0,1.0,03/06/2025
+1724,Igor Oliveira,Belo Horizonte,Cadeira Gamer,Móveis,900.0,1.0,10/12/2025
+1503,Fábio Costa,Salvador,Mesa,Móveis,600.0,4.0,03/07/2025
+418,Helena Martins,sao paulo,Fone,Áudio,200.0,4.0,06/04/2025
+1985,Igor Oliveira,Recife,Mesa,Móveis,600.0,1.0,10/05/2025
+1772,Fábio Costa,Belo Horizonte,Mouse,Informática,80.0,5.0,15/02/2025
+1373,Fábio Costa,Recife,Mouse,Informática,80.0,4.0,19/06/2025
+660,Carla Mendes,Manaus,Teclado,Informática,150.0,4.0,22/12/2025
+574,Carla Mendes,,Fone,Áudio,200.0,5.0,30/06/2025
+1832,Ana Souza,Rio de Janeiro,Notebook,Informática,3500.0,4.0,15/09/2025
+1434,Ana Souza,Manaus,Mesa,Móveis,600.0,3.0,28/01/2025
+626,Igor Oliveira,Belo Horizonte,Mouse,Informática,80.0,5.0,31/10/2025
+725,Igor Oliveira,Fortaleza,Mouse,Informática,80.0,4.0,21/03/2025
+1729,Elisa Costa,,Mouse,Informática,80.0,4.0,19/03/2025
+715,Bruno Lima,Brasília,Cadeira Gamer,Móveis,900.0,4.0,17/07/2025
+809,Juliana Almeida,,Mouse,Informática,80.0,4.0,24/11/2025
+999,Ana Souza,Natal,Teclado,Informática,150.0,3.0,02/11/2025
+1819,Igor Oliveira,Brasília,Caixa de Som,Áudio,350.0,4.0,08/07/2025
+602,Juliana Almeida,Curitiba,Cadeira Gamer,Móveis,900.0,1.0,06/04/2025
+648,Diego Santos,Curitiba,Cadeira Gamer,Móveis,900.0,2.0,25/08/2025
+1767,Gustavo Rocha,Fortaleza,Mouse,Informática,80.0,2.0,13/02/2025
+1580,Igor Oliveira,Curitiba,Teclado,Informática,150.0,3.0,17/05/2025
+1249,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,3.0,30/06/2025
+1847,Carla Mendes,Belo Horizonte,Notebook,Informática,3500.0,4.0,01/03/2025
+696,Bruno Lima,Fortaleza,Mouse,Informática,80.0,3.0,21/05/2025
+824,Elisa Costa,Salvador,Teclado,Informática,150.0,2.0,05/12/2025
+1382,Fábio Costa,São Paulo,Caixa de Som,Áudio,350.0,3.0,07/06/2025
+1120,Gustavo Rocha,Manaus,Teclado,Informática,150.0,1.0,31/03/2025
+1781,Helena Martins,Rio de Janeiro,Mesa,Móveis,600.0,1.0,17/12/2025
+212,Bruno Lima,São Paulo,Fone,Áudio,200.0,5.0,06/09/2025
+362,Igor Oliveira,São Paulo,Caixa de Som,Áudio,350.0,3.0,04/10/2025
+1598,Carla Mendes,sao paulo,Teclado,Informática,150.0,2.0,04/04/2025
+302,Carla Mendes,Recife,Mesa,Móveis,600.0,2.0,19/04/2025
+355,Gustavo Rocha,Belo Horizonte,Fone,Áudio,200.0,5.0,24/12/2025
+697,Carla Mendes,São Paulo,Notebook,Informática,3500.0,4.0,10/07/2025
+722,Gustavo Rocha,Curitiba,Caixa de Som,Áudio,350.0,1.0,01/08/2025
+846,Igor Oliveira,Recife,Teclado,Informática,150.0,1.0,22/05/2025
+370,Carla Mendes,Brasília,Mesa,Móveis,600.0,5.0,03/08/2025
+1318,Carla Mendes,Belo Horizonte,Cadeira Gamer,Móveis,900.0,,31/08/2025
+1640,Carla Mendes,Rio de Janeiro,Mouse,Informática,80.0,5.0,18/11/2025
+219,Bruno Lima,Salvador,Mesa,Móveis,600.0,4.0,11/03/2025
+1078,Juliana Almeida,Belo Horizonte,Mouse,Informática,80.0,5.0,30/07/2025
+781,Ana Souza,Rio de Janeiro,Mesa,Móveis,600.0,3.0,03/09/2025
+1399,Fábio Costa,Salvador,Teclado,Informática,150.0,2.0,09/10/2025
+49,Gustavo Rocha,Brasília,Mouse,Informática,80.0,1.0,31/08/2025
+1423,Igor Oliveira,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,16/06/2025
+949,Juliana Almeida,São Paulo,Mouse,Informática,80.0,1.0,13/10/2025
+1668,Bruno Lima,Belo Horizonte,Mouse,Informática,80.0,3.0,14/08/2025
+854,Gustavo Rocha,São Paulo,Fone,Áudio,200.0,4.0,22/12/2025
+1512,Ana Souza,São Paulo,Mesa,Móveis,600.0,3.0,19/08/2025
+1015,Gustavo Rocha,Rio de Janeiro,Mesa,Móveis,600.0,2.0,26/12/2025
+1646,Carla Mendes,Manaus,Notebook,Informática,3500.0,2.0,22/04/2025
+155,Igor Oliveira,Salvador,Cadeira Gamer,Móveis,900.0,5.0,01/04/2025
+1788,Carla Mendes,Manaus,Fone,Áudio,200.0,1.0,09/07/2025
+586,Diego Santos,Brasília,Cadeira Gamer,Móveis,900.0,3.0,17/10/2025
+820,Juliana Almeida,Natal,Notebook,Informática,3500.0,4.0,23/06/2025
+825,Gustavo Rocha,Natal,Notebook,Informática,3500.0,5.0,26/01/2025
+1296,Helena Martins,Manaus,Mouse,Informática,80.0,1.0,14/09/2025
+1619,Helena Martins,Salvador,Fone,Áudio,200.0,2.0,01/08/2025
+1917,Gustavo Rocha,Rio de Janeiro,Notebook,Informática,3500.0,1.0,05/11/2025
+8,Bruno Lima,Rio de Janeiro,Mouse,Informática,80.0,4.0,22/06/2025
+1994,Bruno Lima,São Paulo,Fone,Áudio,200.0,4.0,17/11/2025
+1441,Ana Souza,Belo Horizonte,Notebook,Informática,3500.0,4.0,28/11/2025
+1504,Bruno Lima,Fortaleza,Notebook,Informática,3500.0,5.0,20/11/2025
+421,Bruno Lima,Recife,Notebook,Informática,3500.0,2.0,11/03/2025
+1564,Bruno Lima,Manaus,Cadeira Gamer,Móveis,900.0,1.0,04/05/2025
+139,Diego Santos,Recife,Cadeira Gamer,Móveis,900.0,3.0,17/06/2025
+541,Gustavo Rocha,Natal,Caixa de Som,Áudio,350.0,1.0,05/12/2025
+19,Ana Souza,Brasília,Fone,Áudio,200.0,1.0,16/06/2025
+1783,Gustavo Rocha,Natal,Fone,Áudio,200.0,3.0,16/07/2025
+324,Gustavo Rocha,São Paulo,Caixa de Som,Áudio,350.0,4.0,22/01/2025
+83,Carla Mendes,Manaus,Notebook,Informática,3500.0,1.0,08/02/2025
+1769,JULIANA ALMEIDA,Brasília,Notebook,Informática,3500.0,1.0,13/10/2025
+1406,Diego Santos,Manaus,Teclado,Informática,150.0,1.0,20/06/2025
+356,Elisa Costa,Manaus,Fone,Áudio,200.0,4.0,13/02/2025
+830,Elisa Costa,Curitiba,Caixa de Som,Áudio,350.0,4.0,01/03/2025
+693,Ana Souza,Rio de Janeiro,Fone,Áudio,200.0,4.0,25/01/2025
+116,Gustavo Rocha,Recife,Mouse,Informática,80.0,4.0,23/12/2025
+1869,Bruno Lima,Manaus,Mesa,Móveis,600.0,2.0,27/04/2025
+1576,Fábio Costa,Belo Horizonte,Notebook,Informática,3500.0,5.0,07/07/2025
+624,Fábio Costa,Curitiba,Mesa,Móveis,600.0,3.0,05/05/2025
+620,Helena Martins,Fortaleza,Caixa de Som,Áudio,350.0,4.0,18/06/2025
+890,Carla Mendes,Fortaleza,Fone,Áudio,200.0,1.0,14/10/2025
+867,Diego Santos,Fortaleza,Fone,Áudio,200.0,4.0,16/01/2025
+472,Igor Oliveira,Recife,Caixa de Som,Áudio,350.0,5.0,18/09/2025
+625,Fábio Costa,Rio de Janeiro,Caixa de Som,Áudio,350.0,5.0,21/07/2025
+1064,Igor Oliveira,Curitiba,Cadeira Gamer,Móveis,900.0,3.0,25/04/2025
+1976,Elisa Costa,Brasília,Notebook,Informática,3500.0,2.0,11/11/2025
+662,Helena Martins,Manaus,Cadeira Gamer,Móveis,900.0,2.0,06/04/2025
+843,Gustavo Rocha,Brasília,Notebook,Informática,3500.0,2.0,16/12/2025
+1708,Bruno Lima,Fortaleza,Caixa de Som,Áudio,350.0,2.0,06/06/2025
+1539,Carla Mendes,Recife,Mouse,Informática,80.0,4.0,27/02/2025
+1665,Diego Santos,Salvador,Mesa,Móveis,600.0,2.0,22/04/2025
+250,Diego Santos,Natal,Mouse,Informática,80.0,3.0,22/11/2025
+1005,Diego Santos,Natal,Teclado,Informática,150.0,5.0,31/05/2025
+562,Diego Santos,Rio de Janeiro,Notebook,Informática,3500.0,4.0,19/04/2025
+1675,Elisa Costa,Curitiba,Mesa,Móveis,600.0,2.0,28/07/2025
+119,Bruno Lima,Recife,Mesa,Móveis,600.0,2.0,08/05/2025
+510,Gustavo Rocha,Curitiba,Mouse,Informática,80.0,5.0,09/11/2025
+1565,Diego Santos,Belo Horizonte,Fone,Áudio,200.0,3.0,28/07/2025
+1764,Carla Mendes,sao paulo,Fone,Áudio,200.0,4.0,29/11/2025
+453,Fábio Costa,Natal,Mouse,Informática,80.0,3.0,23/03/2025
+887,Igor Oliveira,Recife,Teclado,Informática,150.0,3.0,24/04/2025
+237,DIEGO SANTOS,Manaus,Cadeira Gamer,Móveis,900.0,4.0,16/03/2025
+1744,Gustavo Rocha,Brasília,Caixa de Som,Áudio,350.0,2.0,01/05/2025
+127,CARLA MENDES,Brasília,Mouse,Informática,80.0,1.0,16/07/2025
+423,Igor Oliveira,Manaus,Fone,Áudio,200.0,3.0,03/02/2025
+347,Carla Mendes,São Paulo,Mesa,Móveis,600.0,2.0,27/11/2025
+393,Bruno Lima,Natal,Mouse,Informática,80.0,3.0,03/12/2025
+221,Juliana Almeida,Natal,Fone,Áudio,200.0,4.0,02/06/2025
+1315,Ana Souza,Fortaleza,Mouse,Informática,80.0,1.0,18/12/2025
+767,Igor Oliveira,São Paulo,Teclado,Informática,150.0,3.0,22/07/2025
+914,Carla Mendes,Rio de Janeiro,Mesa,Móveis,600.0,3.0,16/09/2025
+115,Helena Martins,Curitiba,Mesa,Móveis,600.0,5.0,07/02/2025
+717,Carla Mendes,Curitiba,Teclado,Informática,150.0,5.0,12/06/2025
+1558,Juliana Almeida,Recife,Cadeira Gamer,Móveis,900.0,4.0,21/04/2025
+1308,Carla Mendes,Natal,Mouse,Informática,80.0,2.0,09/08/2025
+248,Ana Souza,Natal,Notebook,Informática,3500.0,4.0,17/10/2025
+276,Diego Santos,,Mouse,Informática,80.0,3.0,28/10/2025
+310,Gustavo Rocha,Recife,Mouse,Informática,80.0,3.0,12/07/2025
+28,Juliana Almeida,Recife,Cadeira Gamer,Móveis,900.0,5.0,15/07/2025
+580,Igor Oliveira,Manaus,Notebook,Informática,3500.0,4.0,04/01/2025
+160,Helena Martins,Fortaleza,Teclado,Informática,150.0,2.0,15/01/2025
+1552,Elisa Costa,Brasília,Fone,Áudio,200.0,3.0,03/07/2025
+1286,Diego Santos,Manaus,Notebook,Informática,3500.0,2.0,19/06/2025
+741,Diego Santos,Curitiba,Mouse,Informática,80.0,3.0,14/06/2025
+443,Ana Souza,,Mesa,Móveis,600.0,5.0,24/11/2025
+449,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,5.0,08/03/2025
+1972,Juliana Almeida,Fortaleza,Caixa de Som,Áudio,350.0,4.0,12/07/2025
+739,Helena Martins,Fortaleza,Mouse,Informática,80.0,4.0,24/01/2025
+1803,Juliana Almeida,Natal,Caixa de Som,Áudio,350.0,-1.0,20/05/2025
+782,Gustavo Rocha,Brasília,Cadeira Gamer,Móveis,900.0,5.0,12/03/2025
+787,Elisa Costa,São Paulo,Mouse,Informática,80.0,4.0,16/01/2025
+318,Ana Souza,Brasília,Fone,Áudio,200.0,4.0,07/06/2025
+415,Helena Martins,Rio de Janeiro,Teclado,Informática,150.0,5.0,10/07/2025
+218,Gustavo Rocha,Brasília,Mesa,Móveis,600.0,5.0,16/03/2025
+1678,Bruno Lima,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,2.0,25/09/2025
+165,Bruno Lima,Salvador,Cadeira Gamer,Móveis,900.0,2.0,09/01/2025
+1290,Elisa Costa,Brasília,Mouse,Informática,80.0,5.0,31/01/2025
+7,Fábio Costa,Salvador,Fone,Áudio,200.0,2.0,05/08/2025
+1923,Fábio Costa,Rio de Janeiro,Notebook,Informática,3500.0,1.0,08/10/2025
+389,Bruno Lima,Manaus,Mesa,Móveis,600.0,5.0,04/07/2025
+1108,Gustavo Rocha,Natal,Fone,Áudio,200.0,5.0,16/07/2025
+493,Diego Santos,sao paulo,Fone,Áudio,200.0,,03/09/2025
+1845,Igor Oliveira,Brasília,Caixa de Som,Áudio,350.0,1.0,17/11/2025
+306,Elisa Costa,São Paulo,Notebook,Informática,3500.0,2.0,08/11/2025
+1613,Bruno Lima,Manaus,Mesa,Móveis,600.0,4.0,17/08/2025
+132,Igor Oliveira,Manaus,Caixa de Som,Áudio,350.0,5.0,03/08/2025
+559,Juliana Almeida,,Cadeira Gamer,Móveis,900.0,1.0,11/12/2025
+610,Bruno Lima,Natal,Teclado,Informática,150.0,5.0,11/10/2025
+1053,Igor Oliveira,São Paulo,Cadeira Gamer,Móveis,900.0,2.0,06/07/2025
+1829,Igor Oliveira,Rio de Janeiro,Notebook,Informática,3500.0,5.0,24/01/2025
+1546,Fábio Costa,Brasília,Fone,Áudio,200.0,1.0,13/12/2025
+632,Gustavo Rocha,,Mesa,Móveis,600.0,1.0,17/09/2025
+474,Gustavo Rocha,Natal,Fone,Áudio,200.0,3.0,26/02/2025
+1263,Ana Souza,Natal,Fone,Áudio,200.0,4.0,03/06/2025
+50,Gustavo Rocha,Fortaleza,Notebook,Informática,3500.0,4.0,04/12/2025
+1392,Fábio Costa,Recife,Caixa de Som,Áudio,350.0,1.0,14/02/2025
+1685,Helena Martins,Rio de Janeiro,Teclado,Informática,150.0,1.0,17/03/2025
+150,Elisa Costa,sao paulo,Notebook,Informática,3500.0,1.0,23/12/2025
+1712,Juliana Almeida,Curitiba,Teclado,Informática,150.0,3.0,13/07/2025
+77,ELISA COSTA,Natal,Mouse,Informática,80.0,2.0,20/05/2025
+595,Carla Mendes,Natal,Notebook,Informática,3500.0,2.0,03/06/2025
+680,Fábio Costa,Salvador,Mesa,Móveis,600.0,3.0,28/03/2025
+193,Carla Mendes,Salvador,Mouse,Informática,80.0,2.0,28/11/2025
+1304,Juliana Almeida,Belo Horizonte,Cadeira Gamer,Móveis,900.0,4.0,04/05/2025
+1949,Fábio Costa,Recife,Teclado,Informática,150.0,5.0,01/02/2025
+644,Helena Martins,Fortaleza,Fone,Áudio,200.0,1.0,23/12/2025
+1591,Diego Santos,Manaus,Notebook,Informática,3500.0,3.0,12/01/2025
+447,Helena Martins,Brasília,Cadeira Gamer,Móveis,900.0,3.0,05/09/2025
+266,Carla Mendes,Curitiba,Mouse,Informática,80.0,4.0,03/10/2025
+836,Gustavo Rocha,Natal,Caixa de Som,Áudio,350.0,2.0,05/10/2025
+1270,Bruno Lima,Brasília,Mesa,Móveis,600.0,4.0,16/09/2025
+282,Igor Oliveira,Rio de Janeiro,Fone,Áudio,200.0,1.0,04/08/2025
+62,Ana Souza,São Paulo,Fone,Áudio,200.0,5.0,10/06/2025
+111,Bruno Lima,Salvador,Cadeira Gamer,Móveis,900.0,5.0,28/03/2025
+365,Ana Souza,Curitiba,Fone,Áudio,200.0,3.0,13/08/2025
+584,Igor Oliveira,Salvador,Mouse,Informática,80.0,3.0,14/11/2025
+1055,Carla Mendes,Natal,Cadeira Gamer,Móveis,900.0,5.0,23/03/2025
+129,Diego Santos,Curitiba,Cadeira Gamer,Móveis,900.0,4.0,01/02/2025
+1903,Juliana Almeida,Manaus,Mouse,Informática,80.0,5.0,25/10/2025
+147,Carla Mendes,Salvador,Mesa,Móveis,600.0,1.0,28/02/2025
+125,Diego Santos,Salvador,Notebook,Informática,3500.0,3.0,27/05/2025
+448,Fábio Costa,,Mesa,Móveis,600.0,3.0,15/03/2025
+1179,Helena Martins,Belo Horizonte,Teclado,Informática,150.0,5.0,08/10/2025
+1777,Juliana Almeida,Brasília,Caixa de Som,Áudio,350.0,3.0,16/04/2025
+927,Diego Santos,Recife,Mesa,Móveis,600.0,3.0,12/09/2025
+861,Ana Souza,Manaus,Caixa de Som,Áudio,350.0,2.0,11/07/2025
+838,Helena Martins,Natal,Mesa,Móveis,600.0,2.0,18/12/2025
+484,Helena Martins,Manaus,Teclado,Informática,150.0,4.0,06/12/2025
+921,Igor Oliveira,Salvador,Fone,Áudio,200.0,5.0,21/02/2025
+557,Bruno Lima,Recife,Mouse,Informática,80.0,3.0,19/06/2025
+1016,Fábio Costa,São Paulo,Notebook,Informática,3500.0,1.0,24/08/2025
+1311,Elisa Costa,Recife,Cadeira Gamer,Móveis,900.0,3.0,30/07/2025
+1323,Juliana Almeida,Curitiba,Caixa de Som,Áudio,350.0,3.0,22/01/2025
+1091,Helena Martins,Brasília,Mouse,Informática,80.0,1.0,11/05/2025
+1371,Bruno Lima,Fortaleza,Caixa de Som,Áudio,350.0,3.0,04/01/2025
+91,Bruno Lima,Curitiba,Caixa de Som,Áudio,350.0,1.0,26/12/2025
+1732,Diego Santos,Rio de Janeiro,Mouse,Informática,80.0,2.0,27/07/2025
+737,Juliana Almeida,Rio de Janeiro,Teclado,Informática,150.0,2.0,22/02/2025
+17,Igor Oliveira,Brasília,Fone,Áudio,200.0,2.0,29/03/2025
+144,Diego Santos,Belo Horizonte,Mesa,Móveis,600.0,4.0,20/03/2025
+1074,Carla Mendes,Salvador,Mouse,Informática,80.0,2.0,29/01/2025
+1461,Bruno Lima,Belo Horizonte,Teclado,Informática,150.0,5.0,06/09/2025
+70,Bruno Lima,São Paulo,Cadeira Gamer,Móveis,900.0,-1.0,11/06/2025
+438,Bruno Lima,Manaus,Mesa,Móveis,600.0,2.0,01/10/2025
+1307,Carla Mendes,Salvador,Fone,Áudio,200.0,,14/04/2025
+1664,Bruno Lima,Natal,Mesa,Móveis,600.0,1.0,04/02/2025
+1963,Diego Santos,Natal,Teclado,Informática,150.0,5.0,10/08/2025
+1982,Juliana Almeida,Belo Horizonte,Mouse,Informática,80.0,1.0,03/02/2025
+315,Elisa Costa,Brasília,Cadeira Gamer,Móveis,900.0,5.0,01/08/2025
+311,Elisa Costa,Fortaleza,Mouse,Informática,80.0,5.0,09/07/2025
+45,Ana Souza,Rio de Janeiro,Mesa,Móveis,600.0,1.0,23/04/2025
+1848,Ana Souza,Recife,Cadeira Gamer,Móveis,900.0,5.0,30/08/2025
+929,Helena Martins,Belo Horizonte,Caixa de Som,Áudio,350.0,1.0,21/10/2025
+1743,Fábio Costa,Natal,Caixa de Som,Áudio,350.0,4.0,10/06/2025
+1198,Helena Martins,São Paulo,Teclado,Informática,150.0,2.0,06/03/2025
+622,Diego Santos,Recife,Teclado,Informática,150.0,3.0,05/11/2025
+1654,Carla Mendes,Rio de Janeiro,Mouse,Informática,80.0,4.0,18/04/2025
+429,Igor Oliveira,Curitiba,Fone,Áudio,200.0,4.0,03/09/2025
+860,Gustavo Rocha,Recife,Cadeira Gamer,Móveis,900.0,5.0,19/04/2025
+1831,Fábio Costa,Salvador,Caixa de Som,Áudio,350.0,5.0,10/05/2025
+1791,Igor Oliveira,Curitiba,Teclado,Informática,150.0,2.0,30/12/2025
+1726,Helena Martins,Salvador,Cadeira Gamer,Móveis,900.0,5.0,20/04/2025
+1748,Diego Santos,sao paulo,Cadeira Gamer,Móveis,900.0,2.0,01/09/2025
+1937,Juliana Almeida,Fortaleza,Notebook,Informática,3500.0,4.0,01/10/2025
+1167,Elisa Costa,Salvador,Teclado,Informática,150.0,5.0,01/12/2025
+1284,Elisa Costa,São Paulo,Mesa,Móveis,600.0,3.0,17/03/2025
+578,Igor Oliveira,,Notebook,Informática,3500.0,3.0,22/04/2025
+1110,Helena Martins,São Paulo,Fone,Áudio,200.0,2.0,11/09/2025
+254,Carla Mendes,Brasília,Fone,Áudio,200.0,2.0,01/08/2025
+1045,Juliana Almeida,Rio de Janeiro,Notebook,Informática,3500.0,3.0,31/03/2025
+1474,Gustavo Rocha,Fortaleza,Caixa de Som,Áudio,350.0,5.0,18/08/2025
+75,Igor Oliveira,Salvador,Notebook,Informática,3500.0,1.0,08/12/2025
+575,Igor Oliveira,São Paulo,Cadeira Gamer,Móveis,900.0,5.0,05/04/2025
+718,Igor Oliveira,Belo Horizonte,Cadeira Gamer,Móveis,900.0,4.0,07/07/2025
+1438,Helena Martins,Belo Horizonte,Fone,Áudio,200.0,,30/03/2025
+1859,Diego Santos,Manaus,Teclado,Informática,150.0,2.0,13/08/2025
+1514,Igor Oliveira,Recife,Mouse,Informática,80.0,5.0,01/12/2025
+859,Juliana Almeida,,Fone,Áudio,200.0,2.0,02/08/2025
+1915,Bruno Lima,Brasília,Caixa de Som,Áudio,350.0,4.0,28/09/2025
+87,Fábio Costa,Manaus,Fone,Áudio,200.0,4.0,22/02/2025
+373,Elisa Costa,Recife,Notebook,Informática,3500.0,5.0,24/03/2025
+1225,Igor Oliveira,Belo Horizonte,Teclado,Informática,150.0,1.0,03/11/2025
+268,Gustavo Rocha,Rio de Janeiro,Fone,Áudio,200.0,4.0,21/03/2025
+1750,Ana Souza,São Paulo,Fone,Áudio,200.0,,07/11/2025
+419,Elisa Costa,Salvador,Mesa,Móveis,600.0,4.0,02/03/2025
+746,Ana Souza,Fortaleza,Mesa,Móveis,600.0,2.0,22/08/2025
+1911,Igor Oliveira,Curitiba,Mesa,Móveis,600.0,3.0,14/10/2025
+1531,Carla Mendes,Brasília,Fone,Áudio,200.0,2.0,01/09/2025
+394,Fábio Costa,Manaus,Mouse,Informática,80.0,3.0,23/01/2025
+1814,Elisa Costa,,Notebook,Informática,3500.0,2.0,24/07/2025
+1041,Ana Souza,Fortaleza,Cadeira Gamer,Móveis,900.0,2.0,28/03/2025
+1520,Bruno Lima,Recife,Caixa de Som,Áudio,350.0,5.0,24/02/2025
+1141,Gustavo Rocha,Belo Horizonte,Mesa,Móveis,600.0,4.0,27/06/2025
+1515,Diego Santos,Rio de Janeiro,Mouse,Informática,80.0,1.0,24/10/2025
+898,Juliana Almeida,Recife,Teclado,Informática,150.0,2.0,29/07/2025
+1329,Elisa Costa,Salvador,Cadeira Gamer,Móveis,900.0,4.0,23/07/2025
+607,Bruno Lima,Belo Horizonte,Caixa de Som,Áudio,350.0,1.0,19/05/2025
+1962,BRUNO LIMA,Belo Horizonte,Notebook,Informática,3500.0,5.0,22/07/2025
+959,Diego Santos,Recife,Mesa,Móveis,600.0,3.0,15/10/2025
+1413,Helena Martins,Belo Horizonte,Teclado,Informática,150.0,3.0,03/09/2025
+1097,Gustavo Rocha,Natal,Caixa de Som,Áudio,350.0,3.0,02/10/2025
+245,Helena Martins,Rio de Janeiro,Mouse,Informática,80.0,2.0,16/07/2025
+1605,Igor Oliveira,Fortaleza,Notebook,Informática,3500.0,3.0,07/10/2025
+1427,Juliana Almeida,São Paulo,Caixa de Som,Áudio,350.0,2.0,13/03/2025
+1012,Bruno Lima,Belo Horizonte,Mesa,Móveis,600.0,5.0,12/02/2025
+1626,Elisa Costa,Manaus,Mouse,Informática,80.0,4.0,15/07/2025
+731,Igor Oliveira,,Teclado,Informática,150.0,2.0,25/09/2025
+1821,Bruno Lima,Curitiba,Mesa,Móveis,600.0,3.0,05/08/2025
+1575,Fábio Costa,Recife,Notebook,Informática,3500.0,5.0,16/07/2025
+872,Diego Santos,Brasília,Caixa de Som,Áudio,350.0,,24/04/2025
+1717,Ana Souza,Salvador,Teclado,Informática,150.0,5.0,16/05/2025
+1372,Juliana Almeida,São Paulo,Cadeira Gamer,Móveis,900.0,2.0,19/10/2025
+146,Fábio Costa,Belo Horizonte,Fone,Áudio,200.0,5.0,12/05/2025
+420,Elisa Costa,Recife,Mouse,Informática,80.0,2.0,10/11/2025
+1775,Diego Santos,Salvador,Fone,Áudio,200.0,3.0,15/04/2025
+826,Carla Mendes,São Paulo,Caixa de Som,Áudio,350.0,3.0,09/09/2025
+1634,Helena Martins,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,3.0,13/05/2025
+1541,Gustavo Rocha,Salvador,Teclado,Informática,150.0,3.0,18/04/2025
+1255,Diego Santos,Brasília,Notebook,Informática,3500.0,3.0,03/06/2025
+1243,Igor Oliveira,Curitiba,Fone,Áudio,200.0,2.0,29/04/2025
+1594,Juliana Almeida,Belo Horizonte,Cadeira Gamer,Móveis,900.0,3.0,05/06/2025
+190,ELISA COSTA,Salvador,Notebook,Informática,3500.0,4.0,29/04/2025
+881,Fábio Costa,Salvador,Teclado,Informática,150.0,3.0,22/05/2025
+1090,Juliana Almeida,Rio de Janeiro,Caixa de Som,Áudio,350.0,4.0,23/12/2025
+508,Elisa Costa,Belo Horizonte,Fone,Áudio,200.0,1.0,23/08/2025
+1280,Ana Souza,Salvador,Teclado,Informática,150.0,2.0,01/11/2025
+661,Carla Mendes,sao paulo,Cadeira Gamer,Móveis,900.0,4.0,02/11/2025
+583,Igor Oliveira,Belo Horizonte,Notebook,Informática,3500.0,2.0,19/02/2025
+176,Elisa Costa,Belo Horizonte,Notebook,Informática,3500.0,4.0,11/10/2025
+552,Gustavo Rocha,Belo Horizonte,Fone,Áudio,200.0,3.0,02/08/2025
+215,Helena Martins,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,28/02/2025
+335,Bruno Lima,Belo Horizonte,Mesa,Móveis,600.0,4.0,20/03/2025
+957,Igor Oliveira,Manaus,Cadeira Gamer,Móveis,900.0,1.0,19/01/2025
+1202,Ana Souza,Salvador,Caixa de Som,Áudio,350.0,4.0,16/03/2025
+82,Gustavo Rocha,Manaus,Mesa,Móveis,600.0,-1.0,28/12/2025
+290,Fábio Costa,Curitiba,Mesa,Móveis,600.0,5.0,31/12/2025
+1398,Bruno Lima,Brasília,Mesa,Móveis,600.0,5.0,21/09/2025
+728,Helena Martins,Natal,Cadeira Gamer,Móveis,900.0,5.0,01/03/2025
+998,CARLA MENDES,São Paulo,Cadeira Gamer,Móveis,900.0,2.0,30/12/2025
+1799,Ana Souza,Recife,Notebook,Informática,3500.0,,11/09/2025
+1277,Elisa Costa,Curitiba,Mouse,Informática,80.0,3.0,06/02/2025
+587,Ana Souza,Rio de Janeiro,Fone,Áudio,200.0,4.0,11/02/2025
+1762,Elisa Costa,Fortaleza,Mouse,Informática,80.0,5.0,18/11/2025
+1897,Carla Mendes,São Paulo,Mesa,Móveis,600.0,,24/06/2025
+1817,Helena Martins,sao paulo,Notebook,Informática,3500.0,3.0,02/06/2025
+1919,Fábio Costa,Salvador,Mouse,Informática,80.0,3.0,02/03/2025
+1509,Diego Santos,Belo Horizonte,Fone,Áudio,200.0,1.0,13/08/2025
+1260,Bruno Lima,Natal,Teclado,Informática,150.0,4.0,03/06/2025
+411,Carla Mendes,São Paulo,Teclado,Informática,150.0,2.0,20/09/2025
+1196,Ana Souza,Belo Horizonte,Mouse,Informática,80.0,1.0,14/06/2025
+842,Carla Mendes,São Paulo,Mouse,Informática,80.0,4.0,09/04/2025
+20,Gustavo Rocha,Salvador,Caixa de Som,Áudio,350.0,1.0,11/06/2025
+1929,FÁBIO COSTA,Manaus,Mouse,Informática,80.0,1.0,22/07/2025
+1525,Bruno Lima,Salvador,Teclado,Informática,150.0,2.0,02/02/2025
+1955,Carla Mendes,Brasília,Teclado,Informática,150.0,5.0,04/10/2025
+1227,HELENA MARTINS,São Paulo,Mesa,Móveis,600.0,5.0,07/07/2025
+1489,FÁBIO COSTA,sao paulo,Fone,Áudio,200.0,2.0,08/12/2025
+1018,Diego Santos,Salvador,Notebook,Informática,3500.0,4.0,22/10/2025
+618,Bruno Lima,Belo Horizonte,Mouse,Informática,80.0,3.0,23/08/2025
+1429,Juliana Almeida,Recife,Cadeira Gamer,Móveis,900.0,2.0,12/11/2025
+668,Bruno Lima,Natal,Cadeira Gamer,Móveis,900.0,1.0,27/03/2025
+1466,Ana Souza,Fortaleza,Mouse,Informática,80.0,1.0,28/09/2025
+539,Diego Santos,Recife,Cadeira Gamer,Móveis,900.0,3.0,28/04/2025
+1480,Ana Souza,Rio de Janeiro,Notebook,Informática,3500.0,1.0,11/12/2025
+788,Juliana Almeida,Brasília,Mesa,Móveis,600.0,2.0,03/07/2025
+1013,Bruno Lima,Brasília,Mesa,Móveis,600.0,2.0,04/01/2025
+699,Ana Souza,Brasília,Fone,Áudio,200.0,4.0,18/02/2025
+510,Gustavo Rocha,Curitiba,Mouse,Informática,80.0,5.0,09/11/2025
+960,Diego Santos,Recife,Teclado,Informática,150.0,3.0,28/01/2025
+536,Igor Oliveira,Curitiba,Notebook,Informática,3500.0,5.0,02/04/2025
+55,Bruno Lima,São Paulo,Cadeira Gamer,Móveis,900.0,5.0,09/10/2025
+502,Carla Mendes,Curitiba,Fone,Áudio,200.0,2.0,20/01/2025
+1362,Elisa Costa,Manaus,Mesa,Móveis,600.0,5.0,12/06/2025
+870,Bruno Lima,Salvador,Fone,Áudio,200.0,1.0,19/12/2025
+1269,Gustavo Rocha,Recife,Notebook,Informática,3500.0,5.0,11/12/2025
+378,Fábio Costa,Belo Horizonte,Caixa de Som,Áudio,350.0,2.0,29/11/2025
+611,Gustavo Rocha,sao paulo,Caixa de Som,Áudio,350.0,3.0,16/06/2025
+1060,Fábio Costa,Rio de Janeiro,Notebook,Informática,3500.0,5.0,21/01/2025
+340,Bruno Lima,Salvador,Teclado,Informática,150.0,-1.0,17/09/2025
+1560,Juliana Almeida,Brasília,Teclado,Informática,150.0,5.0,11/08/2025
+491,Carla Mendes,Salvador,Cadeira Gamer,Móveis,900.0,1.0,26/06/2025
+1488,Helena Martins,Salvador,Fone,Áudio,200.0,4.0,08/02/2025
+412,Helena Martins,São Paulo,Caixa de Som,Áudio,350.0,2.0,08/11/2025
+519,HELENA MARTINS,Belo Horizonte,Mouse,Informática,80.0,4.0,10/03/2025
+294,Gustavo Rocha,Curitiba,Caixa de Som,Áudio,350.0,1.0,21/08/2025
+784,Helena Martins,Manaus,Caixa de Som,Áudio,350.0,4.0,03/07/2025
+774,Carla Mendes,Rio de Janeiro,Fone,Áudio,200.0,3.0,16/08/2025
+1932,Igor Oliveira,Rio de Janeiro,Fone,Áudio,200.0,2.0,05/03/2025
+85,Ana Souza,Salvador,Cadeira Gamer,Móveis,900.0,3.0,07/03/2025
+507,Bruno Lima,Fortaleza,Teclado,Informática,150.0,2.0,09/04/2025
+1696,Igor Oliveira,Salvador,Notebook,Informática,3500.0,2.0,01/04/2025
+284,Igor Oliveira,Brasília,Notebook,Informática,3500.0,5.0,20/08/2025
+1673,Bruno Lima,Curitiba,Teclado,Informática,150.0,3.0,10/09/2025
+457,Ana Souza,São Paulo,Mesa,Móveis,600.0,3.0,30/06/2025
+818,Bruno Lima,Rio de Janeiro,Teclado,Informática,150.0,3.0,14/05/2025
+1965,Fábio Costa,Fortaleza,Teclado,Informática,150.0,2.0,06/05/2025
+1782,Fábio Costa,Curitiba,Cadeira Gamer,Móveis,900.0,2.0,10/03/2025
+1771,Gustavo Rocha,Natal,Cadeira Gamer,Móveis,900.0,3.0,13/11/2025
+1993,Fábio Costa,Salvador,Mouse,Informática,80.0,1.0,26/03/2025
+685,Elisa Costa,Curitiba,Mesa,Móveis,600.0,4.0,20/11/2025
+101,Gustavo Rocha,São Paulo,Notebook,Informática,3500.0,5.0,29/12/2025
+454,Helena Martins,Manaus,Mouse,Informática,80.0,4.0,23/03/2025
+865,Fábio Costa,Brasília,Cadeira Gamer,Móveis,900.0,3.0,26/01/2025
+322,Igor Oliveira,Brasília,Mouse,Informática,80.0,5.0,14/07/2025
+432,Igor Oliveira,Natal,Teclado,Informática,150.0,2.0,07/03/2025
+334,Elisa Costa,Brasília,Notebook,Informática,3500.0,2.0,16/03/2025
+915,Ana Souza,Curitiba,Fone,Áudio,200.0,3.0,30/11/2025
+468,Helena Martins,Manaus,Mouse,Informática,80.0,4.0,20/06/2025
+1364,Helena Martins,Recife,Cadeira Gamer,Móveis,900.0,2.0,24/09/2025
+1075,Juliana Almeida,Natal,Mesa,Móveis,600.0,1.0,27/07/2025
+210,Helena Martins,São Paulo,Mesa,Móveis,600.0,2.0,13/09/2025
+1953,Elisa Costa,Natal,Fone,Áudio,200.0,4.0,06/03/2025
+1275,Helena Martins,Curitiba,Mesa,Móveis,600.0,5.0,12/04/2025
+874,Carla Mendes,Natal,Cadeira Gamer,Móveis,900.0,1.0,09/03/2025
+168,Fábio Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,09/10/2025
+933,Fábio Costa,Fortaleza,Caixa de Som,Áudio,350.0,4.0,29/05/2025
+4,Igor Oliveira,Natal,Mouse,Informática,80.0,1.0,30/04/2025
+1417,Juliana Almeida,Curitiba,Cadeira Gamer,Móveis,900.0,2.0,25/07/2025
+1158,Fábio Costa,Manaus,Teclado,Informática,150.0,5.0,04/07/2025
+704,Fábio Costa,Salvador,Notebook,Informática,3500.0,2.0,10/06/2025
+638,Fábio Costa,Curitiba,Mouse,Informática,80.0,4.0,17/08/2025
+639,Juliana Almeida,Manaus,Caixa de Som,Áudio,350.0,2.0,14/12/2025
+710,Carla Mendes,Brasília,Cadeira Gamer,Móveis,900.0,3.0,11/06/2025
+1633,Juliana Almeida,Recife,Fone,Áudio,200.0,5.0,05/07/2025
+1416,Bruno Lima,Salvador,Mesa,Móveis,600.0,5.0,29/11/2025
+1011,Elisa Costa,Brasília,Cadeira Gamer,Móveis,900.0,3.0,23/01/2025
+1026,Igor Oliveira,Salvador,Fone,Áudio,200.0,2.0,20/07/2025
+371,Ana Souza,Recife,Mouse,Informática,80.0,3.0,09/05/2025
+941,Juliana Almeida,Recife,Mesa,Móveis,600.0,2.0,05/09/2025
+1984,Diego Santos,São Paulo,Fone,Áudio,200.0,5.0,21/05/2025
+6,Elisa Costa,São Paulo,Cadeira Gamer,Móveis,900.0,2.0,29/10/2025
+1135,Helena Martins,Natal,Fone,Áudio,200.0,1.0,06/12/2025
+1756,Elisa Costa,Rio de Janeiro,Caixa de Som,Áudio,350.0,4.0,18/01/2025
+199,Bruno Lima,Brasília,Teclado,Informática,150.0,5.0,14/01/2025
+681,Igor Oliveira,Rio de Janeiro,Mesa,Móveis,600.0,2.0,17/05/2025
+414,Juliana Almeida,Belo Horizonte,Mesa,Móveis,600.0,4.0,17/01/2025
+665,Ana Souza,Recife,Caixa de Som,Áudio,350.0,2.0,03/07/2025
+612,BRUNO LIMA,sao paulo,Cadeira Gamer,Móveis,900.0,2.0,18/07/2025
+1103,Gustavo Rocha,Fortaleza,Mouse,Informática,80.0,5.0,18/09/2025
+1199,Ana Souza,Recife,Notebook,Informática,3500.0,2.0,19/03/2025
+437,Elisa Costa,sao paulo,Fone,Áudio,200.0,3.0,10/10/2025
+769,Diego Santos,Rio de Janeiro,Mesa,Móveis,600.0,4.0,09/10/2025
+663,Helena Martins,Salvador,Mesa,Móveis,600.0,2.0,27/03/2025
+48,Juliana Almeida,Natal,Mesa,Móveis,600.0,4.0,09/03/2025
+392,Fábio Costa,Rio de Janeiro,Teclado,Informática,150.0,3.0,09/01/2025
+35,Fábio Costa,Recife,Notebook,Informática,3500.0,1.0,03/11/2025
+573,Helena Martins,Recife,Teclado,Informática,150.0,2.0,08/09/2025
+565,Fábio Costa,Salvador,Cadeira Gamer,Móveis,900.0,3.0,01/10/2025
+1377,Fábio Costa,Manaus,Mesa,Móveis,600.0,5.0,14/12/2025
+700,Juliana Almeida,Brasília,Notebook,Informática,3500.0,5.0,09/03/2025
+1048,Ana Souza,Natal,Caixa de Som,Áudio,350.0,5.0,17/09/2025
+1933,Juliana Almeida,São Paulo,Mesa,Móveis,600.0,5.0,05/10/2025
+694,Carla Mendes,Recife,Notebook,Informática,3500.0,4.0,05/03/2025
+263,Bruno Lima,Recife,Mesa,Móveis,600.0,3.0,24/04/2025
+1046,Igor Oliveira,Brasília,Caixa de Som,Áudio,350.0,3.0,13/03/2025
+965,Gustavo Rocha,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,3.0,13/03/2025
+1639,Igor Oliveira,Rio de Janeiro,Teclado,Informática,150.0,5.0,30/05/2025
+672,Elisa Costa,Manaus,Mesa,Móveis,600.0,3.0,28/02/2025
+1205,Gustavo Rocha,Recife,Caixa de Som,Áudio,350.0,2.0,08/05/2025
+68,Elisa Costa,Brasília,Mesa,Móveis,600.0,3.0,11/06/2025
+1174,Bruno Lima,Salvador,Caixa de Som,Áudio,350.0,5.0,12/02/2025
+1757,Fábio Costa,Curitiba,Cadeira Gamer,Móveis,900.0,1.0,31/07/2025
+1879,Diego Santos,Recife,Cadeira Gamer,Móveis,900.0,3.0,04/01/2025
+1129,Fábio Costa,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,5.0,11/12/2025
+1211,Diego Santos,,Notebook,Informática,3500.0,2.0,08/12/2025
+140,Elisa Costa,Curitiba,Teclado,Informática,150.0,3.0,14/07/2025
+1363,Carla Mendes,Natal,Mesa,Móveis,600.0,5.0,01/07/2025
+1283,Bruno Lima,,Mouse,Informática,80.0,2.0,13/02/2025
+30,Fábio Costa,Rio de Janeiro,Caixa de Som,Áudio,350.0,3.0,17/05/2025
+1422,Bruno Lima,Natal,Caixa de Som,Áudio,350.0,5.0,07/09/2025
+1245,Gustavo Rocha,Rio de Janeiro,Mesa,Móveis,600.0,5.0,13/10/2025
+426,Ana Souza,Fortaleza,Caixa de Som,Áudio,350.0,5.0,10/09/2025
+1478,Diego Santos,Natal,Cadeira Gamer,Móveis,900.0,2.0,25/08/2025
+1442,Carla Mendes,Rio de Janeiro,Fone,Áudio,200.0,2.0,12/08/2025
+1561,Ana Souza,Curitiba,Mouse,Informática,80.0,1.0,21/10/2025
+1083,Gustavo Rocha,Belo Horizonte,Caixa de Som,Áudio,350.0,5.0,16/09/2025
+39,Igor Oliveira,Belo Horizonte,Fone,Áudio,200.0,3.0,01/09/2025
+1528,Juliana Almeida,Curitiba,Mouse,Informática,80.0,2.0,21/02/2025
+1378,Juliana Almeida,Fortaleza,Notebook,Informática,3500.0,3.0,17/04/2025
+1830,Bruno Lima,Recife,Cadeira Gamer,Móveis,900.0,5.0,31/07/2025
+424,Carla Mendes,Fortaleza,Teclado,Informática,150.0,5.0,22/03/2025
+1996,Helena Martins,Brasília,Mouse,Informática,80.0,3.0,25/02/2025
+390,Igor Oliveira,São Paulo,Mesa,Móveis,600.0,4.0,17/09/2025
+640,Helena Martins,Rio de Janeiro,Teclado,Informática,150.0,3.0,13/01/2025
+1880,Carla Mendes,Rio de Janeiro,Teclado,Informática,150.0,3.0,16/09/2025
+1728,Fábio Costa,Recife,Mesa,Móveis,600.0,2.0,13/04/2025
+1914,Helena Martins,Belo Horizonte,Mouse,Informática,80.0,5.0,06/09/2025
+1934,Helena Martins,Manaus,Mesa,Móveis,600.0,1.0,07/04/2025
+63,Igor Oliveira,Belo Horizonte,Cadeira Gamer,Móveis,900.0,1.0,15/09/2025
+1322,DIEGO SANTOS,Curitiba,Caixa de Som,Áudio,350.0,4.0,23/08/2025
+1004,Diego Santos,Fortaleza,Teclado,Informática,150.0,3.0,24/04/2025
+100,Juliana Almeida,Brasília,Notebook,Informática,3500.0,3.0,17/07/2025
+547,Fábio Costa,Brasília,Mesa,Móveis,600.0,3.0,11/12/2025
+789,Diego Santos,Salvador,Notebook,Informática,3500.0,5.0,07/05/2025
+1878,Bruno Lima,Brasília,Caixa de Som,Áudio,350.0,4.0,12/03/2025
+1731,Carla Mendes,Salvador,Caixa de Som,Áudio,350.0,5.0,27/05/2025
+1049,Diego Santos,São Paulo,Cadeira Gamer,Móveis,900.0,5.0,30/10/2025
+1928,JULIANA ALMEIDA,Curitiba,Caixa de Som,Áudio,350.0,4.0,16/11/2025
+992,Diego Santos,Fortaleza,Caixa de Som,Áudio,350.0,5.0,15/08/2025
+1216,Diego Santos,Belo Horizonte,Teclado,Informática,150.0,4.0,15/02/2025
+1279,Fábio Costa,Brasília,Cadeira Gamer,Móveis,900.0,3.0,07/07/2025
+286,Ana Souza,Recife,Fone,Áudio,200.0,4.0,16/01/2025
+1945,Fábio Costa,Belo Horizonte,Cadeira Gamer,Móveis,900.0,4.0,20/02/2025
+1957,Juliana Almeida,Salvador,Caixa de Som,Áudio,350.0,2.0,26/08/2025
+913,Carla Mendes,Brasília,Mouse,Informática,80.0,1.0,25/04/2025
+171,Carla Mendes,Brasília,Caixa de Som,Áudio,350.0,2.0,20/12/2025
+1319,Gustavo Rocha,São Paulo,Mouse,Informática,80.0,3.0,17/01/2025
+599,Juliana Almeida,Natal,Teclado,Informática,150.0,4.0,06/11/2025
+780,Elisa Costa,Recife,Mouse,Informática,80.0,4.0,28/11/2025
+1261,Bruno Lima,Fortaleza,Mesa,Móveis,600.0,4.0,22/04/2025
+1861,Gustavo Rocha,Curitiba,Mouse,Informática,80.0,3.0,31/05/2025
+65,Diego Santos,Curitiba,Notebook,Informática,3500.0,1.0,12/12/2025
+982,Elisa Costa,Curitiba,Fone,Áudio,200.0,1.0,01/10/2025
+1019,Gustavo Rocha,Curitiba,Cadeira Gamer,Móveis,900.0,3.0,19/08/2025
+259,Ana Souza,Salvador,Notebook,Informática,3500.0,5.0,22/07/2025
+348,Helena Martins,Manaus,Fone,Áudio,200.0,5.0,13/08/2025
+321,Helena Martins,Curitiba,Notebook,Informática,3500.0,2.0,04/01/2025
+1779,Ana Souza,Salvador,Cadeira Gamer,Móveis,900.0,3.0,16/03/2025
+1002,Bruno Lima,Manaus,Mouse,Informática,80.0,2.0,24/09/2025
+1119,Gustavo Rocha,Natal,Mouse,Informática,80.0,1.0,21/08/2025
+381,Carla Mendes,Manaus,Teclado,Informática,150.0,5.0,21/04/2025
+1551,Carla Mendes,Recife,Cadeira Gamer,Móveis,900.0,2.0,11/07/2025
+560,DIEGO SANTOS,Natal,Caixa de Som,Áudio,350.0,5.0,07/02/2025
+1293,Gustavo Rocha,Brasília,Notebook,Informática,3500.0,4.0,30/05/2025
+195,Elisa Costa,Recife,Fone,Áudio,200.0,1.0,19/10/2025
+480,Diego Santos,São Paulo,Fone,Áudio,200.0,4.0,26/02/2025
+951,Bruno Lima,Recife,Caixa de Som,Áudio,350.0,3.0,26/03/2025
+1763,Carla Mendes,Brasília,Notebook,Informática,3500.0,5.0,26/02/2025
+1967,Juliana Almeida,Recife,Fone,Áudio,200.0,1.0,02/01/2025
+273,Bruno Lima,Brasília,Caixa de Som,Áudio,350.0,5.0,21/08/2025
+981,Juliana Almeida,Natal,Mesa,Móveis,600.0,4.0,03/09/2025
+983,Ana Souza,Curitiba,Mesa,Móveis,600.0,2.0,24/02/2025
+476,Juliana Almeida,Natal,Teclado,Informática,150.0,2.0,02/12/2025
+1702,Elisa Costa,Fortaleza,Fone,Áudio,200.0,1.0,30/06/2025
+538,Igor Oliveira,Curitiba,Cadeira Gamer,Móveis,900.0,5.0,11/12/2025
+1395,Elisa Costa,Manaus,Mouse,Informática,80.0,3.0,27/05/2025
+450,Diego Santos,Recife,Notebook,Informática,3500.0,1.0,13/06/2025
+1133,Diego Santos,Brasília,Mouse,Informática,80.0,5.0,28/04/2025
+1666,Ana Souza,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,03/10/2025
+829,Elisa Costa,Rio de Janeiro,Mouse,Informática,80.0,4.0,23/11/2025
+714,Elisa Costa,São Paulo,Fone,Áudio,200.0,2.0,20/07/2025
+678,Diego Santos,Brasília,Mesa,Móveis,600.0,1.0,13/03/2025
+686,Bruno Lima,Curitiba,Cadeira Gamer,Móveis,900.0,-1.0,08/02/2025
+1209,Igor Oliveira,Rio de Janeiro,Fone,Áudio,200.0,3.0,09/10/2025
+90,Diego Santos,Salvador,Caixa de Som,Áudio,350.0,2.0,09/12/2025
+815,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,4.0,13/07/2025
+105,Fábio Costa,Curitiba,Fone,Áudio,200.0,3.0,29/07/2025
+1394,Diego Santos,Fortaleza,Caixa de Som,Áudio,350.0,2.0,09/06/2025
+657,Juliana Almeida,Belo Horizonte,Teclado,Informática,150.0,3.0,23/08/2025
+247,Ana Souza,Curitiba,Fone,Áudio,200.0,3.0,01/06/2025
+1697,Carla Mendes,Salvador,Cadeira Gamer,Móveis,900.0,4.0,09/08/2025
+1625,Juliana Almeida,Belo Horizonte,Cadeira Gamer,Móveis,900.0,2.0,30/12/2025
+1751,Gustavo Rocha,Salvador,Teclado,Informática,150.0,3.0,10/10/2025
+98,Juliana Almeida,Curitiba,Notebook,Informática,3500.0,3.0,25/02/2025
+1043,Fábio Costa,Recife,Mouse,Informática,80.0,4.0,14/12/2025
+612,BRUNO LIMA,sao paulo,Cadeira Gamer,Móveis,900.0,2.0,18/07/2025
+1727,Gustavo Rocha,Natal,Caixa de Som,Áudio,350.0,1.0,11/11/2025
+1127,Igor Oliveira,Manaus,Cadeira Gamer,Móveis,900.0,1.0,30/06/2025
+1481,Igor Oliveira,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,20/02/2025
+897,Carla Mendes,Belo Horizonte,Cadeira Gamer,Móveis,900.0,2.0,28/01/2025
+698,Diego Santos,Curitiba,Fone,Áudio,200.0,1.0,06/06/2025
+1566,Bruno Lima,São Paulo,Teclado,Informática,150.0,4.0,03/05/2025
+1150,Diego Santos,,Mesa,Móveis,600.0,3.0,18/12/2025
+1557,Bruno Lima,Curitiba,Mesa,Móveis,600.0,5.0,28/04/2025
+1295,Igor Oliveira,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,02/11/2025
+771,Carla Mendes,Brasília,Caixa de Som,Áudio,350.0,4.0,24/04/2025
+750,Diego Santos,Manaus,Cadeira Gamer,Móveis,900.0,3.0,13/01/2025
+548,Igor Oliveira,Brasília,Mouse,Informática,80.0,,05/12/2025
+1920,Helena Martins,São Paulo,Teclado,Informática,150.0,2.0,31/05/2025
+1508,Fábio Costa,Recife,Notebook,Informática,3500.0,1.0,19/11/2025
+145,JULIANA ALMEIDA,Brasília,Fone,Áudio,200.0,4.0,28/02/2025
+1440,Carla Mendes,Belo Horizonte,Teclado,Informática,150.0,1.0,10/12/2025
+1070,Helena Martins,Recife,Fone,Áudio,200.0,4.0,28/02/2025
+600,Ana Souza,Salvador,Caixa de Som,Áudio,350.0,4.0,17/06/2025
+1405,Helena Martins,Natal,Mesa,Móveis,600.0,3.0,19/11/2025
+792,Fábio Costa,Natal,Teclado,Informática,150.0,1.0,24/12/2025
+353,Juliana Almeida,Belo Horizonte,Fone,Áudio,200.0,3.0,03/12/2025
+121,Juliana Almeida,Manaus,Teclado,Informática,150.0,4.0,15/08/2025
+1636,Carla Mendes,Fortaleza,Mesa,Móveis,600.0,4.0,30/01/2025
+1082,Ana Souza,Brasília,Mouse,Informática,80.0,5.0,25/02/2025
+1798,Carla Mendes,Recife,Cadeira Gamer,Móveis,900.0,4.0,14/05/2025
+939,Carla Mendes,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,04/08/2025
+1380,Igor Oliveira,Belo Horizonte,Cadeira Gamer,Móveis,900.0,5.0,17/11/2025
+1320,Diego Santos,Brasília,Cadeira Gamer,Móveis,900.0,1.0,24/04/2025
+479,Diego Santos,São Paulo,Caixa de Som,Áudio,350.0,5.0,15/12/2025
+452,Gustavo Rocha,Natal,Notebook,Informática,3500.0,4.0,29/05/2025
+1817,Helena Martins,sao paulo,Notebook,Informática,3500.0,3.0,02/06/2025
+492,Fábio Costa,Recife,Teclado,Informática,150.0,3.0,10/02/2025
+456,Helena Martins,Brasília,Cadeira Gamer,Móveis,900.0,2.0,16/09/2025
+328,Fábio Costa,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,20/12/2025
+864,Ana Souza,Brasília,Mouse,Informática,80.0,1.0,13/04/2025
+1588,ANA SOUZA,Salvador,Mesa,Móveis,600.0,4.0,18/11/2025
+791,Carla Mendes,Brasília,Teclado,Informática,150.0,5.0,30/03/2025
+475,Ana Souza,Natal,Caixa de Som,Áudio,350.0,4.0,19/12/2025
+486,Elisa Costa,Natal,Mesa,Móveis,600.0,4.0,01/07/2025
+985,Elisa Costa,Salvador,Caixa de Som,Áudio,350.0,2.0,24/03/2025
+1314,DIEGO SANTOS,Natal,Mesa,Móveis,600.0,2.0,10/11/2025
+1663,Juliana Almeida,Brasília,Mouse,Informática,80.0,5.0,14/09/2025
+1644,Igor Oliveira,Salvador,Notebook,Informática,3500.0,3.0,12/03/2025
+550,Gustavo Rocha,Manaus,Fone,Áudio,200.0,4.0,31/03/2025
+732,Elisa Costa,Rio de Janeiro,Teclado,Informática,150.0,1.0,06/03/2025
+808,Juliana Almeida,Fortaleza,Notebook,Informática,3500.0,5.0,04/04/2025
+689,Fábio Costa,Rio de Janeiro,Fone,Áudio,200.0,5.0,07/12/2025
+1431,Elisa Costa,Curitiba,Caixa de Som,Áudio,350.0,3.0,14/12/2025
+152,Fábio Costa,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,5.0,05/12/2025
+943,Carla Mendes,Recife,Caixa de Som,Áudio,350.0,4.0,17/12/2025
+751,Ana Souza,Fortaleza,Fone,Áudio,200.0,1.0,22/12/2025
+1229,Diego Santos,Fortaleza,Caixa de Som,Áudio,350.0,1.0,14/11/2025
+1022,Fábio Costa,Manaus,Fone,Áudio,200.0,1.0,07/02/2025
+979,Fábio Costa,Belo Horizonte,Mesa,Móveis,600.0,2.0,29/05/2025
+1338,Gustavo Rocha,Manaus,Mesa,Móveis,600.0,5.0,29/12/2025
+1872,Bruno Lima,São Paulo,Mesa,Móveis,600.0,4.0,09/12/2025
+1145,Carla Mendes,Manaus,Caixa de Som,Áudio,350.0,3.0,13/05/2025
+1709,Fábio Costa,São Paulo,Notebook,Informática,3500.0,4.0,03/10/2025
+1326,Ana Souza,Brasília,Cadeira Gamer,Móveis,900.0,5.0,22/08/2025
+1101,Gustavo Rocha,Belo Horizonte,Mesa,Móveis,600.0,1.0,26/06/2025
+1990,Fábio Costa,sao paulo,Mesa,Móveis,600.0,4.0,18/08/2025
+1093,Ana Souza,Natal,Mouse,Informática,80.0,5.0,03/01/2025
+633,Igor Oliveira,Natal,Caixa de Som,Áudio,350.0,1.0,04/07/2025
+40,Gustavo Rocha,Brasília,Mesa,Móveis,600.0,5.0,07/11/2025
+1951,Ana Souza,Salvador,Fone,Áudio,200.0,5.0,30/04/2025
+1449,Fábio Costa,Rio de Janeiro,Mesa,Móveis,600.0,5.0,05/09/2025
+217,Helena Martins,Brasília,Caixa de Som,Áudio,350.0,4.0,05/09/2025
+947,Juliana Almeida,Rio de Janeiro,Mesa,Móveis,600.0,4.0,25/09/2025
+1765,Helena Martins,Recife,Caixa de Som,Áudio,350.0,2.0,13/06/2025
+470,Carla Mendes,Curitiba,Mesa,Móveis,600.0,5.0,13/06/2025
+1544,Bruno Lima,Brasília,Mesa,Móveis,600.0,4.0,01/03/2025
+1628,Diego Santos,São Paulo,Mesa,Móveis,600.0,1.0,26/08/2025
+1682,Elisa Costa,Natal,Fone,Áudio,200.0,5.0,13/09/2025
+1794,Elisa Costa,Manaus,Teclado,Informática,150.0,3.0,10/11/2025
+173,Bruno Lima,Brasília,Mesa,Móveis,600.0,3.0,25/05/2025
+877,Elisa Costa,Manaus,Mouse,Informática,80.0,5.0,27/08/2025
+1600,Elisa Costa,Fortaleza,Mouse,Informática,80.0,2.0,14/08/2025
+214,Gustavo Rocha,Rio de Janeiro,Notebook,Informática,3500.0,2.0,10/10/2025
+1629,Elisa Costa,Recife,Mouse,Informática,80.0,1.0,15/05/2025
+1839,Helena Martins,Recife,Notebook,Informática,3500.0,4.0,29/03/2025
+1519,Carla Mendes,Natal,Cadeira Gamer,Móveis,900.0,1.0,09/11/2025
+568,Ana Souza,Natal,Teclado,Informática,150.0,2.0,31/07/2025
+285,Igor Oliveira,Salvador,Notebook,Informática,3500.0,4.0,04/12/2025
+1500,Helena Martins,Recife,Notebook,Informática,3500.0,4.0,21/09/2025
+803,Helena Martins,Fortaleza,Fone,Áudio,200.0,2.0,12/08/2025
+1648,Igor Oliveira,Rio de Janeiro,Caixa de Som,Áudio,350.0,4.0,30/09/2025
+1992,Gustavo Rocha,Rio de Janeiro,Fone,Áudio,200.0,2.0,26/04/2025
+1997,Fábio Costa,Manaus,Caixa de Som,Áudio,350.0,2.0,28/01/2025
+1735,Elisa Costa,Belo Horizonte,Mouse,Informática,80.0,1.0,23/03/2025
+1658,Elisa Costa,São Paulo,Cadeira Gamer,Móveis,900.0,1.0,02/03/2025
+1904,Elisa Costa,Salvador,Mouse,Informática,80.0,5.0,29/06/2025
+467,Ana Souza,São Paulo,Cadeira Gamer,Móveis,900.0,1.0,14/09/2025
+1383,Helena Martins,Brasília,Cadeira Gamer,Móveis,900.0,3.0,14/02/2025
+405,Juliana Almeida,Belo Horizonte,Notebook,Informática,3500.0,5.0,09/08/2025
+1723,Elisa Costa,Natal,Cadeira Gamer,Móveis,900.0,5.0,25/07/2025
+1787,Gustavo Rocha,Salvador,Mesa,Móveis,600.0,4.0,14/11/2025
+1483,Juliana Almeida,,Notebook,Informática,3500.0,1.0,13/01/2025
+207,Fábio Costa,Rio de Janeiro,Teclado,Informática,150.0,4.0,10/05/2025
+1085,Igor Oliveira,Rio de Janeiro,Notebook,Informática,3500.0,1.0,30/09/2025
+234,Gustavo Rocha,Rio de Janeiro,Fone,Áudio,200.0,1.0,16/02/2025
+37,Bruno Lima,Rio de Janeiro,Mouse,Informática,80.0,4.0,18/10/2025
+674,Diego Santos,Salvador,Cadeira Gamer,Móveis,900.0,1.0,22/02/2025
+1028,Carla Mendes,Rio de Janeiro,Caixa de Som,Áudio,350.0,1.0,12/10/2025
+1815,Bruno Lima,São Paulo,Caixa de Som,Áudio,350.0,2.0,24/07/2025
+1020,Bruno Lima,Manaus,Notebook,Informática,3500.0,1.0,19/07/2025
+655,Fábio Costa,,Mesa,Móveis,600.0,4.0,24/11/2025
+1010,Igor Oliveira,Manaus,Mesa,Móveis,600.0,4.0,11/07/2025
+1182,Diego Santos,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,4.0,04/10/2025
+581,Igor Oliveira,Salvador,Notebook,Informática,3500.0,5.0,09/01/2025
+747,Elisa Costa,Natal,Teclado,Informática,150.0,2.0,16/10/2025
+1485,Bruno Lima,Natal,Fone,Áudio,200.0,2.0,03/03/2025
+150,Elisa Costa,sao paulo,Notebook,Informática,3500.0,1.0,23/12/2025
+1690,Bruno Lima,Manaus,Mesa,Móveis,600.0,4.0,19/02/2025
+323,Fábio Costa,Rio de Janeiro,Mesa,Móveis,600.0,4.0,09/12/2025
+1856,Helena Martins,Rio de Janeiro,Fone,Áudio,200.0,4.0,02/08/2025
+1218,Carla Mendes,Manaus,Notebook,Informática,3500.0,1.0,02/07/2025
+1610,Fábio Costa,São Paulo,Teclado,Informática,150.0,5.0,17/02/2025
+78,Diego Santos,Salvador,Fone,Áudio,200.0,5.0,25/06/2025
+553,Igor Oliveira,Recife,Cadeira Gamer,Móveis,900.0,2.0,05/04/2025
+555,GUSTAVO ROCHA,Curitiba,Notebook,Informática,3500.0,5.0,15/10/2025
+102,Diego Santos,Fortaleza,Caixa de Som,Áudio,350.0,4.0,03/10/2025
+1975,Elisa Costa,Fortaleza,Fone,Áudio,200.0,2.0,11/01/2025
+1149,Carla Mendes,Natal,Teclado,Informática,150.0,,19/08/2025
+10,Helena Martins,Manaus,Caixa de Som,Áudio,350.0,1.0,23/01/2025
+1154,HELENA MARTINS,Salvador,Mesa,Móveis,600.0,3.0,11/06/2025
+1095,Gustavo Rocha,Fortaleza,Fone,Áudio,200.0,1.0,11/06/2025
+252,Ana Souza,Natal,Teclado,Informática,150.0,3.0,14/08/2025
+918,Gustavo Rocha,Recife,Fone,Áudio,200.0,4.0,01/03/2025
+126,Bruno Lima,Belo Horizonte,Teclado,Informática,150.0,2.0,04/10/2025
+1328,Ana Souza,sao paulo,Mesa,Móveis,600.0,3.0,19/11/2025
+198,Gustavo Rocha,Fortaleza,Mesa,Móveis,600.0,5.0,21/01/2025
+1808,Helena Martins,Recife,Notebook,Informática,3500.0,4.0,11/02/2025
+930,Bruno Lima,Rio de Janeiro,Caixa de Som,Áudio,350.0,3.0,19/09/2025
+69,Gustavo Rocha,Belo Horizonte,Mouse,Informática,80.0,3.0,16/05/2025
+1907,Helena Martins,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,04/07/2025
+1570,Ana Souza,Rio de Janeiro,Fone,Áudio,200.0,4.0,26/08/2025
+953,Gustavo Rocha,Curitiba,Mouse,Informática,80.0,2.0,09/10/2025
+76,Bruno Lima,Rio de Janeiro,Mouse,Informática,80.0,5.0,16/05/2025
+1573,Bruno Lima,Natal,Caixa de Som,Áudio,350.0,3.0,17/04/2025
+904,Ana Souza,São Paulo,Cadeira Gamer,Móveis,900.0,5.0,16/07/2025
+43,Diego Santos,Brasília,Cadeira Gamer,Móveis,900.0,1.0,03/03/2025
+945,Fábio Costa,São Paulo,Teclado,Informática,150.0,5.0,02/12/2025
+537,Ana Souza,São Paulo,Mouse,Informática,80.0,3.0,25/04/2025
+1898,Juliana Almeida,Salvador,Caixa de Som,Áudio,350.0,2.0,04/10/2025
+1148,Fábio Costa,Fortaleza,Cadeira Gamer,Móveis,900.0,4.0,25/12/2025
+1578,Igor Oliveira,Rio de Janeiro,Teclado,Informática,150.0,4.0,03/05/2025
+919,ELISA COSTA,Recife,Notebook,Informática,3500.0,2.0,08/10/2025
+1956,Helena Martins,São Paulo,Cadeira Gamer,Móveis,900.0,1.0,12/10/2025
+1107,Bruno Lima,Natal,Mouse,Informática,80.0,1.0,09/07/2025
+130,Ana Souza,Natal,Caixa de Som,Áudio,350.0,4.0,27/10/2025
+908,Juliana Almeida,Salvador,Cadeira Gamer,Móveis,900.0,2.0,15/09/2025
+1366,Helena Martins,Rio de Janeiro,Notebook,Informática,3500.0,2.0,13/01/2025
+1860,Fábio Costa,Natal,Mesa,Móveis,600.0,4.0,17/12/2025
+779,Juliana Almeida,Natal,Mouse,Informática,80.0,5.0,18/01/2025
+1088,Igor Oliveira,Curitiba,Teclado,Informática,150.0,2.0,23/01/2025
+1755,Helena Martins,Fortaleza,Mouse,Informática,80.0,4.0,24/03/2025
+235,Elisa Costa,São Paulo,Cadeira Gamer,Móveis,900.0,1.0,27/03/2025
+327,Fábio Costa,Belo Horizonte,Cadeira Gamer,Móveis,900.0,5.0,11/01/2025
+966,Diego Santos,Rio de Janeiro,Mesa,Móveis,600.0,4.0,11/04/2025
+1833,Gustavo Rocha,São Paulo,Mouse,Informática,80.0,1.0,04/04/2025
+1144,Fábio Costa,Fortaleza,Mesa,Móveis,600.0,,21/02/2025
+1871,Elisa Costa,Belo Horizonte,Caixa de Som,Áudio,350.0,5.0,13/10/2025
+1563,Helena Martins,Rio de Janeiro,Mesa,Móveis,600.0,4.0,21/07/2025
+1331,Carla Mendes,Recife,Fone,Áudio,200.0,4.0,22/09/2025
+1926,Igor Oliveira,Recife,Mouse,Informática,80.0,4.0,12/03/2025
+58,GUSTAVO ROCHA,São Paulo,Notebook,Informática,3500.0,4.0,26/03/2025
+556,Gustavo Rocha,Brasília,Mesa,Móveis,600.0,3.0,10/03/2025
+1309,Igor Oliveira,Manaus,Teclado,Informática,150.0,1.0,04/02/2025
+1661,Ana Souza,Rio de Janeiro,Fone,Áudio,200.0,2.0,29/06/2025
+1622,Fábio Costa,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,5.0,26/09/2025
+148,ELISA COSTA,Natal,Mesa,Móveis,600.0,4.0,14/01/2025
+320,Elisa Costa,Salvador,Mouse,Informática,80.0,3.0,12/03/2025
+1347,Helena Martins,Rio de Janeiro,Cadeira Gamer,Móveis,900.0,5.0,29/07/2025
+128,Fábio Costa,Manaus,Cadeira Gamer,Móveis,900.0,4.0,28/07/2025
+1219,Diego Santos,Fortaleza,Mouse,Informática,80.0,5.0,07/09/2025
+1617,Fábio Costa,Fortaleza,Notebook,Informática,3500.0,3.0,26/05/2025
+1087,Gustavo Rocha,Manaus,Caixa de Som,Áudio,350.0,4.0,01/01/2025
+1469,Fábio Costa,sao paulo,Mouse,Informática,80.0,3.0,23/10/2025
+645,Bruno Lima,São Paulo,Teclado,Informática,150.0,3.0,23/01/2025
+1458,Elisa Costa,Natal,Fone,Áudio,200.0,3.0,02/11/2025
+1510,Juliana Almeida,Brasília,Mouse,Informática,80.0,4.0,13/01/2025
+1222,Helena Martins,Recife,Teclado,Informática,150.0,5.0,21/01/2025
+940,Carla Mendes,Rio de Janeiro,Fone,Áudio,200.0,4.0,31/01/2025
+1651,Juliana Almeida,Manaus,Caixa de Som,Áudio,350.0,3.0,15/08/2025
+343,Helena Martins,Natal,Mesa,Móveis,600.0,5.0,16/07/2025
+1498,Ana Souza,São Paulo,Fone,Áudio,200.0,4.0,24/11/2025
+528,Gustavo Rocha,Recife,Mouse,Informática,80.0,5.0,20/09/2025
+1435,Ana Souza,Brasília,Notebook,Informática,3500.0,4.0,25/05/2025
+1662,Juliana Almeida,Fortaleza,Caixa de Som,Áudio,350.0,3.0,23/05/2025
+902,Helena Martins,Rio de Janeiro,Caixa de Som,Áudio,350.0,2.0,23/03/2025
+1475,Bruno Lima,Manaus,Fone,Áudio,200.0,3.0,22/01/2025
+1056,Helena Martins,Fortaleza,Fone,Áudio,200.0,1.0,16/03/2025
+988,Igor Oliveira,Brasília,Caixa de Som,Áudio,350.0,5.0,12/12/2025
+1961,Juliana Almeida,,Fone,Áudio,200.0,3.0,01/10/2025
+205,Helena Martins,Salvador,Cadeira Gamer,Móveis,900.0,4.0,22/12/2025
+131,Fábio Costa,Salvador,Cadeira Gamer,Móveis,900.0,4.0,04/01/2025
+1289,Igor Oliveira,São Paulo,Mesa,Móveis,600.0,3.0,06/12/2025
+1954,IGOR OLIVEIRA,Brasília,Cadeira Gamer,Móveis,900.0,2.0,12/02/2025
+325,Juliana Almeida,Curitiba,Notebook,Informática,3500.0,5.0,10/06/2025
+623,Fábio Costa,Salvador,Mouse,Informática,80.0,4.0,23/07/2025
+1773,Igor Oliveira,Curitiba,Notebook,Informática,3500.0,4.0,08/01/2025
+1186,Helena Martins,Salvador,Fone,Áudio,200.0,1.0,09/09/2025
+496,Diego Santos,Brasília,Fone,Áudio,200.0,1.0,29/09/2025
+27,Gustavo Rocha,Natal,Caixa de Som,Áudio,350.0,1.0,15/12/2025
+1722,Igor Oliveira,Fortaleza,Cadeira Gamer,Móveis,900.0,2.0,06/12/2025
+1358,Fábio Costa,Manaus,Fone,Áudio,200.0,4.0,21/05/2025
+1100,Helena Martins,Salvador,Mesa,Móveis,600.0,3.0,12/10/2025
+514,Juliana Almeida,Natal,Teclado,Informática,150.0,1.0,04/06/2025
+1306,Carla Mendes,Natal,Mouse,Informática,80.0,5.0,16/04/2025
+319,Ana Souza,Brasília,Mesa,Móveis,600.0,3.0,29/01/2025
+849,Juliana Almeida,Natal,Mouse,Informática,80.0,1.0,18/10/2025
+1387,Diego Santos,Fortaleza,Mesa,Móveis,600.0,4.0,20/03/2025
+336,Juliana Almeida,Recife,Cadeira Gamer,Móveis,900.0,5.0,16/10/2025
+1390,Helena Martins,Curitiba,Fone,Áudio,200.0,5.0,19/01/2025
+619,Fábio Costa,Natal,Notebook,Informática,3500.0,4.0,22/07/2025
+418,Helena Martins,sao paulo,Fone,Áudio,200.0,4.0,06/04/2025
+228,Helena Martins,Rio de Janeiro,Teclado,Informática,150.0,5.0,21/02/2025
