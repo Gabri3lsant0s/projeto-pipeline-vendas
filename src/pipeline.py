@@ -58,6 +58,14 @@ def transform_silver(conn):
     log.info("Silver: %d entrada | %d duplicados | %d rejeitados | %d válidos",
              entrada, removidos_dup, len(invalidos), len(df))
 
+def build_gold(conn):
+    """GOLD: Modelo dimensional (estrela), construído um SQL no próprio banco."""
+    for arquivo in sorted(SQL_DIR.glob("gold_*.sql")):
+        log.info("Executando %s", arquivo.name)
+        conn.executescript(arquivo.read_text(encoding="utf-8"))
+    total = conn.execute("SELECT COUNT(*) FROM fato_vendas").fetchone()[0]
+    log.info("Gold construída: %d linhas na fato_vendas", total)
+
 if __name__ == "__main__":
     conn = sqlite3.connect(BANCO)
     load_bronze(extract(CSV_BRUTO), conn)
