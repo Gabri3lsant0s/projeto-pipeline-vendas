@@ -66,8 +66,44 @@ def build_gold(conn):
     total = conn.execute("SELECT COUNT(*) FROM fato_vendas").fetchone()[0]
     log.info("Gold construída: %d linhas na fato_vendas", total)
 
-if __name__ == "__main__":
+def validate(conn):
+    """Checagens de qualidade: cada consulta deve retornar 0."""
+    verificacoes = {
+        "silver sem pedidos duplicados":
+            "SELECT COUNT(*) - COUNT(DISTINCT id_pedido) FROM silver_vendas",
+        "silver sem quantidade inválida":
+             "SELECT COUNT(*) FROM silver_vendas WHERE quantidade <= 0",
+        "silver sem cidade nula":
+             "SELECT COUNT(*) FROM silver_vendas WHERE cidade IS NULL",
+        "fato tem as mesmas linhas da silver":
+             "SELECT (SELECT COUNT(*) FROM silver_vendas) - (SELECT COUNT(*) FROM fato_vendas)",
+        "fato tem a mesma receita da silver":
+             "SELECT ROUND((SELECT SUM(VALOR_TOTAL) FROM silver_vendas) - (SELECT SUM(valor_total) FROM fato_vendas), 2)",    
+    }
+    falhas = 0
+    for nome, consulta in verificacoes.items():
+        resultado = conn.execute(consulta).fetchone()[0]
+        if resultado == 0:
+            log.info("OK  | %s", nome)
+        else: 
+            log.error("FALHA | %s (diferença: %s)",  nome, resultado)
+            falhas += 1
+    if falhas:
+        raise ValueError(f"{falhas} checagem(ns) de qualidade falharam")
+
+def main():
+    """Orquestra o pepiline na ordem correta."""
+    BANCO.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(BANCO)
-    load_bronze(extract(CSV_BRUTO), conn)
-    transform_silver(conn)
-    conn.close()
+    try:
+        df = extract(CSV_BRUTO)
+        load_bronze(df, conn)
+        transform_silver(conn)
+        build_gold(conn)
+        validate(conn)
+        log.info("Pipeline concluído com sucesso")
+    finally:
+        conn.close()
+
+if __name__ == "__main__":
+    main()
